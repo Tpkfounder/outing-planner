@@ -1,0 +1,557 @@
+# Northeast Outing Planner — Project Spec
+
+> **Working name:** `outing-planner` (placeholder, rename later)
+> **Owner:** Tom Koetzner / TPK Labs
+> **Status:** Starting from scratch, Milestone 1
+
+---
+
+## 0. How to use this file with Claude Code
+
+1. Create an empty project folder, put this file in it as `PROJECT_SPEC.md`, and open Claude Code there.
+2. First prompt:
+   > Read PROJECT_SPEC.md fully. Then build **Milestone 1 only** (section 12). Before writing code, show me your plan and the folder structure. Ask me if anything in the spec is unclear or contradicts itself.
+3. After each milestone, test it yourself, then prompt:
+   > Milestone N works. Update the "Progress log" at the bottom of PROJECT_SPEC.md, then start Milestone N+1.
+4. To change direction, **edit this file first** and then tell Claude Code what changed. The spec is the source of truth. Code follows the spec.
+
+**Rules for Claude Code on this project:**
+- Build one milestone at a time. Don't skip ahead.
+- Every external API call goes through a single adapter module (section 7), so sources can be swapped.
+- Never let the LLM invent conditions, scores, distances or times. The LLM only parses requests and writes friendly summaries of numbers the engine has already computed (section 8).
+- When you can't verify a fact (coordinates, API terms, rate limits), flag it in a `// VERIFY:` comment and list it in the Progress log.
+- Prefer simple, readable code over clever code. The owner will be making adjustments.
+
+---
+
+## 1. Product summary
+
+A web app (usable on phone and desktop) that plans outdoor outings in the Northeast US.
+
+The user describes what they want in plain language:
+> "Saturday, max 2.5 hours drive from Waccabuc NY, skiing or a big hike, need to be home by 5."
+
+The app returns **one clear recommended plan** with:
+- **Where** to go (a specific ski area or a specific trail/route)
+- **Go/no-go score** (0–100) with the reasoning shown
+- **Timing:** leave-by time, drive time, arrival, hard deadlines (lift close, sunset, turnaround)
+- **Backup plan:** a fallback spot or day if conditions turn
+- **Gear and logistics:** a packing list based on conditions, parking, passes or permits, a food stop
+
+After a plan is saved, the app **re-scores it every day** until the trip date and shows how the score has changed ("82 → 64: rain moving in Saturday afternoon. Plan B: Windham.").
+
+### What makes it different
+**Northeast-local depth.** National apps (AllTrails, OpenSnow, OnTheSnow, Komoot) each cover one activity everywhere. This app covers several activities in one region, with local detail: official state/county park maps, NY DEC rules, backcountry info, mud season, ice on summits, and local food stops.
+
+### Launch scope
+- **Region:** the full Northeast (NY, NJ, CT, MA, RI, VT, NH, ME, northeast PA). Seed data starts dense in the Hudson Valley, Catskills, Adirondacks, Green Mountains and White Mountains.
+- **Activities at launch:** Skiing (resort) and Hiking.
+- **Later:** Road cycling (spring), backcountry ski info layer.
+- **Users:** the general public. The owner is user #1, then about 10 beta testers this winter.
+- **Revenue:** undecided. Build so that a freemium tier is easy to add later (section 11).
+
+---
+
+## 2. Core user flows
+
+### Flow A: Plan a trip (chat)
+1. User types a request in a chat box on the home screen.
+2. Backend sends the text to the LLM **intent parser**, which returns a structured `TripRequest` (section 5).
+3. If a required field is missing (no date, no starting point), the app asks **one** short follow-up question.
+4. **Candidate search:** find every location matching the activity within the max drive time.
+5. **Conditions fetch:** get the forecast and conditions for each candidate (cached).
+6. **Scoring engine** scores each candidate (section 6).
+7. Pick the top candidate as the plan, and choose a backup (section 6.5).
+8. **Timing engine** computes leave-by, arrival and deadlines (section 6.4).
+9. **Gear engine** builds the packing list from rules (section 6.6).
+10. The LLM writes a **2–3 sentence summary** using only the computed numbers.
+11. Show the plan card. The user can **Save**, **Swap to backup**, or **See other options** (top 5 list).
+
+### Flow B: Saved trip, daily re-score
+- A scheduled job runs every morning (6:00 AM ET) and once in the evening.
+- It re-fetches conditions and re-scores every saved plan with a future date.
+- Each score is stored in `plan_score_history`.
+- The plan view shows a small score trend chart and a "what changed" line.
+- If the score falls below 50, or the backup now scores higher, flag the plan "Reconsider" and suggest a swap.
+
+### Flow C: "Today's best" card (Milestone 6)
+- Home screen card: the best outing for today and for the coming weekend, near the user's home base.
+- One tap turns it into a full plan (Flow A with the fields pre-filled).
+
+### Flow D: Smart alerts (Milestone 7)
+- Opt-in alerts, sent only when conditions are unusually good: "8–12 in. expected at Jay Peak Friday night", "Perfect hiking window Sunday: clear, 45°F, light wind at summit".
+- Hard limit: no more than 2 alerts per user per week by default.
+
+---
+
+## 3. Tech stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Framework | **Next.js (App Router) + TypeScript** | One codebase for frontend and API routes; easy deploy |
+| Styling | **Tailwind CSS** | Fast to adjust |
+| Maps | **Leaflet + react-leaflet**, GeoJSON | Already used in the hiking platform project |
+| Charts | **Chart.js** (react-chartjs-2) | Already familiar |
+| Database | **SQLite** via **Drizzle ORM** for dev | Simple; switch to Postgres (e.g. Neon/Supabase) for production without rewriting queries |
+| LLM | **Anthropic API** (`@anthropic-ai/sdk`) | Intent parsing + summaries. Model name lives in an env var |
+| Scheduling | `node-cron` script in dev; a hosted cron (Vercel Cron or similar) in prod | Daily re-score job |
+| Validation | **Zod** | Validate LLM output and API responses |
+| Testing | **Vitest** | Unit tests for the scoring, timing and gear engines |
+| Mobile | **PWA** (manifest + service worker) | Add to home screen on iPhone; no app store needed at first |
+
+Things to avoid in the MVP: user accounts (use one local user until Milestone 5), payments, native apps, microservices.
+
+---
+
+## 4. Folder structure
+
+```
+outing-planner/
+├── PROJECT_SPEC.md
+├── README.md
+├── .env.example
+├── drizzle.config.ts
+├── src/
+│   ├── app/                      # Next.js pages + API routes
+│   │   ├── page.tsx              # Home: chat box + today's best + saved trips
+│   │   ├── plan/[id]/page.tsx    # Plan detail view
+│   │   ├── explore/page.tsx      # Map of all locations
+│   │   └── api/
+│   │       ├── plan/route.ts     # POST: chat text -> plan
+│   │       ├── plans/route.ts    # GET saved plans, POST save
+│   │       ├── rescore/route.ts  # POST: trigger re-score (cron hits this)
+│   │       └── locations/route.ts
+│   ├── lib/
+│   │   ├── db/                   # schema.ts, client.ts, seed.ts
+│   │   ├── sources/              # API adapters (one file per source)
+│   │   │   ├── nws.ts
+│   │   │   ├── openMeteo.ts
+│   │   │   ├── snow.ts
+│   │   │   ├── routing.ts
+│   │   │   └── sun.ts
+│   │   ├── conditions/           # normalize source data -> Conditions object
+│   │   ├── engine/
+│   │   │   ├── score/
+│   │   │   │   ├── ski.ts
+│   │   │   │   ├── hike.ts
+│   │   │   │   └── common.ts
+│   │   │   ├── timing.ts
+│   │   │   ├── backup.ts
+│   │   │   ├── gear.ts
+│   │   │   └── planner.ts        # orchestrates everything
+│   │   ├── llm/
+│   │   │   ├── parseIntent.ts
+│   │   │   ├── summarize.ts
+│   │   │   └── prompts.ts
+│   │   ├── cache.ts
+│   │   └── config.ts             # all weights + thresholds live here
+│   └── components/               # PlanCard, ScoreBadge, ScoreTrend, MapView, ChatBox, GearList
+├── data/
+│   └── seed/
+│       ├── ski_areas.json
+│       ├── hikes.json
+│       └── food_stops.json
+├── scripts/
+│   ├── rescore.ts                # daily job
+│   └── validate-seed.ts          # checks coordinates fall inside the Northeast bounds
+└── tests/
+    ├── score.ski.test.ts
+    ├── score.hike.test.ts
+    ├── timing.test.ts
+    └── gear.test.ts
+```
+
+---
+
+## 5. Data model
+
+Use Drizzle schema in `src/lib/db/schema.ts`. Fields below are the starting point. Add fields as needed but keep the names.
+
+### `users`
+- `id`, `name`, `home_label` (e.g. "Waccabuc, NY"), `home_lat`, `home_lon`
+- `max_drive_minutes_default` (default 150)
+- `units` ("imperial" default)
+- `created_at`
+
+### `locations`
+One row per place you can go.
+- `id`, `slug`, `name`, `type`: `"ski_area" | "trailhead"`
+- `state`, `region` (e.g. "Catskills", "White Mountains", "Hudson Highlands")
+- `lat`, `lon`, `elevation_base_ft`, `elevation_summit_ft`
+- `managing_agency` (e.g. "NY DEC", "USFS White Mountain NF", "Westchester County Parks")
+- `official_map_url` (nullable), `website_url`
+- `parking_notes`, `pass_or_permit_notes`
+- `tags` (JSON array: "dog_friendly", "kid_friendly", "fire_tower", "night_skiing"…)
+- `is_active` (boolean)
+
+### `ski_details` (1:1 with ski_area locations)
+- `vertical_ft`, `trail_count`, `lift_count`, `snowmaking_pct` (approx)
+- `typical_open_hour`, `typical_close_hour` (e.g. 9, 16)
+- `pass_affiliations` (JSON: "Epic", "Ikon", "Indy", none)
+- `terrain_mix` (JSON: beginner/intermediate/advanced %)
+
+### `hike_details` (1:1 with trailhead locations; one row per named route)
+- `route_name`, `distance_mi`, `elevation_gain_ft`, `route_type` ("loop", "out_and_back", "point_to_point")
+- `difficulty` ("easy" | "moderate" | "hard" | "very_hard")
+- `exposure` ("sheltered" | "partial" | "above_treeline")
+- `summit_elevation_ft`
+- `seasonal_notes` (mud season, ice, closures)
+- `geojson_track` (nullable; added later)
+
+### `food_stops`
+- `id`, `name`, `lat`, `lon`, `near_location_ids` (JSON), `kind` ("breakfast", "apres", "brewery", "deli"), `notes`
+
+### `conditions_cache`
+- `key` (source + lat/lon rounded to 2 decimals + date), `source`, `payload_json`, `fetched_at`, `expires_at`
+
+### `trip_requests`
+Stores the parsed request so plans can be re-scored later.
+- `id`, `user_id`, `raw_text`, `parsed_json` (the `TripRequest`), `created_at`
+
+### `plans`
+- `id`, `user_id`, `trip_request_id`
+- `trip_date`, `activity`
+- `primary_location_id`, `backup_location_id`, `backup_type` ("alt_location" | "alt_day")
+- `current_score`, `status`: `"draft" | "saved" | "reconsider" | "completed" | "cancelled"`
+- `timing_json`, `gear_json`, `summary_text`
+- `created_at`, `updated_at`
+
+### `plan_score_history`
+- `id`, `plan_id`, `scored_at`, `score`, `backup_score`, `factors_json`, `change_note`
+
+### `TripRequest` (TypeScript type + Zod schema, the LLM's output)
+```ts
+type TripRequest = {
+  activities: ("ski" | "hike")[];          // one or more; the engine compares across them
+  date: string | null;                      // ISO date; null if missing
+  dateFlex: "exact" | "weekend" | "any_day_this_week";
+  start: { label: string; lat?: number; lon?: number } | null; // default = user home
+  maxDriveMinutes: number | null;           // default = user setting
+  mustBeBackBy: string | null;              // "17:00"
+  earliestDeparture: string | null;         // "06:00"
+  difficulty: "easy" | "moderate" | "hard" | "any";
+  groupNotes: string[];                     // "with my kid", "with dog", "beginner skier"
+  passes: string[];                         // "Ikon", "Epic", "Indy"
+  preferences: string[];                    // "fire tower", "avoid crowds", "views"
+  missingFields: string[];                  // what the parser could not determine
+};
+```
+
+---
+
+## 6. The engine (deterministic, no LLM)
+
+All weights, thresholds and constants live in `src/lib/config.ts` so the owner can tune them without hunting through code.
+
+### 6.1 Scoring structure (all activities)
+```
+score = clamp(0, 100, weighted_sum(factor_scores) - drive_penalty - preference_penalties)
+```
+- Each factor returns `{ name, score: 0–100, weight, reason: string }`.
+- **Hard stops** override the score. If any hard stop fires, the score becomes ≤ 25 and the plan is labeled **NO-GO**, with the reason shown first.
+- **Labels:** 80–100 **GREAT**, 65–79 **GOOD**, 50–64 **MARGINAL**, 26–49 **POOR**, ≤25 **NO-GO**.
+- Always return the full factor list, so the UI can show "why".
+
+### 6.2 Ski score (`engine/score/ski.ts`)
+| Factor | Default weight | Notes |
+|---|---|---|
+| New snow, last 72h | 25 | 0 in → 30 pts, 3 in → 60, 6 in → 85, 10+ in → 100 |
+| Snow expected during the trip day | 10 | Light snow during the day is a plus |
+| Base / surface quality proxy | 15 | Days since the last rain or freeze-thaw cycle; recent rain = icy |
+| Temperature | 15 | Ideal 18–32°F. Penalize below 5°F wind chill and above 40°F (slush) |
+| Wind | 15 | Summit gusts > 35 mph = lift-hold risk; > 50 mph = heavy penalty |
+| Rain / freezing rain | 15 | Any rain on the day = big penalty |
+| Crowd proxy | 5 | Saturday/holiday penalty; small mountains near NYC are hit hardest |
+
+**Hard stops (ski):** freezing rain during operating hours; sustained summit wind > 50 mph; the area is known closed (out of season).
+
+**Note:** resort-reported open terrain is not available at first. Leave a factor slot `open_terrain_pct` with weight 0 and a TODO. Add it once a reliable, permitted source is found.
+
+### 6.3 Hike score (`engine/score/hike.ts`)
+| Factor | Default weight | Notes |
+|---|---|---|
+| Precipitation | 25 | Probability and amount during the hiking window |
+| Summit wind | 15 | Use summit elevation. Above-treeline routes get double weight here |
+| Temperature / wind chill | 15 | At summit elevation, using the lapse rate (~3.5°F per 1,000 ft) |
+| Sky / visibility | 15 | Cloud cover + fog; matters more if "views" is in preferences |
+| Daylight fit | 15 | Is there enough daylight for the estimated duration + buffer? |
+| Trail surface | 10 | Recent rain = mud; snow/ice = microspikes needed (not a fail, but a gear flag and a small penalty for "easy" requests) |
+| Crowd proxy | 5 | Popular trailheads on weekends (parking fills early) |
+
+**Hard stops (hike):** thunderstorms forecast during the window on an exposed route; wind chill below −10°F on an above-treeline route; not enough daylight even with an early start; known trail or road closure.
+
+**Seasonal rule:** mud season (roughly mid-March to Memorial Day, VERIFY by state) flags high-elevation trails in VT/NH/Adirondacks with a warning, since agencies ask hikers to avoid them.
+
+### 6.4 Timing engine (`engine/timing.ts`)
+- **Drive time:** from the routing adapter (section 7). Add a `drive_buffer_minutes` (default 15).
+- **Hike duration estimate:** Naismith's rule: `hours = distance_mi / 2.5 + elevation_gain_ft / 2000`, then × difficulty factor (easy 1.0, moderate 1.1, hard 1.2, very_hard 1.3), plus × 1.25 if `groupNotes` mentions kids, plus × 1.2 in winter conditions.
+- **Ski window:** lift open → close from `ski_details`; the default plan is "first chair + 30 min" to "close – 30 min".
+- **Hike turnaround time:** `sunset – (descent time + 45 min safety buffer)`. Descent time ≈ 40% of the total estimate.
+- **Leave-by:** `target_start – drive_time – buffer`. If leave-by is before `earliestDeparture`, adjust and recalculate.
+- **Back-home time:** `end + drive_time + buffer`. If this is later than `mustBeBackBy`, the candidate fails or is shortened (shorter route or partial ski day). Say so in the reasons.
+- **Sunrise/sunset:** from the sun adapter.
+
+Output:
+```ts
+type Timing = {
+  leaveBy: string; arrive: string; startActivity: string;
+  turnaroundBy?: string; activityEnd: string; homeBy: string;
+  driveMinutes: number; sunrise: string; sunset: string;
+  warnings: string[];
+};
+```
+
+### 6.5 Backup engine (`engine/backup.ts`)
+Pick the backup in this order:
+1. **Alternate location, same day:** the highest-scoring candidate that is (a) a different location, (b) ideally in a different weather zone (more than 25 mi away, or a different region), and (c) within the drive limit. It must score ≥ 50.
+2. **Alternate day:** if `dateFlex` allows, the same location on the best other day in the window.
+3. If nothing scores ≥ 50, say so plainly: "No good backup this weekend. Consider postponing."
+
+### 6.6 Gear engine (`engine/gear.ts`)
+Rule-based. Each rule is `{ when: (conditions, request, location) => boolean, items: string[], reason: string }`. Starting rules:
+- Base kit for hiking: water, snacks, map/phone + battery, headlamp, first aid, layers.
+- Summit temp < 32°F → insulated layer, hat, gloves, hand warmers.
+- Snow/ice likely on the trail → microspikes, gaiters.
+- Above-treeline + wind > 25 mph → shell jacket, goggles, face covering.
+- Precipitation > 40% → rain shell, pack cover, dry change of clothes in the car.
+- Ski + temp < 15°F → face mask, goggles, hand/toe warmers.
+- Ski + spring conditions (> 40°F) → lighter layers, sunscreen.
+- Turnaround within 90 min of sunset → headlamp flagged as **required**.
+- Kids in the group → extra snacks, extra layers.
+- Dog in the group → dog water, leash; check `tags` for dog policy.
+
+Logistics section: parking notes, pass/permit notes, the nearest `food_stops` on the way home, and an `official_map_url` link if there is one.
+
+### 6.7 Multi-activity comparison
+If `activities` contains both ski and hike, score both and show **the best of each**, with a one-line verdict ("Skiing wins Saturday: 6 in. fresh at Gore, while summits are windy."). This side-by-side comparison is a core feature of the product.
+
+---
+
+## 7. Data sources (adapters in `src/lib/sources/`)
+
+Each adapter exports typed functions, handles errors, and uses `cache.ts`. Every adapter has a `mock` mode (env `USE_MOCK_DATA=true`) that returns fixture data, so the app works offline and in tests.
+
+| Adapter | Source | Use | Notes |
+|---|---|---|---|
+| `nws.ts` | National Weather Service API (`api.weather.gov`) | Hourly forecast, gridded data, alerts | Free. Requires a `User-Agent` header with contact info. Two-step: `/points/{lat},{lon}` → forecast URLs. Cache the points lookup for ~30 days. |
+| `openMeteo.ts` | Open-Meteo | Elevation-specific temp/wind, snowfall, multi-day | **VERIFY license:** the free tier is for non-commercial use. Fine for development; needs a paid plan if the app makes money. |
+| `snow.ts` | NOAA NOHRSC (National Snow Analyses) and/or forecast snowfall totals | Recent snowfall, snow depth | Start with forecast snowfall from Open-Meteo/NWS; add observed NOHRSC data later. Reuse logic from the NE snow project where possible. |
+| `routing.ts` | OpenRouteService (free key) for dev; consider Mapbox/Google later | Drive time from home to each location | Cache aggressively: home→location drive time barely changes. Store a `drive_minutes` matrix per user home. Live traffic later. |
+| `sun.ts` | Local calculation (`suncalc` npm package) | Sunrise/sunset | No API needed |
+
+**Rate-limit strategy:** for a request, first filter candidates by straight-line distance (rough drive estimate = miles × 1.4 min), then call routing only for the top ~15. Weather is fetched per location and cached for 1–3 hours.
+
+**Do not scrape** resort websites or trail apps. Only use sources that allow API access. Leave TODOs where a better source is needed.
+
+---
+
+## 8. LLM layer (`src/lib/llm/`)
+
+### 8.1 Rules
+- The model name comes from `ANTHROPIC_MODEL` in `.env` (use a fast, cheap model for parsing).
+- The LLM is used **only** for (a) parsing the chat request into a `TripRequest`, and (b) writing the plan summary from computed data.
+- All LLM output is validated with Zod. On failure: retry once, then fall back to a simple form UI.
+- The summary prompt receives the computed plan JSON and must not add facts that aren't in it. Write a test that checks every number in the summary appears in the input JSON.
+
+### 8.2 Intent parser prompt (starting draft, `prompts.ts`)
+```
+You convert a user's outdoor trip request into JSON matching the TripRequest schema.
+Today's date is {today}. The user's home base is {home_label}.
+Rules:
+- Only use information the user gave. Never guess locations, dates, or limits.
+- Resolve relative dates ("Saturday", "this weekend") to ISO dates using today's date.
+- If the user doesn't name an activity, include both "ski" and "hike".
+- List any field you could not determine in missingFields.
+- Output JSON only.
+```
+
+### 8.3 Summary prompt (starting draft)
+```
+Write a 2–3 sentence summary of this outing plan for the user.
+Use ONLY the facts in the JSON. Do not add conditions, distances, or times that are not in it.
+Lead with the recommendation and score label, then the single biggest reason, then the backup.
+Plain, friendly, no hype. No safety guarantees.
+JSON: {plan_json}
+```
+
+---
+
+## 9. Safety and liability (non-negotiable)
+
+- Never say a route or a line is "safe". Use "conditions look favorable" and show the factors.
+- Every hiking plan footer: "Conditions change fast in the mountains. Check official forecasts and turn back if conditions worsen."
+- Above-treeline routes in the Presidentials link to the Mount Washington Observatory higher-summits forecast and, in winter, the Mount Washington Avalanche Center.
+- **Backcountry skiing is NOT scored in the MVP.** When it's added later, it's an info layer only (snowfall, wind loading, avalanche center link) with no go/no-go score.
+- Show the data timestamp on every plan ("Forecast updated 6:04 AM").
+- Add a simple Terms/Disclaimer page before any public beta.
+
+---
+
+## 10. UI / screens
+
+Design: clean, mostly black and white with one accent color for score labels. Phone-first layout that widens into a two-column desktop view.
+
+1. **Home**
+   - Chat box at the top: "Where should I go Saturday?"
+   - "Today's best" card (Milestone 6)
+   - Saved trips list: name, date, score badge, trend arrow
+2. **Plan view**
+   - Header: location, date, big score badge + label
+   - "Why" list: factors sorted by impact, each with a one-line reason
+   - Timing strip: Leave by → Arrive → Start → Turnaround → Home
+   - Map: home, destination, backup, plus an official map link
+   - Backup card with its own score and a "Swap" button
+   - Gear checklist (tappable checkboxes)
+   - Logistics: parking, passes, food stop
+   - Score trend chart (once saved)
+   - "Other options" (top 5 alternatives)
+3. **Explore**: Leaflet map of every location, color-coded by today's score (computed lazily per viewport).
+4. **Settings**: home base, default max drive, units, passes owned.
+
+---
+
+## 11. Built for future revenue (don't build payments yet)
+
+Keep these seams in place so a paid tier can be added later without a rewrite:
+- A `plan_tier` field on `users` (`"free" | "pro"`), with feature checks through one `can(user, feature)` helper.
+- Likely free features: chat planning, plan view, 1 saved trip.
+- Likely pro features: unlimited saved trips with daily re-scoring, smart alerts, calendar integration, multi-day trips.
+- Log anonymous usage events (`plan_created`, `plan_saved`, `rescore_viewed`, `backup_swapped`) in an `events` table. This data will show which feature people actually come back for.
+
+---
+
+## 12. Milestones
+
+### Milestone 1: Skeleton + seed data
+- Next.js + TypeScript + Tailwind + Drizzle/SQLite project set up.
+- Schema from section 5 + migrations.
+- Seed files with a **starter set**, at least 15 ski areas and 20 hikes across the Northeast (suggestions below). **Look up and verify coordinates, elevations and stats.** Mark anything unverified with `"verified": false`.
+- `scripts/validate-seed.ts` checks that every coordinate falls inside the Northeast bounds (lat 38.8–47.5, lon −80.5 to −66.9) and that required fields exist.
+- Explore page: Leaflet map showing all seeded locations with popups.
+- **Done when:** `npm run dev` shows the map with every location, and the seed validator passes.
+
+**Seed suggestions, ski:** Hunter, Windham, Belleayre, Plattekill, Gore, Whiteface, Mount Snow, Stratton, Okemo, Killington, Sugarbush, Stowe, Jay Peak, Mad River Glen, Bromley, Magic, Loon, Cannon, Bretton Woods, Wildcat, Catamount, Butternut, Jiminy Peak, Mohawk Mountain, Thunder Ridge, Sugarloaf, Sunday River.
+
+**Seed suggestions, hike:** Slide Mountain (Catskills), Giant Ledge/Panther, Overlook Mountain, Kaaterskill Falls, Breakneck Ridge, Bear Mountain (NY), Anthony's Nose, Mount Beacon, Sam's Point (Minnewaska), Ward Pound Ridge Reservation loop, Cascade Mountain (Adirondacks), Mount Marcy, Mount Washington via Tuckerman Ravine, Franconia Ridge loop, Mount Monadnock, Mount Greylock, Bear Mountain (CT), Camel's Hump, Mount Mansfield, Mount Tammany (Delaware Water Gap).
+
+### Milestone 2: Conditions adapters
+- `nws.ts`, `openMeteo.ts`, `sun.ts`, `routing.ts` with caching + mock mode.
+- A normalized `Conditions` object per location per day (hourly temp, wind, gusts, precip probability/amount, snowfall, cloud cover, plus summit-adjusted values).
+- Debug page `/debug/conditions/[slug]` showing the raw and normalized data.
+- **Done when:** any seeded location shows a 7-day normalized forecast, and mock mode works with no network.
+
+### Milestone 3: Scoring, timing, gear and backup engines
+- Sections 6.1–6.7 implemented, with every weight in `config.ts`.
+- Vitest unit tests with hand-built fixtures: a powder day, a rain day, a windy summit day, a short-daylight December hike, a family hike.
+- **Done when:** all tests pass and a test script prints a ranked list for "Saturday, from Waccabuc, 150 min max".
+
+### Milestone 4: Chat → plan (the main feature)
+- `parseIntent.ts` + `summarize.ts` with Zod validation and the fallback form.
+- `POST /api/plan` runs the full pipeline from section 2, Flow A.
+- Home chat box + Plan view (section 10, items 1–2, without the trend chart).
+- **Done when:** typing "Big hike Saturday, back by 5" produces a complete plan card with score, reasons, timing, backup, gear and summary.
+
+### Milestone 5: Save + daily re-score
+- Save plans; `scripts/rescore.ts` + `/api/rescore`; `plan_score_history`.
+- Score trend chart, "what changed" note, "Reconsider" status and the swap-to-backup action.
+- Simple single-user setup first; add basic auth (e.g. email magic link) at the end of this milestone, before beta testers.
+- **Done when:** a saved plan shows at least two score points over two days, with a change note.
+
+### Milestone 6: "Today's best" card + PWA
+- The home card from Flow C.
+- PWA manifest, icons, offline shell; installable on iPhone.
+- **Done when:** the app can be added to the home screen and opens to today's best.
+
+### Milestone 7: Smart alerts
+- Alert rules (unusual snowfall, rare perfect hiking window), with the per-user weekly cap.
+- Start with email (e.g. Resend) or web push. Store alert history.
+
+### Milestone 8: Northeast-local depth (the edge)
+- Official park map overlays: reuse the georeferenced overlay work from the hiking platform (Slide Mountain Wilderness, Ward Pound Ridge first).
+- Seasonal rules per agency (mud season, closures).
+- Food stops dataset growth.
+
+### Later / parking lot
+- Road cycling (wind direction vs route heading, road surface temperature)
+- Backcountry ski info layer (no score; see section 9)
+- Calendar integration (Google/Apple): suggest trips in free blocks
+- Group planning
+- Multi-day trips + lodging
+- Affiliate links (gear, lift tickets), only if they don't bias recommendations
+- Native app wrapper
+
+---
+
+## 13. Environment variables (`.env.example`)
+```
+ANTHROPIC_API_KEY=
+ANTHROPIC_MODEL=
+NWS_USER_AGENT="outing-planner (your-email@example.com)"
+ORS_API_KEY=
+USE_MOCK_DATA=true
+DATABASE_URL=file:./dev.db
+DEFAULT_HOME_LABEL="Waccabuc, NY"
+DEFAULT_HOME_LAT=
+DEFAULT_HOME_LON=
+TZ=America/New_York
+```
+
+---
+
+## 14. Quality bar
+- TypeScript strict mode. No `any` in the engine.
+- Engine functions are pure (data in → result out), with no API calls inside them, so they're easy to test and tune.
+- Every score shown in the UI can be traced to its factors.
+- All times are displayed in America/New_York and stored in UTC.
+- README explains how to run the app, seed it, run tests and run the re-score job.
+
+---
+
+## 15. Open decisions (owner to fill in)
+- [ ] Product name and branding (TPK Labs product or its own brand)
+- [ ] First beta testers (who and how many)
+- [ ] First trip type to perfect end-to-end (e.g. "Saturday ski day from Westchester")
+- [ ] Hosting (Vercel + Neon Postgres is the default assumption)
+- [ ] Revenue model (see section 11)
+- [ ] Routing provider for production (cost vs traffic accuracy)
+
+---
+
+## Progress log
+_Claude Code: append an entry after each milestone (date, what was built, open VERIFY items, known issues)._
+
+### 2026-11-26 — Milestone 1: skeleton + seed data
+
+**Built**
+- Next.js 16.4 (App Router, Cache Components on) + TypeScript strict + Tailwind 4 + Drizzle ORM on SQLite (`@libsql/client`). Node 26 LTS installed to `~/.local/node`.
+- Project lives in `~/Open-Metro` (folder renamed to drop a trailing space). npm package name: `outing-planner`.
+- Schema (`src/lib/db/schema.ts`) for all section 5 tables plus `events`; migration `drizzle/0000_init.sql`.
+- Seed: 27 ski areas, 20 trailheads (20 routes), 3 starter food stops. `npm run db:seed` also creates the single local user (Waccabuc home).
+- `scripts/validate-seed.ts` (Zod): Northeast bounds, required fields, unique slugs, summit > base, vertical ≈ summit − base, food-stop slugs. Passes with 0 errors and 39 "unverified" warnings.
+- `/explore`: Leaflet map, blue = ski area, green = trailhead, popups with stats and links. `GET /api/locations`.
+
+**Owner decisions (2026-11-26)**
+- `hike_details` is **many routes per trailhead** (`location_id` foreign key), replacing the "1:1" wording in section 5. The seed has one route per trailhead for now.
+- Added now: `users.plan_tier`, `users.passes`, the `events` table, and `locations.verified`.
+- Seed all 27 suggested ski areas and all 20 hikes.
+
+**How the data was checked**
+- Ski stats (base, summit, vertical, trails, lifts, snowmaking) come from Wikipedia infoboxes, fetched 2026-11-26. Coordinates come from Wikipedia or OpenStreetMap, or are flagged as estimated. 9 of 27 ski areas are fully verified.
+- Hike summit elevations come from Wikipedia. Trailhead coordinates come from OpenStreetMap where it had a match (15 of 20).
+- **No hike route distance or elevation gain is verified yet.** They are typical published figures from memory, so all 20 hikes are `verified: false`.
+
+**Open VERIFY items**
+- Every route's distance and gain (check against official agency pages or maps).
+- Pass affiliations (Epic, Ikon, Indy) for 2026–27. They change every season, and Jay Peak, Mad River Glen, Cannon and Bretton Woods are left empty.
+- Estimated coordinates: Hunter, Whiteface (base), Loon (base), Wildcat, Sugarloaf, Catamount, Breakneck, Sam's Point, Ward Pound Ridge, Cascade, Bear Mtn CT.
+- Catamount: no source found for any stat.
+- Breakneck Ridge: current status during Hudson Highlands Fjord Trail construction.
+- Cascade: whether the trailhead has moved to Mt. Van Hoevenberg.
+- Mount Mansfield: whether the Route 108 trailhead is behind the winter road gate.
+- Stowe: Wikipedia's vertical (2,360) doesn't match its summit − base (2,160).
+- Waccabuc home coordinates (41.2987, −73.6012) are approximate.
+- Mud-season dates by state (section 6.3). Food stop coordinates are approximate.
+
+**Known issues**
+- Typical lift hours are defaults (mostly 9–16); not checked per resort.
+- `official_map_url` is empty for every location (Milestone 8 work).

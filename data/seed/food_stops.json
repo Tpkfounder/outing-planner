@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Phoenicia Diner",
+    "lat": 42.0811,
+    "lon": -74.3237,
+    "near_slugs": ["slide-mountain", "giant-ledge-panther", "belleayre"],
+    "kind": "breakfast",
+    "notes": "Route 28, Phoenicia. Starter entry; coordinates approximate.",
+    "verified": false
+  },
+  {
+    "name": "Noonmark Diner",
+    "lat": 44.1914,
+    "lon": -73.7868,
+    "near_slugs": ["cascade-mountain", "mount-marcy"],
+    "kind": "breakfast",
+    "notes": "Route 73, Keene Valley. Starter entry; coordinates approximate.",
+    "verified": false
+  },
+  {
+    "name": "The Alchemist (Stowe)",
+    "lat": 44.4728,
+    "lon": -72.7011,
+    "near_slugs": ["stowe", "mount-mansfield"],
+    "kind": "brewery",
+    "notes": "Cottage Club Rd, Stowe. Starter entry; coordinates approximate.",
+    "verified": false
+  }
+]

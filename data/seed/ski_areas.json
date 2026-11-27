@@ -1,0 +1,998 @@
+[
+  {
+    "slug": "hunter",
+    "name": "Hunter Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.203,
+    "lon": -74.2253,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3200,
+    "managing_agency": "Vail Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.huntermtn.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Hunter Mountain (ski area)' infobox (fetched 2026-11-26)",
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)"
+    ],
+    "ski": {
+      "vertical_ft": 1600,
+      "trail_count": 67,
+      "lift_count": 15,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Epic"
+      ],
+      "terrain_mix": {
+        "beginner": 25,
+        "intermediate": 30,
+        "advanced": 45
+      }
+    }
+  },
+  {
+    "slug": "windham",
+    "name": "Windham Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.2987,
+    "lon": -74.2573,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 3100,
+    "managing_agency": "Windham Mountain Club",
+    "official_map_url": null,
+    "website_url": "https://www.windhammountainclub.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Windham Mountain Club' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "public ticket availability under the club model"
+    ],
+    "ski": {
+      "vertical_ft": 1600,
+      "trail_count": 54,
+      "lift_count": 11,
+      "snowmaking_pct": 97,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": {
+        "beginner": 20,
+        "intermediate": 48,
+        "advanced": 32
+      }
+    }
+  },
+  {
+    "slug": "belleayre",
+    "name": "Belleayre Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.12994,
+    "lon": -74.506,
+    "elevation_base_ft": 2025,
+    "elevation_summit_ft": 3429,
+    "managing_agency": "NY ORDA",
+    "official_map_url": null,
+    "website_url": "https://www.belleayre.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket or ORDA season pass (VERIFY pass partnerships).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Belleayre Mountain' infobox (fetched 2026-11-26)",
+      "Coords: OpenStreetMap (Nominatim)"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 1404,
+      "trail_count": 62,
+      "lift_count": 9,
+      "snowmaking_pct": 96,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "plattekill",
+    "name": "Plattekill Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.290251,
+    "lon": -74.653678,
+    "elevation_base_ft": 2400,
+    "elevation_summit_ft": 3500,
+    "managing_agency": "Plattekill Mountain (independent)",
+    "official_map_url": null,
+    "website_url": "https://plattekill.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Plattekill Mountain' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "lift count",
+      "operating days (weekends/holidays)"
+    ],
+    "ski": {
+      "vertical_ft": 1100,
+      "trail_count": 40,
+      "lift_count": null,
+      "snowmaking_pct": 75,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Indy"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "gore",
+    "name": "Gore Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 43.6749,
+    "lon": -74.02319,
+    "elevation_base_ft": 998,
+    "elevation_summit_ft": 3600,
+    "managing_agency": "NY ORDA",
+    "official_map_url": null,
+    "website_url": "https://goremountain.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket or ORDA season pass (VERIFY pass partnerships).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Gore Mountain (ski resort)' infobox (fetched 2026-11-26)",
+      "Coords: OpenStreetMap (Nominatim)",
+      "OSM point is the ski area centroid, base lodge is about 1.5 km east"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2537,
+      "trail_count": 110,
+      "lift_count": 14,
+      "snowmaking_pct": 97,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "whiteface",
+    "name": "Whiteface Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.353,
+    "lon": -73.859,
+    "elevation_base_ft": 1220,
+    "elevation_summit_ft": 4386,
+    "managing_agency": "NY ORDA",
+    "official_map_url": null,
+    "website_url": "https://whiteface.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket or ORDA season pass (VERIFY pass partnerships).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Whiteface Mountain' infobox (fetched 2026-11-26)",
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)"
+    ],
+    "ski": {
+      "vertical_ft": 3166,
+      "trail_count": 94,
+      "lift_count": 11,
+      "snowmaking_pct": null,
+      "typical_open_hour": 8,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": {
+        "beginner": 24,
+        "intermediate": 46,
+        "advanced": 30
+      }
+    }
+  },
+  {
+    "slug": "mount-snow",
+    "name": "Mount Snow",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.959,
+    "lon": -72.922,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 3600,
+    "managing_agency": "Vail Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.mountsnow.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Mount Snow' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "vertical (computed from summit minus base)"
+    ],
+    "ski": {
+      "vertical_ft": 1700,
+      "trail_count": 86,
+      "lift_count": 19,
+      "snowmaking_pct": 83,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Epic"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "stratton",
+    "name": "Stratton Mountain",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.11417,
+    "lon": -72.90667,
+    "elevation_base_ft": 1872,
+    "elevation_summit_ft": 3875,
+    "managing_agency": "Alterra Mountain Company",
+    "official_map_url": null,
+    "website_url": "https://www.stratton.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Stratton Mountain Resort' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2003,
+      "trail_count": 99,
+      "lift_count": 13,
+      "snowmaking_pct": 95,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "okemo",
+    "name": "Okemo Mountain",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.40139,
+    "lon": -72.71667,
+    "elevation_base_ft": 1134,
+    "elevation_summit_ft": 3344,
+    "managing_agency": "Vail Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.okemo.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Okemo Mountain' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2200,
+      "trail_count": 123,
+      "lift_count": 20,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Epic"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "killington",
+    "name": "Killington",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.626,
+    "lon": -72.798,
+    "elevation_base_ft": 1165,
+    "elevation_summit_ft": 4241,
+    "managing_agency": "Killington Resort (independent since 2024)",
+    "official_map_url": null,
+    "website_url": "https://www.killington.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Killington Ski Resort' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "lift count"
+    ],
+    "ski": {
+      "vertical_ft": 3076,
+      "trail_count": 155,
+      "lift_count": null,
+      "snowmaking_pct": 71,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "sugarbush",
+    "name": "Sugarbush",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 44.13722,
+    "lon": -72.90667,
+    "elevation_base_ft": 1483,
+    "elevation_summit_ft": 4083,
+    "managing_agency": "Alterra Mountain Company",
+    "official_map_url": null,
+    "website_url": "https://www.sugarbush.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Sugarbush Resort' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2600,
+      "trail_count": 111,
+      "lift_count": 16,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "stowe",
+    "name": "Stowe",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.53194,
+    "lon": -72.7875,
+    "elevation_base_ft": 1559,
+    "elevation_summit_ft": 3719,
+    "managing_agency": "Vail Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.stowe.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Stowe Mountain Resort' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2360,
+      "trail_count": 116,
+      "lift_count": 12,
+      "snowmaking_pct": 83,
+      "typical_open_hour": 8,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Epic"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "jay-peak",
+    "name": "Jay Peak",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.93754,
+    "lon": -72.50406,
+    "elevation_base_ft": 1815,
+    "elevation_summit_ft": 3862,
+    "managing_agency": "Jay Peak Resort",
+    "official_map_url": null,
+    "website_url": "https://jaypeakresort.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Jay Peak Resort' infobox (fetched 2026-11-26)",
+      "Coords: OpenStreetMap (Nominatim)"
+    ],
+    "verify": [
+      "pass affiliation"
+    ],
+    "ski": {
+      "vertical_ft": 2153,
+      "trail_count": 81,
+      "lift_count": 9,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "mad-river-glen",
+    "name": "Mad River Glen",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 44.20083,
+    "lon": -72.92444,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3637,
+    "managing_agency": "Mad River Glen Cooperative",
+    "official_map_url": null,
+    "website_url": "https://www.madriverglen.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "skiers_only"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Mad River Glen' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "pass affiliation"
+    ],
+    "ski": {
+      "vertical_ft": 2037,
+      "trail_count": 60,
+      "lift_count": 5,
+      "snowmaking_pct": 15,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "bromley",
+    "name": "Bromley Mountain",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.2275,
+    "lon": -72.9386,
+    "elevation_base_ft": 1950,
+    "elevation_summit_ft": 3284,
+    "managing_agency": "Bromley Mountain (independent)",
+    "official_map_url": null,
+    "website_url": "https://www.bromley.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Bromley Mountain' infobox (fetched 2026-11-26)",
+      "Coords: OpenStreetMap (Nominatim)"
+    ],
+    "verify": [
+      "lift count",
+      "snowmaking"
+    ],
+    "ski": {
+      "vertical_ft": 1334,
+      "trail_count": 47,
+      "lift_count": null,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "magic",
+    "name": "Magic Mountain",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.19278,
+    "lon": -72.76,
+    "elevation_base_ft": 1350,
+    "elevation_summit_ft": 2850,
+    "managing_agency": "Magic Mountain (independent)",
+    "official_map_url": null,
+    "website_url": "https://magicmtn.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Magic Mountain Ski Area' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 1500,
+      "trail_count": 39,
+      "lift_count": 6,
+      "snowmaking_pct": 50,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Indy"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "loon",
+    "name": "Loon Mountain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0566,
+    "lon": -71.6302,
+    "elevation_base_ft": 860,
+    "elevation_summit_ft": 3050,
+    "managing_agency": "Boyne Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.loonmtn.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Loon Mountain Ski Resort' infobox (fetched 2026-11-26)",
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)"
+    ],
+    "ski": {
+      "vertical_ft": 2190,
+      "trail_count": 73,
+      "lift_count": 13,
+      "snowmaking_pct": 86,
+      "typical_open_hour": 8,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": {
+        "beginner": 19,
+        "intermediate": 53,
+        "advanced": 28
+      }
+    }
+  },
+  {
+    "slug": "cannon",
+    "name": "Cannon Mountain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.15778,
+    "lon": -71.69889,
+    "elevation_base_ft": 1850,
+    "elevation_summit_ft": 4080,
+    "managing_agency": "NH State Parks",
+    "official_map_url": null,
+    "website_url": "https://www.cannonmt.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Cannon Mountain Ski Area' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "trail count",
+      "pass affiliation"
+    ],
+    "ski": {
+      "vertical_ft": 2230,
+      "trail_count": null,
+      "lift_count": 10,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "bretton-woods",
+    "name": "Bretton Woods",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.25972,
+    "lon": -71.46222,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3100,
+    "managing_agency": "Omni Mount Washington Resort",
+    "official_map_url": null,
+    "website_url": "https://www.brettonwoods.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Bretton Woods Mountain Resort' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "pass affiliation"
+    ],
+    "ski": {
+      "vertical_ft": 1500,
+      "trail_count": 102,
+      "lift_count": 9,
+      "snowmaking_pct": 92,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "wildcat",
+    "name": "Wildcat Mountain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2636,
+    "lon": -71.2393,
+    "elevation_base_ft": 1950,
+    "elevation_summit_ft": 4062,
+    "managing_agency": "Vail Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.skiwildcat.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Wildcat Mountain Ski Area' infobox (fetched 2026-11-26)",
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)"
+    ],
+    "ski": {
+      "vertical_ft": 2112,
+      "trail_count": 49,
+      "lift_count": 5,
+      "snowmaking_pct": 90,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Epic"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "catamount",
+    "name": "Catamount",
+    "state": "NY",
+    "region": "Berkshires & Taconics",
+    "lat": 42.1709,
+    "lon": -73.4775,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": 2000,
+    "managing_agency": "Catamount Mountain Resort (independent)",
+    "official_map_url": null,
+    "website_url": "https://catamountski.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "night_skiing"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)",
+      "all stats (no source found)",
+      "straddles the NY-MA line"
+    ],
+    "ski": {
+      "vertical_ft": 1000,
+      "trail_count": null,
+      "lift_count": null,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 21,
+      "pass_affiliations": [
+        "Indy"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "butternut",
+    "name": "Ski Butternut",
+    "state": "MA",
+    "region": "Berkshires & Taconics",
+    "lat": 42.17806,
+    "lon": -73.31694,
+    "elevation_base_ft": 820,
+    "elevation_summit_ft": 1800,
+    "managing_agency": "Ski Butternut (independent)",
+    "official_map_url": null,
+    "website_url": "https://www.skibutternut.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Ski Butternut' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 1000,
+      "trail_count": 22,
+      "lift_count": 9,
+      "snowmaking_pct": 100,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Indy"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "jiminy-peak",
+    "name": "Jiminy Peak",
+    "state": "MA",
+    "region": "Berkshires & Taconics",
+    "lat": 42.55083,
+    "lon": -73.29083,
+    "elevation_base_ft": 1245,
+    "elevation_summit_ft": 2375,
+    "managing_agency": "Jiminy Peak (independent)",
+    "official_map_url": null,
+    "website_url": "https://www.jiminypeak.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "night_skiing"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Jiminy Peak (ski area)' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "night skiing schedule"
+    ],
+    "ski": {
+      "vertical_ft": 1150,
+      "trail_count": 45,
+      "lift_count": 9,
+      "snowmaking_pct": null,
+      "typical_open_hour": 9,
+      "typical_close_hour": 21,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "mohawk",
+    "name": "Mohawk Mountain",
+    "state": "CT",
+    "region": "Litchfield Hills",
+    "lat": 41.83675,
+    "lon": -73.31342,
+    "elevation_base_ft": null,
+    "elevation_summit_ft": null,
+    "managing_agency": "Mohawk Mountain (independent)",
+    "official_map_url": null,
+    "website_url": "https://www.mohawkmtn.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "night_skiing",
+      "kid_friendly",
+      "close_to_home"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Mohawk Mountain Ski Area' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "base and summit elevation"
+    ],
+    "ski": {
+      "vertical_ft": 650,
+      "trail_count": 27,
+      "lift_count": 8,
+      "snowmaking_pct": 99,
+      "typical_open_hour": 9,
+      "typical_close_hour": 21,
+      "pass_affiliations": [],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "thunder-ridge",
+    "name": "Thunder Ridge",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.50722,
+    "lon": -73.58111,
+    "elevation_base_ft": 477,
+    "elevation_summit_ft": 880,
+    "managing_agency": "Thunder Ridge (independent)",
+    "official_map_url": null,
+    "website_url": "https://www.thunderridgeski.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [
+      "night_skiing",
+      "kid_friendly",
+      "close_to_home"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Thunder Ridge Ski Area' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [
+      "base elevation (computed from summit minus vertical)"
+    ],
+    "ski": {
+      "vertical_ft": 403,
+      "trail_count": 21,
+      "lift_count": 7,
+      "snowmaking_pct": 90,
+      "typical_open_hour": 9,
+      "typical_close_hour": 21,
+      "pass_affiliations": [
+        "Indy"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "sugarloaf",
+    "name": "Sugarloaf",
+    "state": "ME",
+    "region": "Western Maine Mountains",
+    "lat": 45.0544,
+    "lon": -70.3088,
+    "elevation_base_ft": 1417,
+    "elevation_summit_ft": 4237,
+    "managing_agency": "Boyne Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.sugarloaf.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Stats: Wikipedia 'Sugarloaf (ski resort)' infobox (fetched 2026-11-26)",
+      "Coords: estimated base area, not cross-checked"
+    ],
+    "verify": [
+      "coordinates (estimated base area)"
+    ],
+    "ski": {
+      "vertical_ft": 2820,
+      "trail_count": 176,
+      "lift_count": 15,
+      "snowmaking_pct": 95,
+      "typical_open_hour": 8,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": null
+    }
+  },
+  {
+    "slug": "sunday-river",
+    "name": "Sunday River",
+    "state": "ME",
+    "region": "Western Maine Mountains",
+    "lat": 44.4734,
+    "lon": -70.8569,
+    "elevation_base_ft": 800,
+    "elevation_summit_ft": 3140,
+    "managing_agency": "Boyne Resorts",
+    "official_map_url": null,
+    "website_url": "https://www.sundayriver.com/",
+    "parking_notes": null,
+    "pass_or_permit_notes": "Lift ticket required. Pass affiliations change every season (VERIFY).",
+    "tags": [],
+    "is_active": true,
+    "verified": true,
+    "sources": [
+      "Stats: Wikipedia 'Sunday River (ski resort)' infobox (fetched 2026-11-26)",
+      "Coords: Wikipedia article coordinates"
+    ],
+    "verify": [],
+    "ski": {
+      "vertical_ft": 2340,
+      "trail_count": 135,
+      "lift_count": 20,
+      "snowmaking_pct": 95,
+      "typical_open_hour": 9,
+      "typical_close_hour": 16,
+      "pass_affiliations": [
+        "Ikon"
+      ],
+      "terrain_mix": null
+    }
+  }
+]
