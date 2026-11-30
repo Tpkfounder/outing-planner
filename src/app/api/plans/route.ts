@@ -36,3 +36,6 @@ export async function POST(req: Request) {
     return Response.json({ error: err instanceof Error ? err.message : "Failed" }, { status: 400 });
   }
 }
+
+/** Live forecasts for many locations can take a while on a cold cache (Vercel default is lower). */
+export const maxDuration = 120;

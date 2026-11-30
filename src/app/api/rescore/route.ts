@@ -16,3 +16,6 @@ async function handle(req: Request) {
 
 export const GET = handle;
 export const POST = handle;
+
+/** Live forecasts for many locations can take a while on a cold cache (Vercel default is lower). */
+export const maxDuration = 120;
