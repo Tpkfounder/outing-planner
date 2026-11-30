@@ -70,3 +70,115 @@ export const SNOW_72H_CUTOFF_HOUR = 8;
 
 /** Rough drive estimate before routing (spec section 7): straight-line miles × this many minutes. */
 export const ROUGH_DRIVE_MIN_PER_MILE = 1.4;
+
+// ---------------------------------------------------------------------------
+// Milestone 3: engine weights and thresholds (spec section 6). Tune here.
+// Piecewise curves are [input, points] pairs; values between points are interpolated.
+// ---------------------------------------------------------------------------
+
+export type Curve = readonly (readonly [number, number])[];
+
+/** Score labels (spec 6.1). A hard stop caps the score at NO_GO_MAX. */
+export const LABELS = { GREAT: 80, GOOD: 65, MARGINAL: 50, POOR: 26 } as const;
+export const NO_GO_MAX = 25;
+
+/** Drive penalty: points off per DRIVE_PENALTY.per minutes beyond DRIVE_PENALTY.freeMinutes. */
+export const DRIVE_PENALTY = { freeMinutes: 60, per: 30, points: 1 } as const;
+export const DEFAULT_MAX_DRIVE_MINUTES = 150;
+/** Extra margin on the straight-line pre-filter before real routing (spec 7: route only the top ~15). */
+export const PREFILTER = { slack: 1.2, routeTopN: 15 } as const;
+
+export const DRIVE_BUFFER_MIN = 15; // spec 6.4
+
+export const SKI = {
+  weights: { newSnow72h: 25, snowDuringDay: 10, baseQuality: 15, temperature: 15, wind: 15, rain: 15, crowds: 5, openTerrain: 0, mountainSize: 10 },
+  /** Added 2026-11-30 (not in the original spec table): vertical ft → points. Set the weight to 0 to disable. */
+  mountainSizeCurve: [[300, 30], [1000, 60], [2000, 90], [3000, 100]] as Curve,
+  /** Default plan ends by this hour even where night skiing runs later. */
+  dayCloseHour: 16,
+  newSnowCurve: [[0, 30], [3, 60], [6, 85], [10, 100]] as Curve,
+  snowDuringDayCurve: [[0, 50], [0.5, 85], [2, 100], [6, 100], [12, 70]] as Curve,
+  /** Hours since the last rain → surface points (recent rain = icy). */
+  baseQualityCurve: [[0, 20], [24, 30], [48, 45], [96, 70], [168, 85]] as Curve,
+  /** Fresh snow (in, last 72 h) that resurfaces the base. */
+  resurfaceSnowIn: 3,
+  temperatureCurve: [[-10, 20], [5, 50], [18, 100], [32, 100], [40, 65], [50, 35]] as Curve,
+  windChillHard: -10,
+  windChillSoft: 5,
+  gustCurve: [[20, 100], [35, 75], [50, 30], [65, 5]] as Curve,
+  /** Sustained summit wind (mph) that is a hard stop (spec 6.2). */
+  hardStopSustainedWind: 50,
+  /** "Any rain on the day = big penalty" (spec 6.2): base points + per inch, capped. */
+  rainPenalty: { base: 10, perIn: 40, max: 30 },
+  crowd: { saturdayOrHoliday: 40, sunday: 60, weekday: 95, smallHillVerticalFt: 1200, smallHillExtra: 15 },
+  startAfterOpenMin: 30,
+  endBeforeCloseMin: 30,
+  minSkiHours: 2,
+  /** Rough season, MM-DD. VERIFY: varies by resort and snow year. */
+  season: { opens: "11-15", closes: "04-20" },
+} as const;
+
+export const HIKE = {
+  weights: { precipitation: 25, summitWind: 15, temperature: 15, sky: 15, daylight: 15, surface: 10, crowds: 5 },
+  aboveTreelineWindMultiplier: 2,
+  viewsSkyMultiplier: 1.5,
+  precipProbCurve: [[0, 100], [20, 90], [40, 65], [60, 40], [80, 20], [100, 10]] as Curve,
+  precipAmountPenaltyPerIn: 60,
+  summitGustCurve: [[0, 100], [20, 90], [30, 70], [40, 45], [50, 25], [60, 10]] as Curve,
+  windChillCurve: [[-20, 0], [-10, 15], [0, 35], [15, 60], [25, 80], [35, 100]] as Curve,
+  heatCurve: [[70, 100], [85, 70], [95, 35]] as Curve,
+  cloudCurve: [[0, 100], [50, 75], [90, 35], [100, 25]] as Curve,
+  daylightBufferCurve: [[0, 20], [30, 55], [60, 80], [120, 100]] as Curve,
+  crowd: { weekend: 60, weekday: 95 },
+  hardStopWindChillAboveTreeline: -10,
+  /** Naismith (spec 6.4). */
+  naismith: { mph: 2.5, ftPerHour: 2000 },
+  difficultyFactor: { easy: 1.0, moderate: 1.1, hard: 1.2, very_hard: 1.3 },
+  kidsFactor: 1.25,
+  winterFactor: 1.2,
+  descentShare: 0.4,
+  safetyBufferMin: 45,
+  defaultStart: "08:00",
+  /** Mud season (spec 6.3). VERIFY by state. */
+  mudSeason: { from: "03-15", to: "05-31", states: ["VT", "NH"], regions: ["Adirondacks"], minElevationFt: 2500 },
+} as const;
+
+export const RIDE = {
+  weights: { precipitation: 20, temperature: 20, wind: 20, surface: 15, daylight: 10, traffic: 10, sky: 5 },
+  temperatureCurve: [[25, 0], [35, 15], [40, 30], [50, 70], [55, 100], [75, 100], [85, 75], [90, 50], [98, 20]] as Curve,
+  windCurve: [[0, 100], [8, 90], [15, 65], [20, 45], [25, 25], [30, 10]] as Curve,
+  headwindHomeMph: 8,
+  headwindHomePenalty: 10,
+  tailwindHomeBonus: 5,
+  traffic: { low: 95, moderate: 75, high: 50, weekendHigh: 35, foliageExtra: 15 },
+  foliage: { from: "09-20", to: "10-20" },
+  hardStopSustainedWind: 25,
+  /** Wait for roads to reach this temperature before starting, if the day allows. */
+  minStartTempF: 35,
+  avgSpeedMph: 14,
+  climbFtPerHour: 1500,
+  stopMinPerHour: 10,
+  defaultStart: "09:00",
+  latestStart: "13:00",
+  /** Ride from home when the start is this close (spec 6.3b). */
+  fromHomeMaxDriveMin: 20,
+  lightsWithinMinOfSunset: 60,
+  /** High summit roads assumed closed outside this window. VERIFY per road. */
+  summitRoadSeason: { opens: "05-25", closes: "10-20", minElevationFt: 3000 },
+} as const;
+
+/** Backup engine (spec 6.5). */
+export const BACKUP = { minScore: 50, differentZoneMiles: 25 } as const;
+
+/** Preference penalties (spec 6.1). */
+export const PREFERENCE = {
+  difficultyOffByOne: 4,
+  difficultyOffByTwo: 10,
+  kidsOnVeryHard: 15,
+  dogNotAllowed: 30,
+  passNotHonored: 5,
+  missingWantedFeature: 3,
+} as const;
+
+/** US holidays treated like Saturdays for crowds (MM-DD, fixed dates only). VERIFY: add floating holidays. */
+export const HOLIDAYS = ["01-01", "07-04", "12-24", "12-25", "12-26", "12-31"] as const;

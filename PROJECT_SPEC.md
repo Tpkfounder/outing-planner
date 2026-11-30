@@ -275,6 +275,11 @@ score = clamp(0, 100, weighted_sum(factor_scores) - drive_penalty - preference_p
 | Wind | 15 | Summit gusts > 35 mph = lift-hold risk; > 50 mph = heavy penalty |
 | Rain / freezing rain | 15 | Any rain on the day = big penalty |
 | Crowd proxy | 5 | Saturday/holiday penalty; small mountains near NYC are hit hardest |
+| Mountain size | 10 | **Added 2026-11-30** (Milestone 3): vertical 300 ft → 30, 1,000 → 60, 2,000 → 90, 3,000+ → 100. Without it, a 400 ft hill near home outranked the Catskills. Set the weight to 0 in `config.ts` to remove it. |
+
+Rain also costs a direct penalty (10 points + 40 per inch, max 30) on top of the factor, so a rainy day can't land in MARGINAL on the other factors alone.
+
+Night-skiing areas still default to a daytime plan, ending by 4 PM (`SKI.dayCloseHour`).
 
 **Hard stops (ski):** freezing rain during operating hours; sustained summit wind > 50 mph; the area is known closed (out of season).
 
@@ -345,7 +350,7 @@ Rule-based. Each rule is `{ when: (conditions, request, location) => boolean, it
 - Precipitation > 40% → rain shell, pack cover, dry change of clothes in the car.
 - Ski + temp < 15°F → face mask, goggles, hand/toe warmers.
 - Ski + spring conditions (> 40°F) → lighter layers, sunscreen.
-- Turnaround within 90 min of sunset → headlamp flagged as **required**.
+- Planned finish within 90 min of sunset → headlamp flagged as **required**. (Was "turnaround"; the computed turnaround is the latest safe one, always ≥ 45 min before sunset, so the rule never fired. Changed 2026-11-30.)
 - Kids in the group → extra snacks, extra layers.
 - Dog in the group → dog water, leash; check `tags` for dog policy.
 - Base kit for road cycling: helmet, water bottles, spare tube, pump/CO2, tire levers, phone, ID/cash.

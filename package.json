@@ -14,7 +14,10 @@
     "db:reset": "rm -f dev.db && drizzle-kit migrate && tsx src/lib/db/seed.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "conditions:check": "tsx scripts/check-conditions.ts",
-    "cache:clear": "tsx scripts/clear-cache.ts"
+    "cache:clear": "tsx scripts/clear-cache.ts",
+    "rank": "tsx scripts/rank.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
@@ -30,7 +33,7 @@
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/leaflet": "^1.9.23",
-    "@types/node": "^20",
+    "@types/node": "^26.6.11",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/suncalc": "^1.9.2",
@@ -40,6 +43,7 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   }
 }
