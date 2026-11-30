@@ -2,7 +2,9 @@
 
 Plans skiing and hiking outings in the Northeast US. **`PROJECT_SPEC.md` is the source of truth**; read it first.
 
-Current state: **Milestone 2** — conditions adapters (Open-Meteo, NWS, sunrise/sunset, drive time) with caching and mock mode, plus a debug page. Milestone 1 (schema, seed data, Explore map) is done.
+Current state: **Milestones 1–6** — seed data and map, conditions adapters, the scoring engine, chat → plan, saved plans with daily re-scoring, "Today's best" and an installable phone app (PWA).
+
+**Try it:** `npm run dev`, open http://localhost:3000, type "Big hike Saturday, back by 5".
 
 ## Requirements
 
@@ -31,6 +33,9 @@ npm run dev               # http://localhost:3000/explore
 | `npm run db:reset` | Delete `dev.db`, migrate, and seed |
 | `npm run conditions:check` | Fetch and normalize a 7-day forecast for every location and sanity-check it. Add `-- --live` to use the real APIs, `-- --mock` to force fixtures, or list slugs to check only those. In mock mode any network call fails the check. |
 | `npm run cache:clear` | Empty `conditions_cache` so the next request fetches fresh data |
+| `npm test` | Vitest: engine, timing, gear, planner, summary grounding and parser tests |
+| `npm run rank` | Ranked list for Saturday from home (`-- --date YYYY-MM-DD --activities ski,hike --max 120 --back 17:00 --live`) |
+| `npm run rescore` | Re-score all saved plans once (`-- --watch` keeps running: 6 AM and 6 PM ET) |
 | `npm run typecheck` | TypeScript strict check |
 | `npm run lint` | ESLint |
 
@@ -65,6 +70,22 @@ All external calls go through `src/lib/sources/` (one file per source) and are c
 **Debug pages:** `/debug/conditions` lists every location; `/debug/conditions/<slug>` shows the 7-day summary, hourly detail and raw responses. Map popups link to it ("Conditions").
 
 The normalized shape is in `src/lib/conditions/types.ts`. Summit values use the lapse rate (3.5°F per 1,000 ft) for temperature and blend base wind toward 850 hPa wind by elevation. Both are tunable in `src/lib/config.ts`.
+
+## How a plan is made
+
+1. `POST /api/plan` with chat text → `src/lib/llm/parseIntent.ts` turns it into a `TripRequest` (Claude with a Zod-validated structured output; without `ANTHROPIC_API_KEY`, a rule-based parser). One follow-up question if there's no date.
+2. `src/lib/planService.ts` finds candidates within the drive limit and loads their conditions.
+3. `src/lib/engine/` (pure, tested) scores every candidate, plans timing, picks a backup and builds the gear list. All weights live in `src/lib/config.ts`.
+4. `src/lib/llm/summarize.ts` writes a 2–3 sentence summary from the computed facts only; if the text contains any number not in the facts, the template summary is used instead.
+5. The plan is stored in `plans.result_json` and shown at `/plan/[id]`.
+
+Saved plans are re-scored by `npm run rescore` (local) or Vercel Cron → `/api/rescore` (production). A drop below 50, or the backup scoring higher, flags the plan **Reconsider**.
+
+## Deploying (Vercel + Turso)
+
+Production can't keep a SQLite file, so it uses Turso (hosted SQLite, same driver). Set these in Vercel: `DATABASE_URL` (libsql://…) and `DATABASE_AUTH_TOKEN` (or the integration's `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`), `APP_PASSWORD`, `CRON_SECRET`, plus the optional API keys above. Create the tables and seed once from your Mac with those two database variables set: `npm run db:migrate && npm run db:seed`.
+
+The Vercel Hobby plan runs cron jobs once a day, so `vercel.json` re-scores at 11:00 UTC (6 AM ET in winter). The spec's evening run needs Vercel Pro or an outside scheduler hitting `/api/rescore` with `Authorization: Bearer $CRON_SECRET`.
 
 ## Database
 

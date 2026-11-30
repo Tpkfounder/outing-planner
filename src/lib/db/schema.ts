@@ -149,6 +149,8 @@ export const plans = sqliteTable("plans", {
   timingJson: text("timing_json", { mode: "json" }),
   gearJson: text("gear_json", { mode: "json" }),
   summaryText: text("summary_text"),
+  /** The full stored plan (all activities, options, backup, gear) — see src/lib/plan/stored.ts. */
+  resultJson: text("result_json", { mode: "json" }),
   createdAt: createdAt(),
   updatedAt: createdAt().$onUpdate(() => new Date().toISOString()),
 });

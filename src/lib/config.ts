@@ -172,8 +172,8 @@ export const BACKUP = { minScore: 50, differentZoneMiles: 25 } as const;
 
 /** Preference penalties (spec 6.1). */
 export const PREFERENCE = {
-  difficultyOffByOne: 4,
-  difficultyOffByTwo: 10,
+  difficultyOffByOne: 12,
+  difficultyOffByTwo: 22,
   kidsOnVeryHard: 15,
   dogNotAllowed: 30,
   passNotHonored: 5,

@@ -17,14 +17,19 @@
     "cache:clear": "tsx scripts/clear-cache.ts",
     "rank": "tsx scripts/rank.ts",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "rescore": "tsx scripts/rescore.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
     "@libsql/client": "^0.18.0",
+    "chart.js": "^4.6.2",
     "drizzle-orm": "^0.45.4",
     "leaflet": "^1.9.4",
     "next": "16.4.6",
+    "node-cron": "^4.6.0",
     "react": "19.3.0",
+    "react-chartjs-2": "^5.3.1",
     "react-dom": "19.3.0",
     "react-leaflet": "^5.0.0",
     "suncalc": "^2.1.4",
