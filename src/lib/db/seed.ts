@@ -6,12 +6,23 @@ import fs from "node:fs";
 import path from "node:path";
 import { db, schema } from "./client";
 import { DEFAULT_HOME } from "../config";
-import { foodStopsFile, skiAreasFile, trailheadsFile, type SkiAreaSeed, type TrailheadSeed } from "./seedSchema";
+import {
+  foodStopsFile,
+  rideStartsFile,
+  skiAreasFile,
+  trailheadsFile,
+  type RideStartSeed,
+  type SkiAreaSeed,
+  type TrailheadSeed,
+} from "./seedSchema";
 
 const SEED_DIR = path.join(process.cwd(), "data", "seed");
 const read = (f: string): unknown => JSON.parse(fs.readFileSync(path.join(SEED_DIR, f), "utf8"));
 
-function locationRow(l: SkiAreaSeed | TrailheadSeed, type: "ski_area" | "trailhead") {
+function locationRow(
+  l: SkiAreaSeed | TrailheadSeed | RideStartSeed,
+  type: "ski_area" | "trailhead" | "ride_start",
+) {
   return {
     slug: l.slug,
     name: l.name,
@@ -36,10 +47,12 @@ function locationRow(l: SkiAreaSeed | TrailheadSeed, type: "ski_area" | "trailhe
 async function main() {
   const ski = skiAreasFile.parse(read("ski_areas.json"));
   const hikes = trailheadsFile.parse(read("hikes.json"));
+  const rides = rideStartsFile.parse(read("rides.json"));
   const food = foodStopsFile.parse(read("food_stops.json"));
 
   await db.transaction(async (tx) => {
     await tx.delete(schema.foodStops);
+    await tx.delete(schema.rideDetails);
     await tx.delete(schema.hikeDetails);
     await tx.delete(schema.skiDetails);
     await tx.delete(schema.locations);
@@ -80,6 +93,26 @@ async function main() {
       }
     }
 
+    for (const s of rides) {
+      const [row] = await tx.insert(schema.locations).values(locationRow(s, "ride_start")).returning({ id: schema.locations.id });
+      idBySlug.set(s.slug, row.id);
+      for (const r of s.routes) {
+        await tx.insert(schema.rideDetails).values({
+          locationId: row.id,
+          routeName: r.route_name,
+          distanceMi: r.distance_mi,
+          elevationGainFt: r.elevation_gain_ft,
+          routeType: r.route_type,
+          difficulty: r.difficulty,
+          surface: r.surface,
+          traffic: r.traffic,
+          outboundHeadingDeg: r.outbound_heading_deg,
+          maxElevationFt: r.max_elevation_ft,
+          seasonalNotes: r.seasonal_notes,
+        });
+      }
+    }
+
     for (const f of food) {
       await tx.insert(schema.foodStops).values({
         name: f.name,
@@ -107,7 +140,7 @@ async function main() {
     }
   });
 
-  console.log(`Seeded ${ski.length} ski areas, ${hikes.length} trailheads, ${food.length} food stops.`);
+  console.log(`Seeded ${ski.length} ski areas, ${hikes.length} trailheads, ${rides.length} ride starts, ${food.length} food stops.`);
 }
 
 main().catch((err: unknown) => {

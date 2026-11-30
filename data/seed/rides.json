@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "katonah",
+    "name": "Katonah (Westchester reservoirs)",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.2598,
+    "lon": -73.68422,
+    "elevation_base_ft": 250,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Town of Bedford, Lewisboro, Somers)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Katonah Metro-North station lots; weekend parking is free (VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "transit_access"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Katonah station'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Bedford and Cross River reservoirs loop",
+        "distance_mi": 32,
+        "elevation_gain_ft": 2100,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 45,
+        "max_elevation_ft": 700,
+        "seasonal_notes": "Rolling reservoir roads. Route 35 and 121 shoulders are narrow in places."
+      },
+      {
+        "route_name": "Muscoot and Titicus short loop",
+        "distance_mi": 18,
+        "elevation_gain_ft": 1100,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 600,
+        "seasonal_notes": "Good shoulder-season option; shaded sections stay icy after cold nights."
+      }
+    ]
+  },
+  {
+    "slug": "fort-lee",
+    "name": "Fort Lee (River Road and 9W)",
+    "state": "NJ",
+    "region": "Palisades",
+    "lat": 40.8508,
+    "lon": -73.96264,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": null,
+    "managing_agency": "Palisades Interstate Park Commission / NJ public roads",
+    "official_map_url": null,
+    "website_url": "https://www.njpalisades.org/",
+    "parking_notes": "Street parking near the GWB; the park lot charges a fee in season (VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "transit_access"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Fort Lee Historic Park Visitor Center'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "9W to Nyack",
+        "distance_mi": 36,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "high",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 550,
+        "seasonal_notes": "The classic NYC ride. Busy on weekend mornings; Henry Hudson Drive (River Road) closes in winter."
+      },
+      {
+        "route_name": "9W to Piermont",
+        "distance_mi": 26,
+        "elevation_gain_ft": 1400,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "high",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 500,
+        "seasonal_notes": "Shorter version with a coffee stop in Piermont."
+      }
+    ]
+  },
+  {
+    "slug": "nyack",
+    "name": "Nyack (Bear Mountain)",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.09112,
+    "lon": -73.91968,
+    "elevation_base_ft": 100,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks / public roads",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/bearmountain/",
+    "parking_notes": "Municipal lots in Nyack village (metered).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Village of Nyack' (village centroid)"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Nyack to Bear Mountain and Perkins Drive",
+        "distance_mi": 48,
+        "elevation_gain_ft": 3800,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1280,
+        "seasonal_notes": "Perkins Memorial Drive to the summit closes in winter (VERIFY dates). Seven Lakes Drive is the usual route."
+      }
+    ]
+  },
+  {
+    "slug": "ashokan",
+    "name": "Ashokan Reservoir",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 41.9471,
+    "lon": -74.1906,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": null,
+    "managing_agency": "NYC DEP (reservoir) / Ulster County roads",
+    "official_map_url": null,
+    "website_url": "https://www.nyc.gov/site/dep/",
+    "parking_notes": "Pull-offs along Route 28A; Ashokan Rail Trail lots at Woodstock Dike and Boiceville.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: estimated (Route 28A near the reservoir)"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Ashokan Reservoir loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 1100,
+        "seasonal_notes": "Quiet roads with Catskill views. The rail trail along the north shore is gravel (not part of this route)."
+      }
+    ]
+  },
+  {
+    "slug": "walkway",
+    "name": "Walkway Over the Hudson (Poughkeepsie)",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.71058,
+    "lon": -73.9418,
+    "elevation_base_ft": 200,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks (Walkway Over the Hudson State Historic Park)",
+    "official_map_url": null,
+    "website_url": "https://walkway.org/",
+    "parking_notes": "Parker Ave lot on the Poughkeepsie side (fee); Haviland Rd lot on the Highland side.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly",
+      "car_free"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Walkway Over the Hudson' (Poughkeepsie side)"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Walkway and Dutchess Rail Trail to Hopewell Junction",
+        "distance_mi": 30,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 90,
+        "max_elevation_ft": 400,
+        "seasonal_notes": "Car-free paved trail. The Walkway has posted opening hours (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "millwood",
+    "name": "Millwood (North County Trailway)",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.19039,
+    "lon": -73.79719,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": null,
+    "managing_agency": "Westchester County Parks",
+    "official_map_url": null,
+    "website_url": "https://parks.westchestergov.com/",
+    "parking_notes": "Trailway parking at Millwood, off Route 100.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Millwood' (hamlet)"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "North County Trailway to Baldwin Place",
+        "distance_mi": 26,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 10,
+        "max_elevation_ft": 600,
+        "seasonal_notes": "Paved rail trail; some road crossings. Leaves and frost on the surface in late fall."
+      }
+    ]
+  },
+  {
+    "slug": "waramaug",
+    "name": "Lake Waramaug",
+    "state": "CT",
+    "region": "Litchfield Hills",
+    "lat": 41.70593,
+    "lon": -73.38341,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "CT DEEP / public roads",
+    "official_map_url": null,
+    "website_url": "https://portal.ct.gov/deep",
+    "parking_notes": "State park lot (fee in season, VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Lake Waramaug State Park'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Lake Waramaug loop",
+        "distance_mi": 8,
+        "elevation_gain_ft": 300,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 750,
+        "seasonal_notes": "Flat lakeside loop; busy on fall foliage weekends."
+      },
+      {
+        "route_name": "Waramaug and Kent hills loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 2200,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 300,
+        "max_elevation_ft": 1400,
+        "seasonal_notes": "Adds the climbs toward Kent. Steep, twisty descents."
+      }
+    ]
+  },
+  {
+    "slug": "greylock",
+    "name": "Mount Greylock (Lanesborough)",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.55356,
+    "lon": -73.21325,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": null,
+    "managing_agency": "MA DCR (Mount Greylock State Reservation)",
+    "official_map_url": null,
+    "website_url": "https://www.mass.gov/locations/mount-greylock-state-reservation",
+    "parking_notes": "Visitor center lot on Rockwell Rd.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb",
+      "state_high_point"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Mount Greylock Visitor Center'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Rockwell Road to the summit",
+        "distance_mi": 18,
+        "elevation_gain_ft": 2500,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 3491,
+        "seasonal_notes": "Summit roads close in winter, roughly late fall to late spring (VERIFY). Cold and windy on top."
+      }
+    ]
+  },
+  {
+    "slug": "lincoln-woods",
+    "name": "Lincoln Woods (Kancamagus Highway)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0636,
+    "lon": -71.58782,
+    "elevation_base_ft": 1160,
+    "elevation_summit_ft": null,
+    "managing_agency": "USFS White Mountain NF / NH DOT",
+    "official_map_url": null,
+    "website_url": "https://www.fs.usda.gov/whitemountain",
+    "parking_notes": "Lincoln Woods lot (WMNF parking pass required, VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Lincoln Woods Trailhead Parking'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Kancamagus Pass climb",
+        "distance_mi": 22,
+        "elevation_gain_ft": 2100,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "high",
+        "outbound_heading_deg": 90,
+        "max_elevation_ft": 2855,
+        "seasonal_notes": "Very busy on fall foliage weekends; narrow shoulders. No services on the highway."
+      }
+    ]
+  },
+  {
+    "slug": "wilmington",
+    "name": "Wilmington (Whiteface Memorial Highway)",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.38844,
+    "lon": -73.8153,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY ORDA (Veterans Memorial Highway) / NY DOT",
+    "official_map_url": null,
+    "website_url": "https://whiteface.com/",
+    "parking_notes": "Village lots in Wilmington.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Wilmington' (village)"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Whiteface Veterans Memorial Highway climb",
+        "distance_mi": 22,
+        "elevation_gain_ft": 3700,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 330,
+        "max_elevation_ft": 4600,
+        "seasonal_notes": "Highway open roughly late May to mid-October; toll and cyclist rules apply (VERIFY). Summit can be 20°F colder than the village."
+      }
+    ]
+  },
+  {
+    "slug": "waitsfield",
+    "name": "Waitsfield (Mad River Valley)",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 44.1897,
+    "lon": -72.824,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "VT public roads (Route 17)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Village lots in Waitsfield.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Waitsfield' (town centroid, adjusted to village)"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Appalachian Gap climb",
+        "distance_mi": 18,
+        "elevation_gain_ft": 1900,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 2365,
+        "seasonal_notes": "Last mile is very steep. Gravel and sand on the shoulders in spring."
+      }
+    ]
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington Waterfront",
+    "state": "VT",
+    "region": "Champlain Valley",
+    "lat": 44.47893,
+    "lon": -73.22136,
+    "elevation_base_ft": 100,
+    "elevation_summit_ft": null,
+    "managing_agency": "Burlington Parks / Colchester",
+    "official_map_url": null,
+    "website_url": "https://enjoyburlington.com/",
+    "parking_notes": "Waterfront lots (metered).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: OSM 'Waterfront Park'"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Island Line Trail to the Colchester Causeway",
+        "distance_mi": 24,
+        "elevation_gain_ft": 300,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "mostly_paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 150,
+        "seasonal_notes": "The causeway is packed crushed stone. The bike ferry across the cut runs seasonally (VERIFY)."
+      }
+    ]
+  }
+]

@@ -30,7 +30,7 @@ export const locations = sqliteTable("locations", {
   id: integer("id").primaryKey({ autoIncrement: true }),
   slug: text("slug").notNull().unique(),
   name: text("name").notNull(),
-  type: text("type", { enum: ["ski_area", "trailhead"] }).notNull(),
+  type: text("type", { enum: ["ski_area", "trailhead", "ride_start"] }).notNull(),
   state: text("state").notNull(),
   region: text("region").notNull(),
   lat: real("lat").notNull(),
@@ -82,6 +82,27 @@ export const hikeDetails = sqliteTable("hike_details", {
   geojsonTrack: text("geojson_track", { mode: "json" }),
 });
 
+// ---------- ride_details (many road routes per ride_start) ----------
+// Added 2026-11-26 when road cycling moved into launch scope.
+export const rideDetails = sqliteTable("ride_details", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  locationId: integer("location_id")
+    .notNull()
+    .references(() => locations.id, { onDelete: "cascade" }),
+  routeName: text("route_name").notNull(),
+  distanceMi: real("distance_mi").notNull(),
+  elevationGainFt: integer("elevation_gain_ft").notNull(),
+  routeType: text("route_type", { enum: ["loop", "out_and_back", "point_to_point"] }).notNull(),
+  difficulty: text("difficulty", { enum: ["easy", "moderate", "hard", "very_hard"] }).notNull(),
+  surface: text("surface", { enum: ["paved", "mostly_paved"] }).notNull(),
+  traffic: text("traffic", { enum: ["low", "moderate", "high"] }).notNull(),
+  /** Rough compass direction (0–359) of the first half; used for wind-vs-route until GPX exists. */
+  outboundHeadingDeg: integer("outbound_heading_deg").notNull(),
+  maxElevationFt: integer("max_elevation_ft"),
+  seasonalNotes: text("seasonal_notes"),
+  geojsonTrack: text("geojson_track", { mode: "json" }),
+});
+
 // ---------- food_stops ----------
 export const foodStops = sqliteTable("food_stops", {
   id: integer("id").primaryKey({ autoIncrement: true }),
@@ -117,7 +138,7 @@ export const plans = sqliteTable("plans", {
   userId: integer("user_id").notNull().references(() => users.id),
   tripRequestId: integer("trip_request_id").references(() => tripRequests.id),
   tripDate: text("trip_date").notNull(),
-  activity: text("activity", { enum: ["ski", "hike"] }).notNull(),
+  activity: text("activity", { enum: ["ski", "hike", "ride"] }).notNull(),
   primaryLocationId: integer("primary_location_id").notNull().references(() => locations.id),
   backupLocationId: integer("backup_location_id").references(() => locations.id),
   backupType: text("backup_type", { enum: ["alt_location", "alt_day"] }),

@@ -64,6 +64,24 @@ export const trailheadSeed = baseLocation.extend({
   routes: z.array(hikeRouteSeed).min(1),
 });
 
+export const rideRouteSeed = z.object({
+  route_name: z.string().min(2),
+  distance_mi: z.number().positive().max(150),
+  elevation_gain_ft: z.number().int().min(0).max(15000),
+  route_type: z.enum(["loop", "out_and_back", "point_to_point"]),
+  difficulty: z.enum(["easy", "moderate", "hard", "very_hard"]),
+  surface: z.enum(["paved", "mostly_paved"]),
+  traffic: z.enum(["low", "moderate", "high"]),
+  outbound_heading_deg: z.number().int().min(0).max(359),
+  max_elevation_ft: ft.nullable(),
+  seasonal_notes: z.string().nullable(),
+});
+
+/** A road-ride start with one or more named routes (road cycling, added 2026-11-26). */
+export const rideStartSeed = baseLocation.extend({
+  routes: z.array(rideRouteSeed).min(1),
+});
+
 export const foodStopSeed = z.object({
   name: z.string(),
   lat,
@@ -77,8 +95,10 @@ export const foodStopSeed = z.object({
 
 export const skiAreasFile = z.array(skiAreaSeed);
 export const trailheadsFile = z.array(trailheadSeed);
+export const rideStartsFile = z.array(rideStartSeed);
 export const foodStopsFile = z.array(foodStopSeed);
 
 export type SkiAreaSeed = z.infer<typeof skiAreaSeed>;
 export type TrailheadSeed = z.infer<typeof trailheadSeed>;
+export type RideStartSeed = z.infer<typeof rideStartSeed>;
 export type FoodStopSeed = z.infer<typeof foodStopSeed>;

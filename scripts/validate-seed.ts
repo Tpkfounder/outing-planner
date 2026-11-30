@@ -5,8 +5,10 @@ import path from "node:path";
 import type { z } from "zod";
 import {
   foodStopsFile,
+  rideStartsFile,
   skiAreasFile,
   trailheadsFile,
+  type RideStartSeed,
   type SkiAreaSeed,
   type TrailheadSeed,
 } from "../src/lib/db/seedSchema";
@@ -29,10 +31,11 @@ function load<T extends z.ZodTypeAny>(file: string, schema: T): z.infer<T> | nul
 
 const ski = load("ski_areas.json", skiAreasFile) ?? [];
 const hikes = load("hikes.json", trailheadsFile) ?? [];
+const rides = load("rides.json", rideStartsFile) ?? [];
 const food = load("food_stops.json", foodStopsFile) ?? [];
 
 // Unique slugs across all locations.
-const all: (SkiAreaSeed | TrailheadSeed)[] = [...ski, ...hikes];
+const all: (SkiAreaSeed | TrailheadSeed | RideStartSeed)[] = [...ski, ...hikes, ...rides];
 const seen = new Map<string, number>();
 for (const loc of all) seen.set(loc.slug, (seen.get(loc.slug) ?? 0) + 1);
 for (const [slug, n] of seen) if (n > 1) errors.push(`duplicate slug "${slug}" (${n}×)`);
@@ -69,12 +72,29 @@ for (const th of hikes) {
   }
 }
 
+for (const start of rides) {
+  for (const r of start.routes) {
+    const base = start.elevation_base_ft;
+    if (r.max_elevation_ft !== null && base !== null) {
+      if (r.max_elevation_ft < base) {
+        errors.push(`${start.slug}/${r.route_name}: max elevation ${r.max_elevation_ft} is below the start (${base})`);
+      } else if (r.elevation_gain_ft < (r.max_elevation_ft - base) * 0.8) {
+        warnings.push(`${start.slug}/${r.route_name}: gain ${r.elevation_gain_ft} < high point − start ${r.max_elevation_ft - base}`);
+      }
+    }
+  }
+}
+
 const slugs = new Set(all.map((l) => l.slug));
 for (const f of food) {
   for (const s of f.near_slugs) if (!slugs.has(s)) errors.push(`food stop "${f.name}": unknown slug "${s}"`);
 }
 
-console.log(`Seed files: ${ski.length} ski areas, ${hikes.length} trailheads (${hikes.reduce((n, h) => n + h.routes.length, 0)} routes), ${food.length} food stops`);
+const routeCount = (xs: { routes: unknown[] }[]) => xs.reduce((n, x) => n + x.routes.length, 0);
+console.log(
+  `Seed files: ${ski.length} ski areas, ${hikes.length} trailheads (${routeCount(hikes)} routes), ` +
+    `${rides.length} ride starts (${routeCount(rides)} routes), ${food.length} food stops`,
+);
 if (warnings.length) console.log(`\n${warnings.length} warning(s):\n  - ${warnings.join("\n  - ")}`);
 if (errors.length) {
   console.error(`\n✗ ${errors.length} error(s):\n  - ${errors.join("\n  - ")}`);

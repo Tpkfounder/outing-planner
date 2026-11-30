@@ -40,6 +40,7 @@ Files live in `data/seed/`:
 
 - `ski_areas.json` — one entry per ski area, with a `ski` block (vertical, trails, lifts, hours, passes).
 - `hikes.json` — one entry per trailhead, with a `routes` array (a trailhead can hold several routes).
+- `rides.json` — one entry per road-ride start, with a `routes` array (distance, climbing, surface, traffic, outbound heading).
 - `food_stops.json` — refers to locations by `slug`.
 
 Every location has `sources` (where the numbers came from), `verify` (what still needs checking) and `verified`.
@@ -58,7 +59,8 @@ data/seed/            seed JSON
 drizzle/              generated SQL migrations
 scripts/              validate-seed.ts (more scripts later)
 src/app/              pages and API routes (/explore, /api/locations)
-src/components/       MapView (Leaflet), ExploreMap (client-only loader)
+src/components/       MapView (Leaflet), ExploreMap (activity switch + client-only loader)
+src/lib/activities.ts the three activities (Ski, Hike, Road cycling); safe for client code
 src/lib/config.ts     all tunable constants
 src/lib/db/           schema, client, seed loader, seed Zod schemas
 src/lib/locations.ts  location queries shared by page and API

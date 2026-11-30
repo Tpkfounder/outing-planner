@@ -45,8 +45,8 @@ After a plan is saved, the app **re-scores it every day** until the trip date an
 
 ### Launch scope
 - **Region:** the full Northeast (NY, NJ, CT, MA, RI, VT, NH, ME, northeast PA). Seed data starts dense in the Hudson Valley, Catskills, Adirondacks, Green Mountains and White Mountains.
-- **Activities at launch:** Skiing (resort) and Hiking.
-- **Later:** Road cycling (spring), backcountry ski info layer.
+- **Activities at launch:** Skiing (resort), Hiking and Road cycling. The user can switch between activities on any plan and on the map (owner decision 2026-11-26).
+- **Later:** Backcountry ski info layer, mountain biking / gravel.
 - **Users:** the general public. The owner is user #1, then about 10 beta testers this winter.
 - **Revenue:** undecided. Build so that a freemium tier is easy to add later (section 11).
 
@@ -65,7 +65,7 @@ After a plan is saved, the app **re-scores it every day** until the trip date an
 8. **Timing engine** computes leave-by, arrival and deadlines (section 6.4).
 9. **Gear engine** builds the packing list from rules (section 6.6).
 10. The LLM writes a **2–3 sentence summary** using only the computed numbers.
-11. Show the plan card. The user can **Save**, **Swap to backup**, or **See other options** (top 5 list).
+11. Show the plan card. The user can **Save**, **Swap to backup**, **See other options** (top 5 list), or **Switch activity** (Ski / Hike / Road cycling). Switching shows the best plan for that activity on the same date, with its own timing, reasons, backup and gear.
 
 ### Flow B: Saved trip, daily re-score
 - A scheduled job runs every morning (6:00 AM ET) and once in the evening.
@@ -134,6 +134,7 @@ outing-planner/
 │   │   │   ├── score/
 │   │   │   │   ├── ski.ts
 │   │   │   │   ├── hike.ts
+│   │   │   │   ├── ride.ts
 │   │   │   │   └── common.ts
 │   │   │   ├── timing.ts
 │   │   │   ├── backup.ts
@@ -150,6 +151,7 @@ outing-planner/
 │   └── seed/
 │       ├── ski_areas.json
 │       ├── hikes.json
+│       ├── rides.json
 │       └── food_stops.json
 ├── scripts/
 │   ├── rescore.ts                # daily job
@@ -157,6 +159,7 @@ outing-planner/
 └── tests/
     ├── score.ski.test.ts
     ├── score.hike.test.ts
+    ├── score.ride.test.ts
     ├── timing.test.ts
     └── gear.test.ts
 ```
@@ -175,7 +178,7 @@ Use Drizzle schema in `src/lib/db/schema.ts`. Fields below are the starting poin
 
 ### `locations`
 One row per place you can go.
-- `id`, `slug`, `name`, `type`: `"ski_area" | "trailhead"`
+- `id`, `slug`, `name`, `type`: `"ski_area" | "trailhead" | "ride_start"`
 - `state`, `region` (e.g. "Catskills", "White Mountains", "Hudson Highlands")
 - `lat`, `lon`, `elevation_base_ft`, `elevation_summit_ft`
 - `managing_agency` (e.g. "NY DEC", "USFS White Mountain NF", "Westchester County Parks")
@@ -190,13 +193,23 @@ One row per place you can go.
 - `pass_affiliations` (JSON: "Epic", "Ikon", "Indy", none)
 - `terrain_mix` (JSON: beginner/intermediate/advanced %)
 
-### `hike_details` (1:1 with trailhead locations; one row per named route)
+### `hike_details` (many per trailhead location; one row per named route — owner decision 2026-11-26)
 - `route_name`, `distance_mi`, `elevation_gain_ft`, `route_type` ("loop", "out_and_back", "point_to_point")
 - `difficulty` ("easy" | "moderate" | "hard" | "very_hard")
 - `exposure` ("sheltered" | "partial" | "above_treeline")
 - `summit_elevation_ft`
 - `seasonal_notes` (mud season, ice, closures)
 - `geojson_track` (nullable; added later)
+
+### `ride_details` (many per ride_start location; one row per named road route)
+- `route_name`, `distance_mi`, `elevation_gain_ft`, `route_type` ("loop", "out_and_back", "point_to_point")
+- `difficulty` ("easy" | "moderate" | "hard" | "very_hard")
+- `surface` ("paved" | "mostly_paved")
+- `traffic` ("low" | "moderate" | "high"), typical weekend traffic
+- `outbound_heading_deg` (0–359): rough compass direction of the first half of the ride. Used for "wind vs route" until GPX tracks exist.
+- `max_elevation_ft` (nullable): highest point, for temperature lapse on big climbs
+- `seasonal_notes` (road closures, sand in spring, summit roads)
+- `geojson_track` (nullable; added later from GPX)
 
 ### `food_stops`
 - `id`, `name`, `lat`, `lon`, `near_location_ids` (JSON), `kind` ("breakfast", "apres", "brewery", "deli"), `notes`
@@ -210,7 +223,7 @@ Stores the parsed request so plans can be re-scored later.
 
 ### `plans`
 - `id`, `user_id`, `trip_request_id`
-- `trip_date`, `activity`
+- `trip_date`, `activity` ("ski" | "hike" | "ride")
 - `primary_location_id`, `backup_location_id`, `backup_type` ("alt_location" | "alt_day")
 - `current_score`, `status`: `"draft" | "saved" | "reconsider" | "completed" | "cancelled"`
 - `timing_json`, `gear_json`, `summary_text`
@@ -222,7 +235,7 @@ Stores the parsed request so plans can be re-scored later.
 ### `TripRequest` (TypeScript type + Zod schema, the LLM's output)
 ```ts
 type TripRequest = {
-  activities: ("ski" | "hike")[];          // one or more; the engine compares across them
+  activities: ("ski" | "hike" | "ride")[]; // one or more; the engine compares across them
   date: string | null;                      // ISO date; null if missing
   dateFlex: "exact" | "weekend" | "any_day_this_week";
   start: { label: string; lat?: number; lon?: number } | null; // default = user home
@@ -282,10 +295,26 @@ score = clamp(0, 100, weighted_sum(factor_scores) - drive_penalty - preference_p
 
 **Seasonal rule:** mud season (roughly mid-March to Memorial Day, VERIFY by state) flags high-elevation trails in VT/NH/Adirondacks with a warning, since agencies ask hikers to avoid them.
 
+### 6.3b Ride score (`engine/score/ride.ts`) — road cycling
+| Factor | Default weight | Notes |
+|---|---|---|
+| Precipitation | 20 | Probability and amount during the ride window; wet roads count even after rain stops |
+| Temperature | 20 | Ideal 55–75°F. Use `max_elevation_ft` lapse for big climbs. Penalize below 40°F and above 88°F |
+| Wind vs route | 20 | Wind speed and direction vs `outbound_heading_deg`. Headwind on the way home is worse than on the way out |
+| Road surface | 15 | Hours below freezing before the start → frost/ice in shade; recent rain; spring sand (Mar–Apr) |
+| Daylight fit | 10 | Ride duration + buffer must end before sunset |
+| Traffic | 10 | From `traffic` + weekend/holiday; scenic roads busier on fall weekends |
+| Sky | 5 | Sun vs overcast; low weight |
+
+**Hard stops (ride):** thunderstorms during the window; road temperature below freezing with recent precipitation (black ice); sustained wind > 25 mph; known road closure (e.g. summit roads closed for the season); not enough daylight.
+
+**Default plan start:** rides start from home when the route start is within 20 min of home; otherwise drive like the other activities. The timing engine may push the start later on cold mornings to wait for roads to warm.
+
 ### 6.4 Timing engine (`engine/timing.ts`)
 - **Drive time:** from the routing adapter (section 7). Add a `drive_buffer_minutes` (default 15).
 - **Hike duration estimate:** Naismith's rule: `hours = distance_mi / 2.5 + elevation_gain_ft / 2000`, then × difficulty factor (easy 1.0, moderate 1.1, hard 1.2, very_hard 1.3), plus × 1.25 if `groupNotes` mentions kids, plus × 1.2 in winter conditions.
 - **Ski window:** lift open → close from `ski_details`; the default plan is "first chair + 30 min" to "close – 30 min".
+- **Ride duration estimate:** `hours = distance_mi / avg_speed_mph + elevation_gain_ft / climb_ft_per_hour` (defaults in `config.ts`: 14 mph, 1,500 ft/h), plus 10 min per hour for stops. Out-and-back rides get a turnaround time like hikes.
 - **Hike turnaround time:** `sunset – (descent time + 45 min safety buffer)`. Descent time ≈ 40% of the total estimate.
 - **Leave-by:** `target_start – drive_time – buffer`. If leave-by is before `earliestDeparture`, adjust and recalculate.
 - **Back-home time:** `end + drive_time + buffer`. If this is later than `mustBeBackBy`, the candidate fails or is shortened (shorter route or partial ski day). Say so in the reasons.
@@ -319,11 +348,16 @@ Rule-based. Each rule is `{ when: (conditions, request, location) => boolean, it
 - Turnaround within 90 min of sunset → headlamp flagged as **required**.
 - Kids in the group → extra snacks, extra layers.
 - Dog in the group → dog water, leash; check `tags` for dog policy.
+- Base kit for road cycling: helmet, water bottles, spare tube, pump/CO2, tire levers, phone, ID/cash.
+- Ride + temp < 45°F → thermal gloves, shoe covers, wind jacket, base layer.
+- Ride + precipitation > 30% → rain jacket, fenders if available.
+- Ride + ends within 60 min of sunset (or overcast) → front and rear lights flagged as **required**.
+- Ride + temp > 80°F → extra bottle, electrolytes, sunscreen.
 
 Logistics section: parking notes, pass/permit notes, the nearest `food_stops` on the way home, and an `official_map_url` link if there is one.
 
 ### 6.7 Multi-activity comparison
-If `activities` contains both ski and hike, score both and show **the best of each**, with a one-line verdict ("Skiing wins Saturday: 6 in. fresh at Gore, while summits are windy."). This side-by-side comparison is a core feature of the product.
+If `activities` contains more than one activity, score each and show **the best of each**, with a one-line verdict ("Skiing wins Saturday: 6 in. fresh at Gore, while summits are windy and roads are icy."). The plan view has an activity switch (Ski / Hike / Road cycling) so the user can flip between the best plan for each. This comparison is a core feature of the product.
 
 ---
 
@@ -334,7 +368,7 @@ Each adapter exports typed functions, handles errors, and uses `cache.ts`. Every
 | Adapter | Source | Use | Notes |
 |---|---|---|---|
 | `nws.ts` | National Weather Service API (`api.weather.gov`) | Hourly forecast, gridded data, alerts | Free. Requires a `User-Agent` header with contact info. Two-step: `/points/{lat},{lon}` → forecast URLs. Cache the points lookup for ~30 days. |
-| `openMeteo.ts` | Open-Meteo | Elevation-specific temp/wind, snowfall, multi-day | **VERIFY license:** the free tier is for non-commercial use. Fine for development; needs a paid plan if the app makes money. |
+| `openMeteo.ts` | Open-Meteo | Elevation-specific temp/wind (including wind direction, needed for rides), snowfall, multi-day | **VERIFY license:** the free tier is for non-commercial use. Fine for development; needs a paid plan if the app makes money. |
 | `snow.ts` | NOAA NOHRSC (National Snow Analyses) and/or forecast snowfall totals | Recent snowfall, snow depth | Start with forecast snowfall from Open-Meteo/NWS; add observed NOHRSC data later. Reuse logic from the NE snow project where possible. |
 | `routing.ts` | OpenRouteService (free key) for dev; consider Mapbox/Google later | Drive time from home to each location | Cache aggressively: home→location drive time barely changes. Store a `drive_minutes` matrix per user home. Live traffic later. |
 | `sun.ts` | Local calculation (`suncalc` npm package) | Sunrise/sunset | No API needed |
@@ -382,6 +416,7 @@ JSON: {plan_json}
 - Every hiking plan footer: "Conditions change fast in the mountains. Check official forecasts and turn back if conditions worsen."
 - Above-treeline routes in the Presidentials link to the Mount Washington Observatory higher-summits forecast and, in winter, the Mount Washington Avalanche Center.
 - **Backcountry skiing is NOT scored in the MVP.** When it's added later, it's an info layer only (snowfall, wind loading, avalanche center link) with no go/no-go score.
+- Every road cycling plan footer: "Road conditions and traffic change. Ride to conditions, and check for closures before you go."
 - Show the data timestamp on every plan ("Forecast updated 6:04 AM").
 - Add a simple Terms/Disclaimer page before any public beta.
 
@@ -396,6 +431,7 @@ Design: clean, mostly black and white with one accent color for score labels. Ph
    - "Today's best" card (Milestone 6)
    - Saved trips list: name, date, score badge, trend arrow
 2. **Plan view**
+   - Activity switch at the top: Ski / Hike / Road cycling
    - Header: location, date, big score badge + label
    - "Why" list: factors sorted by impact, each with a one-line reason
    - Timing strip: Leave by → Arrive → Start → Turnaround → Home
@@ -405,7 +441,7 @@ Design: clean, mostly black and white with one accent color for score labels. Ph
    - Logistics: parking, passes, food stop
    - Score trend chart (once saved)
    - "Other options" (top 5 alternatives)
-3. **Explore**: Leaflet map of every location, color-coded by today's score (computed lazily per viewport).
+3. **Explore**: Leaflet map of every location, with an activity filter (Ski / Hike / Road cycling), color-coded by today's score (computed lazily per viewport).
 4. **Settings**: home base, default max drive, units, passes owned.
 
 ---
@@ -427,7 +463,8 @@ Keep these seams in place so a paid tier can be added later without a rewrite:
 - Schema from section 5 + migrations.
 - Seed files with a **starter set**, at least 15 ski areas and 20 hikes across the Northeast (suggestions below). **Look up and verify coordinates, elevations and stats.** Mark anything unverified with `"verified": false`.
 - `scripts/validate-seed.ts` checks that every coordinate falls inside the Northeast bounds (lat 38.8–47.5, lon −80.5 to −66.9) and that required fields exist.
-- Explore page: Leaflet map showing all seeded locations with popups.
+- Explore page: Leaflet map showing all seeded locations with popups, and an activity filter.
+- Added 2026-11-26: at least 10 road rides in `rides.json` (one or more routes per ride start), concentrated near the owner's home base plus classic Northeast climbs.
 - **Done when:** `npm run dev` shows the map with every location, and the seed validator passes.
 
 **Seed suggestions, ski:** Hunter, Windham, Belleayre, Plattekill, Gore, Whiteface, Mount Snow, Stratton, Okemo, Killington, Sugarbush, Stowe, Jay Peak, Mad River Glen, Bromley, Magic, Loon, Cannon, Bretton Woods, Wildcat, Catamount, Butternut, Jiminy Peak, Mohawk Mountain, Thunder Ridge, Sugarloaf, Sunday River.
@@ -442,7 +479,7 @@ Keep these seams in place so a paid tier can be added later without a rewrite:
 
 ### Milestone 3: Scoring, timing, gear and backup engines
 - Sections 6.1–6.7 implemented, with every weight in `config.ts`.
-- Vitest unit tests with hand-built fixtures: a powder day, a rain day, a windy summit day, a short-daylight December hike, a family hike.
+- Vitest unit tests with hand-built fixtures: a powder day, a rain day, a windy summit day, a short-daylight December hike, a family hike, a frosty-morning ride, a headwind-home ride.
 - **Done when:** all tests pass and a test script prints a ranked list for "Saturday, from Waccabuc, 150 min max".
 
 ### Milestone 4: Chat → plan (the main feature)
@@ -472,7 +509,8 @@ Keep these seams in place so a paid tier can be added later without a rewrite:
 - Food stops dataset growth.
 
 ### Later / parking lot
-- Road cycling (wind direction vs route heading, road surface temperature)
+- Ride GPX tracks (replace `outbound_heading_deg` with true per-segment wind analysis)
+- Mountain biking / gravel
 - Backcountry ski info layer (no score; see section 9)
 - Calendar integration (Google/Apple): suggest trips in free blocks
 - Group planning
@@ -555,3 +593,19 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 **Known issues**
 - Typical lift hours are defaults (mostly 9–16); not checked per resort.
 - `official_map_url` is empty for every location (Milestone 8 work).
+
+### 2026-11-26 — Milestone 1 addendum: road cycling moved into launch scope
+
+**Owner decision:** the app covers three activities at launch (Ski, Hike, Road cycling), and the user can switch between them. The spec was updated first: sections 1, 2, 4, 5 (`ride_details`, `ride_start`, `"ride"`), 6.3b (ride score), 6.4, 6.6, 6.7, 7, 9, 10 and 12.
+
+**Built**
+- Schema: `locations.type` adds `ride_start`, a new `ride_details` table (many routes per start), and `plans.activity` adds `ride`. Migration `drizzle/0001_rides.sql`.
+- `data/seed/rides.json`: 12 ride starts and 15 routes, concentrated near Waccabuc (Katonah reservoirs, North County Trailway, 9W from Fort Lee, Nyack to Bear Mountain, Walkway Over the Hudson) plus classic climbs (Greylock, Kancamagus, Whiteface Memorial Highway, App Gap) and a few easy rides (Lake Waramaug, Burlington Island Line, Ashokan).
+- Validator and seeder handle rides. The validator also checks that a route's high point isn't below its start and that climbing is consistent with it.
+- `/explore`: orange pins for ride starts, and a Ski / Hike / Road cycling switch that filters the map, with a count for each activity.
+
+**Open VERIFY items (rides)**
+- All 12 ride starts are `verified: false`. Start coordinates come from OpenStreetMap, except Ashokan, which is estimated. Some are village centroids (Nyack, Wilmington, Waitsfield, Millwood), not a specific parking lot.
+- Every ride's distance, climbing and `outbound_heading_deg` are from memory. Replace them with GPX-derived values.
+- Seasonal road rules: Perkins Drive, the Greylock summit roads, and Whiteface Memorial Highway dates and cyclist rules. Also Walkway hours, the Island Line bike ferry season, and the Lincoln Woods parking pass.
+- Start elevations are approximate.

@@ -4,8 +4,7 @@ import "leaflet/dist/leaflet.css";
 import { CircleMarker, MapContainer, Popup, TileLayer } from "react-leaflet";
 import type { MapLocation } from "@/lib/locations";
 import { MAP_DEFAULT } from "@/lib/config";
-
-const COLORS = { ski_area: "#2563eb", trailhead: "#16a34a" } as const;
+import { activityForType } from "@/lib/activities";
 
 const fmt = (n: number | null, unit = "") => (n === null ? "—" : `${n.toLocaleString()}${unit}`);
 
@@ -17,9 +16,14 @@ function PopupBody({ loc }: { loc: MapLocation }) {
         {loc.region}, {loc.state}
         {loc.managingAgency ? ` · ${loc.managingAgency}` : ""}
       </div>
-      <div>
-        Base {fmt(loc.elevationBaseFt, " ft")} · Summit {fmt(loc.elevationSummitFt, " ft")}
-      </div>
+      <div className="text-neutral-600">{activityForType(loc.type).label}</div>
+      {loc.type === "ride_start" ? (
+        <div>Start elevation {fmt(loc.elevationBaseFt, " ft")}</div>
+      ) : (
+        <div>
+          Base {fmt(loc.elevationBaseFt, " ft")} · Summit {fmt(loc.elevationSummitFt, " ft")}
+        </div>
+      )}
       {loc.ski && (
         <div>
           Vertical {fmt(loc.ski.verticalFt, " ft")} · {fmt(loc.ski.trailCount)} trails · {fmt(loc.ski.liftCount)} lifts
@@ -28,9 +32,10 @@ function PopupBody({ loc }: { loc: MapLocation }) {
       )}
       {loc.routes.map((r) => (
         <div key={r.routeName}>
-          <span className="font-medium">{r.routeName}</span>: {r.distanceMi} mi, {r.elevationGainFt.toLocaleString()} ft gain,{" "}
-          {r.difficulty.replace("_", " ")}
+          <span className="font-medium">{r.routeName}</span>: {r.distanceMi} mi, {r.elevationGainFt.toLocaleString()} ft{" "}
+          {loc.type === "ride_start" ? "climbing" : "gain"}, {r.difficulty.replace("_", " ")}
           {r.exposure === "above_treeline" && " · above treeline"}
+          {r.surface === "mostly_paved" && " · some unpaved"}
         </div>
       ))}
       <div className="flex gap-3 pt-1">
@@ -62,7 +67,7 @@ export default function MapView({ locations }: { locations: MapLocation[] }) {
           key={loc.id}
           center={[loc.lat, loc.lon]}
           radius={7}
-          pathOptions={{ color: "#fff", weight: 1.5, fillColor: COLORS[loc.type], fillOpacity: 0.9 }}
+          pathOptions={{ color: "#fff", weight: 1.5, fillColor: activityForType(loc.type).color, fillOpacity: 0.9 }}
         >
           <Popup>
             <PopupBody loc={loc} />
