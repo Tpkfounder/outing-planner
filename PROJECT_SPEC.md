@@ -609,3 +609,31 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 - Every ride's distance, climbing and `outbound_heading_deg` are from memory. Replace them with GPX-derived values.
 - Seasonal road rules: Perkins Drive, the Greylock summit roads, and Whiteface Memorial Highway dates and cyclist rules. Also Walkway hours, the Island Line bike ferry season, and the Lincoln Woods parking pass.
 - Start elevations are approximate.
+
+### 2026-11-30 — Milestone 2: conditions adapters
+
+**Built**
+- `src/lib/cache.ts`: read-through cache on `conditions_cache`. Keys are source + lat/lon (2 decimals) + extra. TTLs live in `config.ts` (NWS points 30 days, NWS hourly 1 h, alerts 30 min, Open-Meteo 2 h, routing 30 days).
+- Adapters in `src/lib/sources/`, each with Zod-validated responses and a mock mode:
+  - `openMeteo.ts`: hourly temp, feels-like, precipitation (probability, amount, rain, snow), cloud, visibility, weather code, 10 m wind, gusts and direction, and 850 hPa wind. Covers 3 days back and 7 ahead at the location's elevation.
+  - `nws.ts`: points lookup → hourly forecast, plus active alerts. Requires `NWS_USER_AGENT`. A failure degrades to a warning instead of breaking the page.
+  - `sun.ts`: sunrise and sunset with `suncalc`, offline.
+  - `routing.ts`: OpenRouteService drive time when `ORS_API_KEY` is set; otherwise a straight-line estimate (miles × 1.4 min, from section 7).
+  - `mock.ts`: a deterministic generator that returns data in the real APIs' shapes, so mock and live run the same normalizer.
+- `src/lib/conditions/`: `normalize.ts` (pure) turns the raw data into `LocationConditions` → 7 `DayConditions`, each with hourly values plus summit-adjusted temperature, wind, gust and wind chill, and a daily summary (min/max temperature, gusts, precipitation, snow, snow in the last 72 h up to 8 AM, hours since rain, cloud). `index.ts` does the fetching. The summit / high point is the location summit, else the highest route point (hikes and rides).
+- Debug pages: `/debug/conditions` and `/debug/conditions/[slug]`, with the summary, hourly tables, raw JSON, sources with fetch times, alerts, and drive time from home. Map popups link to them.
+- Scripts: `npm run conditions:check` (all locations; `--live` / `--mock`; in mock mode any `fetch` call fails the run) and `npm run cache:clear`.
+
+**Done-when check**
+- Mock mode: all 59 locations have a 7-day normalized forecast with no network.
+- Live mode: tested on Mount Washington, Hunter and Katonah. Open-Meteo and NWS both worked; the test used a generic NWS User-Agent with no email.
+- ORS is not tested live because there's no key yet.
+
+**`snow.ts`:** not created. Section 7 says to start with forecast snowfall; that comes from Open-Meteo's `snowfall`, with past days for the 72 h total. NOHRSC observed snow stays a TODO.
+
+**Open VERIFY items**
+- Summit wind method: base wind blended toward 850 hPa by elevation, with the summit gust ratio capped at 1.35 (`config.ts`). Calibrate against Mount Washington Observatory and Whiteface summit observations. The first live run showed 83 mph gusts at Hunter before the cap was added.
+- Open-Meteo free tier is non-commercial (section 7).
+- NWS User-Agent: set `NWS_USER_AGENT` in `.env` to an app name plus your contact email before using live mode regularly.
+- Straight-line drive estimates run short in the mountains (Waccabuc → Slide Mountain shows 91 min; the real drive is about 2 h). Get a free ORS key before Milestone 3's ranked list.
+- Mock data is synthetic: its snow totals run high and it should never be shown as a forecast. The debug page labels it.

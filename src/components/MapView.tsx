@@ -44,6 +44,7 @@ function PopupBody({ loc }: { loc: MapLocation }) {
             Website
           </a>
         )}
+        <a href={`/debug/conditions/${loc.slug}`}>Conditions</a>
         {loc.officialMapUrl && (
           <a href={loc.officialMapUrl} target="_blank" rel="noreferrer">
             Official map

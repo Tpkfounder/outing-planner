@@ -12,7 +12,9 @@
     "db:seed": "tsx src/lib/db/seed.ts",
     "seed:validate": "tsx scripts/validate-seed.ts",
     "db:reset": "rm -f dev.db && drizzle-kit migrate && tsx src/lib/db/seed.ts",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "conditions:check": "tsx scripts/check-conditions.ts",
+    "cache:clear": "tsx scripts/clear-cache.ts"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
@@ -22,6 +24,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-leaflet": "^5.0.0",
+    "suncalc": "^2.1.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -30,6 +33,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/suncalc": "^1.9.2",
     "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.11",
     "eslint": "^9",
