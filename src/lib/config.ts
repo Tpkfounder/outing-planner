@@ -48,8 +48,9 @@ const DAY = 24 * HOUR;
 export const CACHE_TTL_MS = { openMeteo: 2 * HOUR } as const;
 void DAY;
 
-/** Locations per Open-Meteo request (it accepts comma-separated coordinates). */
-export const OPEN_METEO_BATCH = 20;
+/** Locations per Open-Meteo request (it accepts comma-separated coordinates), and how many requests run at once. */
+export const OPEN_METEO_BATCH = 40;
+export const OPEN_METEO_PARALLEL = 3;
 
 /** Saved plans older than this are re-scored when the app opens (spec 3a replaces the cron). */
 export const RESCORE_AFTER_HOURS = 3;
@@ -106,6 +107,12 @@ export const DRIVE_PENALTY = { freeMinutes: 60, per: 30, points: 1 } as const;
 export const DEFAULT_MAX_DRIVE_MINUTES = 150;
 /** Extra margin on the straight-line pre-filter before real routing (spec 7: route only the top ~15). */
 export const PREFILTER = { slack: 1.2, routeTopN: 15 } as const;
+
+/**
+ * How many locations per activity a search scores (closest first, within the drive limit).
+ * Each one is a weather download (~19 KB cached on the phone), so keep the total under ~200.
+ */
+export const CANDIDATES_PER_ACTIVITY = { ski: 30, hike: 100, ride: 30 } as const;
 
 export const DRIVE_BUFFER_MIN = 15; // spec 6.4
 

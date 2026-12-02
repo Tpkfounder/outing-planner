@@ -507,6 +507,16 @@
         "exposure": "above_treeline",
         "summit_elevation_ft": 5114,
         "seasonal_notes": "Steep and exposed above treeline; second-highest peak in New York. Mud season advisory applies."
+      },
+      {
+        "route_name": "Mount Jo loop",
+        "distance_mi": 2.6,
+        "elevation_gain_ft": 700,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2876,
+        "seasonal_notes": "Short climb from the Loj with High Peaks views."
       }
     ]
   },
@@ -591,6 +601,16 @@
         "exposure": "above_treeline",
         "summit_elevation_ft": 5249,
         "seasonal_notes": "About 1.7 mi fully exposed on the ridge between Little Haystack and Lafayette. Turn back in high wind or thunderstorms."
+      },
+      {
+        "route_name": "Lonesome Lake loop",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 1000,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 2760,
+        "seasonal_notes": "AMC hut on a mountain lake below Cannon."
       }
     ]
   },
@@ -843,6 +863,16 @@
         "exposure": "partial",
         "summit_elevation_ft": 1527,
         "seasonal_notes": "Red Dot is a steep rock scramble; slick when wet or icy."
+      },
+      {
+        "route_name": "Sunfish Pond via the Appalachian Trail",
+        "distance_mi": 7.4,
+        "elevation_gain_ft": 1100,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 1380,
+        "seasonal_notes": "Glacial pond on the Kittatinny Ridge."
       }
     ]
   },
@@ -1190,6 +1220,16 @@
         "exposure": "partial",
         "summit_elevation_ft": 1542,
         "seasonal_notes": "Carriage roads and ledges up to the Smiley Memorial Tower."
+      },
+      {
+        "route_name": "Bonticou Crag scramble",
+        "distance_mi": 2.5,
+        "elevation_gain_ft": 500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1194,
+        "seasonal_notes": "Hand-over-hand rock scramble; skip when wet or icy."
       }
     ]
   },
@@ -1622,6 +1662,16 @@
         "exposure": "partial",
         "summit_elevation_ft": 4312,
         "seasonal_notes": "Oldest maintained trail in the US; summit at treeline, windy."
+      },
+      {
+        "route_name": "Mount Jackson via Webster-Jackson Trail",
+        "distance_mi": 5.2,
+        "elevation_gain_ft": 2150,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4052,
+        "seasonal_notes": "Open summit cone with Presidential views."
       }
     ]
   },
@@ -2085,6 +2135,4163 @@
         "exposure": "partial",
         "summit_elevation_ft": 1340,
         "seasonal_notes": "Boardwalk over wetlands, then the steep \"stairway\" climb."
+      }
+    ]
+  },
+  {
+    "slug": "mianus-river-gorge",
+    "name": "Mianus River Gorge Preserve",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.1863,
+    "lon": -73.6215,
+    "elevation_base_ft": 350,
+    "elevation_summit_ft": null,
+    "managing_agency": "Mianus River Gorge (nonprofit)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Gorge Trail to Havemeyer Falls",
+        "distance_mi": 4.5,
+        "elevation_gain_ft": 450,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Old-growth hemlocks along the gorge; no dogs (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "blue-mountain-reservation",
+    "name": "Blue Mountain Reservation",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.2711,
+    "lon": -73.9238,
+    "elevation_base_ft": 200,
+    "elevation_summit_ft": 545,
+    "managing_agency": "Westchester County Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "dog_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (545 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Blue Mountain and Spitzenberg loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 600,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 545,
+        "seasonal_notes": "Rocky climbs to Hudson views; shared with mountain bikes."
+      }
+    ]
+  },
+  {
+    "slug": "cranberry-lake-preserve",
+    "name": "Cranberry Lake Preserve",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.0827,
+    "lon": -73.7671,
+    "elevation_base_ft": 450,
+    "elevation_summit_ft": null,
+    "managing_agency": "Westchester County Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Cranberry Lake loop",
+        "distance_mi": 3,
+        "elevation_gain_ft": 250,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Old quarry and lake; boardwalks."
+      }
+    ]
+  },
+  {
+    "slug": "graham-hills",
+    "name": "Graham Hills Park",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.1405,
+    "lon": -73.7898,
+    "elevation_base_ft": 350,
+    "elevation_summit_ft": null,
+    "managing_agency": "Westchester County Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Graham Hills loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Wide trails; popular with mountain bikers."
+      }
+    ]
+  },
+  {
+    "slug": "sugarloaf-hill-garrison",
+    "name": "Sugarloaf Hill (Garrison)",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.3638,
+    "lon": -73.9465,
+    "elevation_base_ft": 200,
+    "elevation_summit_ft": 900,
+    "managing_agency": "NY State Parks (Hudson Highlands State Park Preserve)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Sugarloaf Hill from Castle Rock",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 700,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 900,
+        "seasonal_notes": "Short climb to views of West Point and the river."
+      }
+    ]
+  },
+  {
+    "slug": "hubbard-perkins",
+    "name": "Hubbard-Perkins Conservation Area",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.4588,
+    "lon": -73.9201,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks (Fahnestock)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Hubbard Lodge and Perkins loop",
+        "distance_mi": 6,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Old farm roads and streams; muddy in spring."
+      }
+    ]
+  },
+  {
+    "slug": "pawling-nature-reserve",
+    "name": "Pawling Nature Reserve",
+    "state": "NY",
+    "region": "Dutchess",
+    "lat": 41.6075,
+    "lon": -73.569,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1050,
+    "managing_agency": "The Nature Conservancy",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "appalachian_trail",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Appalachian Trail loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 500,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 1050,
+        "seasonal_notes": "Hemlock gorge and ridge walk."
+      }
+    ]
+  },
+  {
+    "slug": "nuclear-lake",
+    "name": "Nuclear Lake",
+    "state": "NY",
+    "region": "Dutchess",
+    "lat": 41.6097,
+    "lon": -73.6458,
+    "elevation_base_ft": 800,
+    "elevation_summit_ft": null,
+    "managing_agency": "NPS Appalachian Trail",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "appalachian_trail",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Nuclear Lake loop",
+        "distance_mi": 3.5,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Quiet lake loop on the AT."
+      }
+    ]
+  },
+  {
+    "slug": "stissing-mountain",
+    "name": "Stissing Mountain Fire Tower",
+    "state": "NY",
+    "region": "Dutchess",
+    "lat": 41.9505,
+    "lon": -73.692,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": 1394,
+    "managing_agency": "Thompson Pond Preserve / Town of Pine Plains",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1394 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Stissing Mountain fire tower",
+        "distance_mi": 2.2,
+        "elevation_gain_ft": 700,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1394,
+        "seasonal_notes": "Steep but short; tower views of the Taconics and Catskills."
+      }
+    ]
+  },
+  {
+    "slug": "popolopen-torne",
+    "name": "Popolopen Torne",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.3364,
+    "lon": -74.0072,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 942,
+    "managing_agency": "NY State Parks (Bear Mountain)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Popolopen Torne loop",
+        "distance_mi": 3.8,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 942,
+        "seasonal_notes": "Rocky scramble to a 360° summit with a 9/11 memorial."
+      }
+    ]
+  },
+  {
+    "slug": "harriman-black-mountain",
+    "name": "Black Mountain (Harriman)",
+    "state": "NY",
+    "region": "Harriman",
+    "lat": 41.2803,
+    "lon": -74.0598,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1194,
+    "managing_agency": "NY State Parks (Harriman)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Black Mountain via the AT from Silvermine",
+        "distance_mi": 6.5,
+        "elevation_gain_ft": 1100,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1194,
+        "seasonal_notes": "Open ledges over Lake Tiorati and the Hudson."
+      }
+    ]
+  },
+  {
+    "slug": "pine-meadow-lake",
+    "name": "Pine Meadow Lake (Harriman)",
+    "state": "NY",
+    "region": "Harriman",
+    "lat": 41.1814,
+    "lon": -74.1278,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks (Harriman)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Reeves Meadow to Pine Meadow Lake loop",
+        "distance_mi": 7,
+        "elevation_gain_ft": 1100,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Busy Reeves Meadow lot; Seven Lakes Drive access."
+      }
+    ]
+  },
+  {
+    "slug": "claudius-smith-den",
+    "name": "Claudius Smith's Den",
+    "state": "NY",
+    "region": "Harriman",
+    "lat": 41.1965,
+    "lon": -74.1561,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 1000,
+    "managing_agency": "NY State Parks (Harriman)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Tuxedo to Claudius Smith's Den",
+        "distance_mi": 5,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1000,
+        "seasonal_notes": "Starts at Tuxedo train station; rock overhang hideout."
+      }
+    ]
+  },
+  {
+    "slug": "lemon-squeezer",
+    "name": "Lemon Squeezer and Island Pond",
+    "state": "NY",
+    "region": "Harriman",
+    "lat": 41.238,
+    "lon": -74.1576,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": 1300,
+    "managing_agency": "NY State Parks (Harriman)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Lemon Squeezer and Island Pond loop",
+        "distance_mi": 6,
+        "elevation_gain_ft": 1000,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1300,
+        "seasonal_notes": "Tight rock squeeze on the AT; not for big packs or dogs."
+      }
+    ]
+  },
+  {
+    "slug": "west-mountain-harriman",
+    "name": "West Mountain (Harriman)",
+    "state": "NY",
+    "region": "Harriman",
+    "lat": 41.2884,
+    "lon": -74.0042,
+    "elevation_base_ft": 500,
+    "elevation_summit_ft": 1253,
+    "managing_agency": "NY State Parks (Bear Mountain)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1253 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Timp-Torne Trail to West Mountain shelter",
+        "distance_mi": 5.5,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1253,
+        "seasonal_notes": "Ridge views of the Hudson and Bear Mountain."
+      }
+    ]
+  },
+  {
+    "slug": "high-tor",
+    "name": "High Tor",
+    "state": "NY",
+    "region": "Rockland",
+    "lat": 41.1874,
+    "lon": -73.9881,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": 801,
+    "managing_agency": "NY State Parks (High Tor State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (801 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Path to High Tor",
+        "distance_mi": 3,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 801,
+        "seasonal_notes": "Steep finish; big views of the Hudson and Haverstraw Bay."
+      }
+    ]
+  },
+  {
+    "slug": "hook-mountain",
+    "name": "Hook Mountain",
+    "state": "NY",
+    "region": "Rockland",
+    "lat": 41.118,
+    "lon": -73.9077,
+    "elevation_base_ft": 150,
+    "elevation_summit_ft": 702,
+    "managing_agency": "NY State Parks (Rockland Lake)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (702 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Path over Hook Mountain",
+        "distance_mi": 5,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 702,
+        "seasonal_notes": "Cliff-top views of the Tappan Zee; hawk watch in fall."
+      }
+    ]
+  },
+  {
+    "slug": "sterling-fire-tower",
+    "name": "Sterling Fire Tower",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.2016,
+    "lon": -74.2556,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 1350,
+    "managing_agency": "NY State Parks (Sterling Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Sterling Fire Tower loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 600,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1350,
+        "seasonal_notes": "Tower over Greenwood Lake and Sterling Lake."
+      }
+    ]
+  },
+  {
+    "slug": "ramapo-valley-reservation",
+    "name": "Ramapo Valley Reservation",
+    "state": "NJ",
+    "region": "Northern New Jersey",
+    "lat": 41.079,
+    "lon": -74.249,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": 1060,
+    "managing_agency": "Bergen County Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "dog_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Scarlet Oak Pond and Hawk Rock loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1060,
+        "seasonal_notes": "Popular; lot fills early on weekends."
+      }
+    ]
+  },
+  {
+    "slug": "high-point-nj",
+    "name": "High Point State Park",
+    "state": "NJ",
+    "region": "Northwest New Jersey",
+    "lat": 41.3087,
+    "lon": -74.6649,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": 1808,
+    "managing_agency": "NJ State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "state_high_point"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1808 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Monument Trail loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 500,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1808,
+        "seasonal_notes": "New Jersey's highest point; windy at the monument."
+      }
+    ]
+  },
+  {
+    "slug": "buttermilk-falls-nj",
+    "name": "Buttermilk Falls (NJ)",
+    "state": "NJ",
+    "region": "Delaware Water Gap",
+    "lat": 41.1338,
+    "lon": -74.8778,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1500,
+    "managing_agency": "NPS Delaware Water Gap NRA",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Buttermilk Falls to the Appalachian Trail",
+        "distance_mi": 4,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1500,
+        "seasonal_notes": "Tallest falls in NJ; road access is unpaved and unplowed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "bearfort-ridge",
+    "name": "Bearfort Ridge and Surprise Lake",
+    "state": "NJ",
+    "region": "Northern New Jersey",
+    "lat": 41.1488,
+    "lon": -74.3707,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 1450,
+    "managing_agency": "NJ State Parks (Abram S. Hewitt)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Bearfort Ridge loop",
+        "distance_mi": 7,
+        "elevation_gain_ft": 1300,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 1450,
+        "seasonal_notes": "Puddingstone ledges above Greenwood Lake; slick when wet."
+      }
+    ]
+  },
+  {
+    "slug": "terrace-pond",
+    "name": "Terrace Pond",
+    "state": "NJ",
+    "region": "Northern New Jersey",
+    "lat": 41.1452,
+    "lon": -74.4029,
+    "elevation_base_ft": 1100,
+    "elevation_summit_ft": 1450,
+    "managing_agency": "NJ State Parks (Wawayanda)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Terrace Pond loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1450,
+        "seasonal_notes": "Glacial pond ringed by rock; rough and wet trails."
+      }
+    ]
+  },
+  {
+    "slug": "pyramid-mountain",
+    "name": "Pyramid Mountain (Tripod Rock)",
+    "state": "NJ",
+    "region": "Northern New Jersey",
+    "lat": 40.9534,
+    "lon": -74.3889,
+    "elevation_base_ft": 450,
+    "elevation_summit_ft": 928,
+    "managing_agency": "Morris County Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (928 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Pyramid Mountain and Tripod Rock loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 700,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 928,
+        "seasonal_notes": "Balanced glacial boulder and Manhattan views."
+      }
+    ]
+  },
+  {
+    "slug": "giant-stairs",
+    "name": "Giant Stairs (Palisades)",
+    "state": "NJ",
+    "region": "Palisades",
+    "lat": 40.9826,
+    "lon": -73.9022,
+    "elevation_base_ft": 520,
+    "elevation_summit_ft": null,
+    "managing_agency": "Palisades Interstate Park Commission",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Path and Shore Trail loop via the Giant Stairs",
+        "distance_mi": 5,
+        "elevation_gain_ft": 700,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Boulder field along the river; slow going and dangerous when icy."
+      }
+    ]
+  },
+  {
+    "slug": "mount-minsi",
+    "name": "Mount Minsi",
+    "state": "PA",
+    "region": "Delaware Water Gap",
+    "lat": 40.98,
+    "lon": -75.1424,
+    "elevation_base_ft": 350,
+    "elevation_summit_ft": 1453,
+    "managing_agency": "NPS Delaware Water Gap NRA",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1453 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Appalachian Trail to Mount Minsi",
+        "distance_mi": 4.5,
+        "elevation_gain_ft": 1200,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1453,
+        "seasonal_notes": "Lookouts over the Water Gap and Mount Tammany."
+      }
+    ]
+  },
+  {
+    "slug": "lions-head-ct",
+    "name": "Lion's Head",
+    "state": "CT",
+    "region": "Litchfield Hills",
+    "lat": 42.013,
+    "lon": -73.4423,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": 1742,
+    "managing_agency": "CT DEEP / Appalachian Trail",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1742 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Lion's Head via the Appalachian Trail",
+        "distance_mi": 4.6,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1742,
+        "seasonal_notes": "Short scramble to wide views of the Taconics."
+      }
+    ]
+  },
+  {
+    "slug": "macedonia-brook",
+    "name": "Macedonia Brook (Cobble Mountain)",
+    "state": "CT",
+    "region": "Litchfield Hills",
+    "lat": 41.7647,
+    "lon": -73.4936,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1398,
+    "managing_agency": "CT DEEP",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1398 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Macedonia Ridge loop",
+        "distance_mi": 6,
+        "elevation_gain_ft": 1400,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 1398,
+        "seasonal_notes": "Steep ledges with views to the Catskills."
+      }
+    ]
+  },
+  {
+    "slug": "st-johns-ledges",
+    "name": "St. John's Ledges",
+    "state": "CT",
+    "region": "Litchfield Hills",
+    "lat": 41.7372,
+    "lon": -73.4673,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 1200,
+    "managing_agency": "CT DEEP / Appalachian Trail",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "St. John's Ledges and Caleb's Peak",
+        "distance_mi": 5,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1200,
+        "seasonal_notes": "Rock staircase above the Housatonic River."
+      }
+    ]
+  },
+  {
+    "slug": "ragged-mountain",
+    "name": "Ragged Mountain",
+    "state": "CT",
+    "region": "Central Connecticut",
+    "lat": 41.6347,
+    "lon": -72.8216,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 761,
+    "managing_agency": "Ragged Mountain Foundation",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Ragged Mountain Preserve loop",
+        "distance_mi": 6,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 761,
+        "seasonal_notes": "Cliff-edge trail over the reservoir."
+      }
+    ]
+  },
+  {
+    "slug": "heublein-tower",
+    "name": "Heublein Tower",
+    "state": "CT",
+    "region": "Central Connecticut",
+    "lat": 41.8293,
+    "lon": -72.7914,
+    "elevation_base_ft": 500,
+    "elevation_summit_ft": 950,
+    "managing_agency": "CT DEEP (Talcott Mountain State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Tower Trail to Heublein Tower",
+        "distance_mi": 2.5,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 950,
+        "seasonal_notes": "Historic tower; museum open in season."
+      }
+    ]
+  },
+  {
+    "slug": "bluff-point",
+    "name": "Bluff Point",
+    "state": "CT",
+    "region": "Connecticut Shoreline",
+    "lat": 41.3384,
+    "lon": -72.0388,
+    "elevation_base_ft": 20,
+    "elevation_summit_ft": null,
+    "managing_agency": "CT DEEP",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Bluff Point loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 100,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Flat coastal loop; good winter option."
+      }
+    ]
+  },
+  {
+    "slug": "castle-craig",
+    "name": "Castle Craig (Hubbard Park)",
+    "state": "CT",
+    "region": "Central Connecticut",
+    "lat": 41.551,
+    "lon": -72.8385,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": 976,
+    "managing_agency": "City of Meriden",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Metacomet Trail to Castle Craig",
+        "distance_mi": 3,
+        "elevation_gain_ft": 700,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 976,
+        "seasonal_notes": "Stone tower on the Hanging Hills."
+      }
+    ]
+  },
+  {
+    "slug": "alander-mountain",
+    "name": "Alander Mountain",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.0852,
+    "lon": -73.4818,
+    "elevation_base_ft": 1700,
+    "elevation_summit_ft": 2231,
+    "managing_agency": "MA DCR (Mount Washington State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2231 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Alander Mountain Trail",
+        "distance_mi": 6,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2231,
+        "seasonal_notes": "Open summit ledges looking into three states."
+      }
+    ]
+  },
+  {
+    "slug": "bash-bish-falls",
+    "name": "Bash Bish Falls",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.1153,
+    "lon": -73.492,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": null,
+    "managing_agency": "MA DCR",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Bash Bish Falls Trail",
+        "distance_mi": 1.5,
+        "elevation_gain_ft": 300,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Steep short path to Massachusetts' highest single-drop falls; no swimming."
+      }
+    ]
+  },
+  {
+    "slug": "tyringham-cobble",
+    "name": "Tyringham Cobble",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.2361,
+    "lon": -73.2066,
+    "elevation_base_ft": 950,
+    "elevation_summit_ft": 1350,
+    "managing_agency": "The Trustees",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Tyringham Cobble loop",
+        "distance_mi": 2,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1350,
+        "seasonal_notes": "Pasture views over the valley."
+      }
+    ]
+  },
+  {
+    "slug": "bartholomews-cobble",
+    "name": "Bartholomew's Cobble",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.0571,
+    "lon": -73.3505,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": 1040,
+    "managing_agency": "The Trustees",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Hulbert's Hill loop",
+        "distance_mi": 3,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1040,
+        "seasonal_notes": "Fee for non-members (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "pine-cobble",
+    "name": "Pine Cobble",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.7174,
+    "lon": -73.1853,
+    "elevation_base_ft": 800,
+    "elevation_summit_ft": 1880,
+    "managing_agency": "Williamstown Rural Lands / MA DCR",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1880 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Pine Cobble Trail",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1880,
+        "seasonal_notes": "Quartzite outcrop over Williamstown."
+      }
+    ]
+  },
+  {
+    "slug": "mount-tom-ma",
+    "name": "Mount Tom (Massachusetts)",
+    "state": "MA",
+    "region": "Pioneer Valley",
+    "lat": 42.2665,
+    "lon": -72.6293,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": 1191,
+    "managing_agency": "MA DCR (Mount Tom State Reservation)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1191 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Metacomet-Monadnock Trail over Mount Tom",
+        "distance_mi": 5,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1191,
+        "seasonal_notes": "Basalt cliffs over the Connecticut River; hawk watch."
+      }
+    ]
+  },
+  {
+    "slug": "mount-holyoke",
+    "name": "Mount Holyoke",
+    "state": "MA",
+    "region": "Pioneer Valley",
+    "lat": 42.301,
+    "lon": -72.5875,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": 889,
+    "managing_agency": "MA DCR (Skinner State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (889 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Halfway House via the M-M Trail",
+        "distance_mi": 3,
+        "elevation_gain_ft": 650,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 889,
+        "seasonal_notes": "Summit house with the Oxbow view."
+      }
+    ]
+  },
+  {
+    "slug": "mount-wachusett",
+    "name": "Mount Wachusett",
+    "state": "MA",
+    "region": "Central Massachusetts",
+    "lat": 42.4877,
+    "lon": -71.8857,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 1998,
+    "managing_agency": "MA DCR",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1998 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Pine Hill and Bicentennial loop",
+        "distance_mi": 3,
+        "elevation_gain_ft": 800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1998,
+        "seasonal_notes": "Summit road and ski area; views to Boston and Monadnock."
+      }
+    ]
+  },
+  {
+    "slug": "kaaterskill-high-peak",
+    "name": "Kaaterskill High Peak",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.147,
+    "lon": -74.094,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 3652,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "catskill_3500"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3652 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Path to Kaaterskill High Peak",
+        "distance_mi": 9,
+        "elevation_gain_ft": 1900,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3652,
+        "seasonal_notes": "Wooded summit with a plane wreck nearby."
+      }
+    ]
+  },
+  {
+    "slug": "indian-head-twin",
+    "name": "Indian Head and Twin Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.14,
+    "lon": -74.11,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 3573,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "catskill_3500",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3573 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Devil's Path loop over Indian Head and Twin",
+        "distance_mi": 7.5,
+        "elevation_gain_ft": 2400,
+        "route_type": "loop",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3573,
+        "seasonal_notes": "Rock scrambles on the Devil's Path; dangerous when icy."
+      }
+    ]
+  },
+  {
+    "slug": "plateau-mountain",
+    "name": "Plateau Mountain",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.1554,
+    "lon": -74.1773,
+    "elevation_base_ft": 2000,
+    "elevation_summit_ft": 3835,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "catskill_3500"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3835 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Devil's Path to Plateau from Stony Clove",
+        "distance_mi": 6,
+        "elevation_gain_ft": 1900,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3835,
+        "seasonal_notes": "Brutal first mile, then a flat ridge."
+      }
+    ]
+  },
+  {
+    "slug": "wittenberg-cornell",
+    "name": "Wittenberg and Cornell",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.0158,
+    "lon": -74.3277,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": 3782,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "catskill_3500",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3782 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Woodland Valley to Wittenberg and Cornell",
+        "distance_mi": 7.8,
+        "elevation_gain_ft": 2500,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3782,
+        "seasonal_notes": "Wittenberg's ledge has one of the best Catskill views."
+      }
+    ]
+  },
+  {
+    "slug": "balsam-lake-mountain",
+    "name": "Balsam Lake Mountain Fire Tower",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.04,
+    "lon": -74.5807,
+    "elevation_base_ft": 2600,
+    "elevation_summit_ft": 3729,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "catskill_3500"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3729 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Balsam Lake Mountain fire tower",
+        "distance_mi": 5,
+        "elevation_gain_ft": 1100,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3729,
+        "seasonal_notes": "Westernmost Catskill high peak; tower open weekends in season."
+      }
+    ]
+  },
+  {
+    "slug": "red-hill-fire-tower",
+    "name": "Red Hill Fire Tower",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 41.9238,
+    "lon": -74.5135,
+    "elevation_base_ft": 2000,
+    "elevation_summit_ft": 2986,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2986 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Red Hill fire tower",
+        "distance_mi": 2.8,
+        "elevation_gain_ft": 950,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 2986,
+        "seasonal_notes": "Short climb to a restored tower."
+      }
+    ]
+  },
+  {
+    "slug": "tremper-mountain",
+    "name": "Tremper Mountain Fire Tower",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.042,
+    "lon": -74.2795,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 2740,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Phoenicia Trail to Tremper fire tower",
+        "distance_mi": 6.5,
+        "elevation_gain_ft": 1900,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 2740,
+        "seasonal_notes": "Steady climb on an old road; rattlesnakes in summer."
+      }
+    ]
+  },
+  {
+    "slug": "ashokan-high-point",
+    "name": "Ashokan High Point",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 41.956,
+    "lon": -74.2847,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": 3081,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3081 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Kanape Brook Trail to Ashokan High Point",
+        "distance_mi": 7.6,
+        "elevation_gain_ft": 1900,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3081,
+        "seasonal_notes": "Blueberry meadows near the top."
+      }
+    ]
+  },
+  {
+    "slug": "vernooy-kill-falls",
+    "name": "Vernooy Kill Falls",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 41.8652,
+    "lon": -74.3924,
+    "elevation_base_ft": 1800,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Vernooy Kill Falls Trail",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Cascades and an old mill site."
+      }
+    ]
+  },
+  {
+    "slug": "huckleberry-point",
+    "name": "Huckleberry Point",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.1293,
+    "lon": -74.0863,
+    "elevation_base_ft": 2100,
+    "elevation_summit_ft": 2500,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Huckleberry Point",
+        "distance_mi": 4.2,
+        "elevation_gain_ft": 700,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2500,
+        "seasonal_notes": "Cliff-top view of the Hudson Valley."
+      }
+    ]
+  },
+  {
+    "slug": "thacher-indian-ladder",
+    "name": "Indian Ladder Trail (Thacher Park)",
+    "state": "NY",
+    "region": "Capital Region",
+    "lat": 42.6539,
+    "lon": -74.0059,
+    "elevation_base_ft": 1100,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks (Thacher)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Indian Ladder Trail",
+        "distance_mi": 1,
+        "elevation_gain_ft": 150,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Under the Helderberg cliffs; closed in winter (VERIFY dates)."
+      }
+    ]
+  },
+  {
+    "slug": "noonmark-mountain",
+    "name": "Noonmark Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.1484,
+    "lon": -73.7716,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 3471,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3471 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Stimson Trail to Noonmark",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 2200,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3471,
+        "seasonal_notes": "Steep; Ausable Club lot has a reservation system in season (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "rooster-comb",
+    "name": "Rooster Comb",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.164,
+    "lon": -73.768,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": 2788,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Rooster Comb Trail",
+        "distance_mi": 5,
+        "elevation_gain_ft": 1800,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2788,
+        "seasonal_notes": "Big view over Keene Valley and the Great Range."
+      }
+    ]
+  },
+  {
+    "slug": "baxter-mountain",
+    "name": "Baxter Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.228,
+    "lon": -73.786,
+    "elevation_base_ft": 1650,
+    "elevation_summit_ft": 2425,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2425 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Baxter Mountain from Route 9N",
+        "distance_mi": 2.4,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2425,
+        "seasonal_notes": "Short climb to open ledges."
+      }
+    ]
+  },
+  {
+    "slug": "st-regis-mountain",
+    "name": "St. Regis Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.4282,
+    "lon": -74.3317,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 2838,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2838 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "St. Regis Mountain fire tower",
+        "distance_mi": 6.8,
+        "elevation_gain_ft": 1270,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2838,
+        "seasonal_notes": "Restored tower over the St. Regis Canoe Area."
+      }
+    ]
+  },
+  {
+    "slug": "poke-o-moonshine",
+    "name": "Poke-O-Moonshine",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.4038,
+    "lon": -73.4994,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 2162,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2162 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Ranger Trail to Poke-O-Moonshine",
+        "distance_mi": 2.4,
+        "elevation_gain_ft": 1250,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2162,
+        "seasonal_notes": "Fire tower over Lake Champlain."
+      }
+    ]
+  },
+  {
+    "slug": "mount-van-hoevenberg",
+    "name": "Mount Van Hoevenberg",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.2108,
+    "lon": -73.9286,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 2936,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2936 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "South Meadow trail to Van Hoevenberg",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2936,
+        "seasonal_notes": "Cliff view of the High Peaks."
+      }
+    ]
+  },
+  {
+    "slug": "blue-mountain-adk",
+    "name": "Blue Mountain (Adirondacks)",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 43.8538,
+    "lon": -74.425,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 3750,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3750 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Blue Mountain fire tower",
+        "distance_mi": 4,
+        "elevation_gain_ft": 1550,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3750,
+        "seasonal_notes": "Steep upper half on bare rock."
+      }
+    ]
+  },
+  {
+    "slug": "goodnow-mountain",
+    "name": "Goodnow Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 43.9724,
+    "lon": -74.2128,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 2664,
+    "managing_agency": "SUNY ESF Huntington Forest",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2664 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Goodnow Mountain fire tower",
+        "distance_mi": 3.8,
+        "elevation_gain_ft": 1050,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 2664,
+        "seasonal_notes": "Gentle trail with a horse-barn ruin."
+      }
+    ]
+  },
+  {
+    "slug": "crane-mountain",
+    "name": "Crane Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 43.5304,
+    "lon": -73.9668,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 3255,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3255 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Crane Mountain and Crane Pond loop",
+        "distance_mi": 3,
+        "elevation_gain_ft": 1200,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3255,
+        "seasonal_notes": "Ladders and ledges; pond near the summit."
+      }
+    ]
+  },
+  {
+    "slug": "sleeping-beauty",
+    "name": "Sleeping Beauty Mountain",
+    "state": "NY",
+    "region": "Lake George",
+    "lat": 43.5795,
+    "lon": -73.5765,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": 2347,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Sleeping Beauty from Dacy Clearing",
+        "distance_mi": 4,
+        "elevation_gain_ft": 1150,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2347,
+        "seasonal_notes": "Cliff views over Lake George; rough access road."
+      }
+    ]
+  },
+  {
+    "slug": "buck-mountain",
+    "name": "Buck Mountain",
+    "state": "NY",
+    "region": "Lake George",
+    "lat": 43.5153,
+    "lon": -73.6232,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 2333,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2333 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Buck Mountain from Pilot Knob",
+        "distance_mi": 6.6,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 2333,
+        "seasonal_notes": "Big views of Lake George."
+      }
+    ]
+  },
+  {
+    "slug": "prospect-mountain",
+    "name": "Prospect Mountain",
+    "state": "NY",
+    "region": "Lake George",
+    "lat": 43.4206,
+    "lon": -73.7438,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 2018,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2018 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Prospect Mountain Trail",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 1600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2018,
+        "seasonal_notes": "Steep climb from Lake George village."
+      }
+    ]
+  },
+  {
+    "slug": "black-mountain-lake-george",
+    "name": "Black Mountain (Lake George)",
+    "state": "NY",
+    "region": "Lake George",
+    "lat": 43.6014,
+    "lon": -73.5229,
+    "elevation_base_ft": 1100,
+    "elevation_summit_ft": 2641,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2641 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Black Mountain fire tower",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 1400,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2641,
+        "seasonal_notes": "Highest point on Lake George."
+      }
+    ]
+  },
+  {
+    "slug": "mount-osceola",
+    "name": "Mount Osceola",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0302,
+    "lon": -71.5585,
+    "elevation_base_ft": 2280,
+    "elevation_summit_ft": 4314,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4314 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Osceola Trail from Tripoli Rd",
+        "distance_mi": 6.4,
+        "elevation_gain_ft": 2050,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4314,
+        "seasonal_notes": "Tripoli Rd closes in winter (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "mount-tecumseh",
+    "name": "Mount Tecumseh",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 43.9662,
+    "lon": -71.5626,
+    "elevation_base_ft": 1840,
+    "elevation_summit_ft": 3997,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3997 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Tecumseh Trail",
+        "distance_mi": 5,
+        "elevation_gain_ft": 2200,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3997,
+        "seasonal_notes": "Starts at the Waterville Valley ski area."
+      }
+    ]
+  },
+  {
+    "slug": "mount-hale",
+    "name": "Mount Hale",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2425,
+    "lon": -71.5195,
+    "elevation_base_ft": 1750,
+    "elevation_summit_ft": 4049,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4049 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Hale Brook Trail",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 2300,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 4049,
+        "seasonal_notes": "Zealand Rd closes in winter, adding 2.5 miles each way."
+      }
+    ]
+  },
+  {
+    "slug": "zealand-falls",
+    "name": "Zealand Falls",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2271,
+    "lon": -71.48,
+    "elevation_base_ft": 2000,
+    "elevation_summit_ft": null,
+    "managing_agency": "USFS White Mountain NF / AMC",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Zealand Trail to Zealand Falls Hut",
+        "distance_mi": 5.6,
+        "elevation_gain_ft": 650,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Beaver ponds and an AMC hut; road closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "cannon-mountain-hike",
+    "name": "Cannon Mountain (Hike)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.1567,
+    "lon": -71.6855,
+    "elevation_base_ft": 1950,
+    "elevation_summit_ft": 4081,
+    "managing_agency": "NH State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4081 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Kinsman Ridge Trail to Cannon",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 2100,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4081,
+        "seasonal_notes": "Steep and rocky; observation deck on top."
+      }
+    ]
+  },
+  {
+    "slug": "mount-liberty",
+    "name": "Mount Liberty",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0956,
+    "lon": -71.6774,
+    "elevation_base_ft": 1450,
+    "elevation_summit_ft": 4439,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4439 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Liberty Spring Trail",
+        "distance_mi": 6.4,
+        "elevation_gain_ft": 3150,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4439,
+        "seasonal_notes": "Rocky summit cone on Franconia Ridge."
+      }
+    ]
+  },
+  {
+    "slug": "mount-carrigain",
+    "name": "Mount Carrigain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0928,
+    "lon": -71.4136,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": 4665,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000",
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4665 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Signal Ridge Trail",
+        "distance_mi": 10,
+        "elevation_gain_ft": 3300,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4665,
+        "seasonal_notes": "Tower view over the Pemigewasset Wilderness; Sawyer River Rd closes in winter."
+      }
+    ]
+  },
+  {
+    "slug": "mount-major",
+    "name": "Mount Major",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.5178,
+    "lon": -71.2735,
+    "elevation_base_ft": 650,
+    "elevation_summit_ft": 1732,
+    "managing_agency": "NH Forests and Lands",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1732 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Major loop",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 1150,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1732,
+        "seasonal_notes": "Bare summit over Lake Winnipesaukee; very busy on weekends."
+      }
+    ]
+  },
+  {
+    "slug": "mount-cardigan",
+    "name": "Mount Cardigan",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.6491,
+    "lon": -71.912,
+    "elevation_base_ft": 2100,
+    "elevation_summit_ft": 3136,
+    "managing_agency": "NH State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3136 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "West Ridge Trail",
+        "distance_mi": 3,
+        "elevation_gain_ft": 1200,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3136,
+        "seasonal_notes": "Huge bare granite summit; windy."
+      }
+    ]
+  },
+  {
+    "slug": "pack-monadnock",
+    "name": "Pack Monadnock",
+    "state": "NH",
+    "region": "Monadnock Region",
+    "lat": 42.862,
+    "lon": -71.8784,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 2270,
+    "managing_agency": "NH State Parks (Miller State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2270 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Marion Davis Trail",
+        "distance_mi": 2.8,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2270,
+        "seasonal_notes": "Fire tower and hawk watch."
+      }
+    ]
+  },
+  {
+    "slug": "mount-kearsarge-nh",
+    "name": "Mount Kearsarge",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.3848,
+    "lon": -71.8536,
+    "elevation_base_ft": 1800,
+    "elevation_summit_ft": 2923,
+    "managing_agency": "NH State Parks (Winslow)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2923 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Winslow Trail",
+        "distance_mi": 2,
+        "elevation_gain_ft": 1100,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 2923,
+        "seasonal_notes": "Bare summit with a fire tower."
+      }
+    ]
+  },
+  {
+    "slug": "mount-pemigewasset",
+    "name": "Mount Pemigewasset",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.1044,
+    "lon": -71.6831,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": 2523,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2523 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Pemigewasset Trail",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 1300,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2523,
+        "seasonal_notes": "Cliff over Franconia Notch (\"Indian Head\")."
+      }
+    ]
+  },
+  {
+    "slug": "mount-hunger",
+    "name": "Mount Hunger",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 44.3869,
+    "lon": -72.6624,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 3539,
+    "managing_agency": "Vermont FPR (C.C. Putnam State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Waterbury Trail",
+        "distance_mi": 4,
+        "elevation_gain_ft": 2290,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3539,
+        "seasonal_notes": "Bare summit with views of the Presidentials and Camel's Hump."
+      }
+    ]
+  },
+  {
+    "slug": "stowe-pinnacle",
+    "name": "Stowe Pinnacle",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.4278,
+    "lon": -72.6539,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 2628,
+    "managing_agency": "Vermont FPR (C.C. Putnam State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2628 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Pinnacle Trail",
+        "distance_mi": 2.8,
+        "elevation_gain_ft": 1500,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2628,
+        "seasonal_notes": "Short, steep and rewarding."
+      }
+    ]
+  },
+  {
+    "slug": "sterling-pond",
+    "name": "Sterling Pond",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.5539,
+    "lon": -72.7889,
+    "elevation_base_ft": 2160,
+    "elevation_summit_ft": 3030,
+    "managing_agency": "Vermont FPR (Mt. Mansfield State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail to Sterling Pond",
+        "distance_mi": 2.2,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3030,
+        "seasonal_notes": "Route 108 through the notch closes in winter."
+      }
+    ]
+  },
+  {
+    "slug": "mount-pisgah-vt",
+    "name": "Mount Pisgah (Willoughby)",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.7166,
+    "lon": -72.0201,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": 2785,
+    "managing_agency": "Vermont FPR (Willoughby State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2785 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "South Trail to Mount Pisgah",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 1600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2785,
+        "seasonal_notes": "Cliff-top lookouts over Lake Willoughby."
+      }
+    ]
+  },
+  {
+    "slug": "killington-peak-hike",
+    "name": "Killington Peak (Hike)",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.6305,
+    "lon": -72.8668,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 4242,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4242 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Bucklin Trail",
+        "distance_mi": 7.2,
+        "elevation_gain_ft": 2500,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4242,
+        "seasonal_notes": "Second-highest peak in Vermont."
+      }
+    ]
+  },
+  {
+    "slug": "deer-leap",
+    "name": "Deer Leap",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.6672,
+    "lon": -72.8306,
+    "elevation_base_ft": 2100,
+    "elevation_summit_ft": 2782,
+    "managing_agency": "USFS Green Mountain NF / Appalachian Trail",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Deer Leap Overlook",
+        "distance_mi": 3,
+        "elevation_gain_ft": 650,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2782,
+        "seasonal_notes": "Starts at the Inn at Long Trail."
+      }
+    ]
+  },
+  {
+    "slug": "mount-tom-woodstock",
+    "name": "Mount Tom (Woodstock)",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.6268,
+    "lon": -72.5165,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": 1340,
+    "managing_agency": "NPS Marsh-Billings-Rockefeller",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Tom from Faulkner Park",
+        "distance_mi": 3,
+        "elevation_gain_ft": 650,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1340,
+        "seasonal_notes": "Switchbacks to views over Woodstock village."
+      }
+    ]
+  },
+  {
+    "slug": "haystack-mountain-vt",
+    "name": "Haystack Mountain (Wilmington)",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.9204,
+    "lon": -72.9171,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 3425,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3425 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Haystack Mountain Trail",
+        "distance_mi": 4.8,
+        "elevation_gain_ft": 1100,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3425,
+        "seasonal_notes": "Views over Harriman Reservoir."
+      }
+    ]
+  },
+  {
+    "slug": "mount-equinox",
+    "name": "Mount Equinox",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.1653,
+    "lon": -73.0748,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 3848,
+    "managing_agency": "Equinox Preservation Trust",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Blue Summit Trail",
+        "distance_mi": 6,
+        "elevation_gain_ft": 2900,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3848,
+        "seasonal_notes": "Relentlessly steep; summit road open in season."
+      }
+    ]
+  },
+  {
+    "slug": "harmon-hill",
+    "name": "Harmon Hill",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.8873,
+    "lon": -73.1159,
+    "elevation_base_ft": 1360,
+    "elevation_summit_ft": 2325,
+    "managing_agency": "USFS Green Mountain NF / Appalachian Trail",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail to Harmon Hill",
+        "distance_mi": 3.4,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2325,
+        "seasonal_notes": "Steep stone steps, then a meadow view of Bennington."
+      }
+    ]
+  },
+  {
+    "slug": "snake-mountain",
+    "name": "Snake Mountain",
+    "state": "VT",
+    "region": "Champlain Valley",
+    "lat": 44.0491,
+    "lon": -73.2735,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 1293,
+    "managing_agency": "Vermont Fish and Wildlife",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1293 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Snake Mountain Trail",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1293,
+        "seasonal_notes": "Cliff view over Lake Champlain and the Adirondacks."
+      }
+    ]
+  },
+  {
+    "slug": "mount-battie",
+    "name": "Mount Battie",
+    "state": "ME",
+    "region": "Midcoast Maine",
+    "lat": 44.2178,
+    "lon": -69.0624,
+    "elevation_base_ft": 50,
+    "elevation_summit_ft": 787,
+    "managing_agency": "Maine Bureau of Parks and Lands (Camden Hills)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (787 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Battie Trail",
+        "distance_mi": 1.6,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 787,
+        "seasonal_notes": "Steep and short to the Camden harbor view."
+      }
+    ]
+  },
+  {
+    "slug": "cadillac-north-ridge",
+    "name": "Cadillac Mountain (North Ridge)",
+    "state": "ME",
+    "region": "Acadia",
+    "lat": 44.3744,
+    "lon": -68.2268,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": 1529,
+    "managing_agency": "NPS Acadia National Park",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (1529 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "North Ridge Trail",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 1200,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 1529,
+        "seasonal_notes": "Open granite ridge; Acadia park pass required."
+      }
+    ]
+  },
+  {
+    "slug": "beehive-acadia",
+    "name": "The Beehive",
+    "state": "ME",
+    "region": "Acadia",
+    "lat": 44.332,
+    "lon": -68.1859,
+    "elevation_base_ft": 50,
+    "elevation_summit_ft": 518,
+    "managing_agency": "NPS Acadia National Park",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (518 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Beehive Trail loop",
+        "distance_mi": 1.5,
+        "elevation_gain_ft": 450,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 518,
+        "seasonal_notes": "Iron rungs on exposed cliffs; closed when icy. Park pass required."
+      }
+    ]
+  },
+  {
+    "slug": "grafton-notch",
+    "name": "Grafton Notch (Old Speck, Table Rock)",
+    "state": "ME",
+    "region": "Western Maine Mountains",
+    "lat": 44.5897,
+    "lon": -70.9461,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 4144,
+    "managing_agency": "Maine Bureau of Parks and Lands",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4144 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Old Speck via the Appalachian Trail",
+        "distance_mi": 7.6,
+        "elevation_gain_ft": 2700,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4144,
+        "seasonal_notes": "Observation tower on top."
+      },
+      {
+        "route_name": "Table Rock loop",
+        "distance_mi": 2.4,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2350,
+        "seasonal_notes": "Steep, then a big flat ledge over the notch."
+      }
+    ]
+  },
+  {
+    "slug": "borestone-mountain",
+    "name": "Borestone Mountain",
+    "state": "ME",
+    "region": "Maine Highlands",
+    "lat": 45.3801,
+    "lon": -69.4234,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": 1947,
+    "managing_agency": "Maine Audubon",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Base Trail and Summit Trail",
+        "distance_mi": 4,
+        "elevation_gain_ft": 1200,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1947,
+        "seasonal_notes": "Two rocky summits over Sunrise Pond; closed in winter (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "hawk-mountain",
+    "name": "Hawk Mountain Sanctuary",
+    "state": "PA",
+    "region": "Eastern Pennsylvania",
+    "lat": 40.6355,
+    "lon": -75.9906,
+    "elevation_base_ft": 1300,
+    "elevation_summit_ft": 1521,
+    "managing_agency": "Hawk Mountain Sanctuary Association",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "North Lookout via the Lookout Trail",
+        "distance_mi": 2,
+        "elevation_gain_ft": 400,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1521,
+        "seasonal_notes": "Famous fall hawk migration; trail fee."
+      }
+    ]
+  },
+  {
+    "slug": "ricketts-glen",
+    "name": "Ricketts Glen Falls Trail",
+    "state": "PA",
+    "region": "Northeast Pennsylvania",
+    "lat": 41.3297,
+    "lon": -76.2789,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": null,
+    "managing_agency": "PA DCNR (Ricketts Glen State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Falls Trail loop",
+        "distance_mi": 7.2,
+        "elevation_gain_ft": 1000,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "21 waterfalls on steep, slippery stone steps; ice gear required in winter."
+      }
+    ]
+  },
+  {
+    "slug": "wyanokie-high-point",
+    "name": "Wyanokie High Point",
+    "state": "NJ",
+    "region": "Northern New Jersey",
+    "lat": 41.056,
+    "lon": -74.346,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 960,
+    "managing_agency": "NJ State Parks (Norvin Green)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Wyanokie High Point loop",
+        "distance_mi": 4,
+        "elevation_gain_ft": 800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 960,
+        "seasonal_notes": "Starts at the Weis Ecology Center; NYC skyline on clear days."
+      }
+    ]
+  },
+  {
+    "slug": "tillman-ravine",
+    "name": "Tillman Ravine",
+    "state": "NJ",
+    "region": "Northwest New Jersey",
+    "lat": 41.1621,
+    "lon": -74.8678,
+    "elevation_base_ft": 800,
+    "elevation_summit_ft": null,
+    "managing_agency": "NJ State Parks (Stokes State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Tillman Ravine loop",
+        "distance_mi": 1.5,
+        "elevation_gain_ft": 200,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Hemlock gorge with small falls."
+      }
+    ]
+  },
+  {
+    "slug": "brace-mountain",
+    "name": "Brace Mountain",
+    "state": "NY",
+    "region": "Taconics",
+    "lat": 42.0496,
+    "lon": -73.5258,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 2316,
+    "managing_agency": "NY State Parks (Taconic State Park)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2316 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "South Taconic Trail to Brace Mountain",
+        "distance_mi": 5,
+        "elevation_gain_ft": 1500,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 2316,
+        "seasonal_notes": "Open ridge where NY, MA and CT meet."
       }
     ]
   }

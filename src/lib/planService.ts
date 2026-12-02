@@ -3,7 +3,7 @@
 import { ACTIVITIES } from "./activities";
 import { getConditionsFor } from "./conditions";
 import { localParts } from "./conditions/normalize";
-import { PREFILTER, isMockMode } from "./config";
+import { CANDIDATES_PER_ACTIVITY, isMockMode } from "./config";
 import { LOCATIONS, foodStopsNear } from "./data/catalog";
 import { plan } from "./engine/planner";
 import type { Candidate, PlanResult, Route, TripRequest } from "./engine/types";
@@ -30,7 +30,8 @@ export async function loadCandidates(r: TripRequest, start: LatLon, maxDrive: nu
     .map((l) => ({ l, drive: getDriveTime(start, l) }))
     .filter((x) => named.size > 0 || x.drive.minutes <= maxDrive)
     .sort((a, b) => a.drive.minutes - b.drive.minutes);
-  const picked = [...types].flatMap((t) => near.filter((x) => x.l.type === t).slice(0, PREFILTER.routeTopN * 2));
+  const limit = (t: string) => CANDIDATES_PER_ACTIVITY[ACTIVITIES.find((a) => a.type === t)?.key ?? "hike"];
+  const picked = [...types].flatMap((t) => near.filter((x) => x.l.type === t).slice(0, limit(t)));
 
   const conds = await getConditionsFor(picked.map((x) => x.l));
 

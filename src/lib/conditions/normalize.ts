@@ -62,27 +62,31 @@ export function normalizeHours(om: OpenMeteoResponse, baseFt: number, summitFt: 
     const d = new Date(sec * 1000);
     const tempF = n(h.temperature_2m[i]);
     const wind = n(h.wind_speed_10m[i]);
+    const code = Math.round(n(h.weather_code[i]));
+    // Derived when the request skips them (10-variable limit, see openMeteo.ts):
+    const precip = h.precipitation?.[i] ?? n(h.rain[i]) + n(h.snowfall[i]) / 10; // VERIFY: ~10:1 snow-to-water
+    const feels = h.apparent_temperature?.[i] ?? windChillF(tempF, wind);
     const gust = Math.max(wind, n(h.wind_gusts_10m[i], wind));
-    const height850 = h.geopotential_height_850hPa[i];
-    const sWind = summitWindMph(wind, baseFt, summitFt, h.wind_speed_850hPa[i], height850 === null ? null : height850 * M_TO_FT);
+    const height850 = h.geopotential_height_850hPa?.[i] ?? 1460; // typical 850 hPa height, m
+    const sWind = summitWindMph(wind, baseFt, summitFt, h.wind_speed_850hPa[i], height850 * M_TO_FT);
     const gustFactor = Math.min(SUMMIT_WIND.maxGustFactor, wind > 0 ? gust / wind : SUMMIT_WIND.maxGustFactor);
     const sTemp = lapseTempF(tempF, baseFt, summitFt);
-    const vis = h.visibility[i];
+    const vis = h.visibility?.[i] ?? (code === 45 || code === 48 ? 500 : null); // fog codes → ~0.3 mi
     return {
       time: d.toISOString(),
       localHour: localParts(d).hour,
       tempF: round1(tempF),
-      feelsLikeF: round1(n(h.apparent_temperature[i], tempF)),
+      feelsLikeF: round1(feels ?? tempF),
       windMph: round1(wind),
       gustMph: round1(gust),
       windDirDeg: Math.round(n(h.wind_direction_10m[i])),
       precipProbPct: Math.round(n(h.precipitation_probability[i])),
-      precipIn: Math.round(n(h.precipitation[i]) * 100) / 100,
+      precipIn: Math.round(n(precip) * 100) / 100,
       rainIn: Math.round(n(h.rain[i]) * 100) / 100,
       snowIn: Math.round(n(h.snowfall[i]) * 100) / 100,
       cloudPct: Math.round(n(h.cloud_cover[i])),
       visibilityMi: vis === null ? null : round1(visUnit === "ft" ? vis / 5280 : vis / 1609.34),
-      weatherCode: Math.round(n(h.weather_code[i])),
+      weatherCode: code,
       summitTempF: round1(sTemp),
       summitWindMph: round1(sWind),
       // Never below the base gust: exposed summits are at least as gusty as the base.

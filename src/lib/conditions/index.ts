@@ -30,7 +30,8 @@ function toConditions(l: CatalogLocation, wx: WeatherResult): LocationConditions
 /** Conditions for many locations at once (batched weather requests). */
 export async function getConditionsFor(locs: CatalogLocation[]): Promise<Map<string, LocationConditions>> {
   const wx = await getHourlyForecasts(locs.map((l) => ({ lat: l.lat, lon: l.lon, elevationFt: l.elevationBaseFt })));
-  return new Map(locs.map((l, i) => [l.slug, toConditions(l, wx[i])]));
+  // Locations whose weather couldn't be fetched are left out rather than failing the plan.
+  return new Map(locs.flatMap((l, i) => (wx[i] ? [[l.slug, toConditions(l, wx[i])] as const] : [])));
 }
 
 export async function getLocationConditions(slug: string): Promise<LocationConditions | null> {
@@ -44,5 +45,5 @@ export async function getRawSources(slug: string) {
   const l = locationBySlug(slug);
   if (!l) return null;
   const [wx] = await getHourlyForecasts([{ lat: l.lat, lon: l.lon, elevationFt: l.elevationBaseFt }]);
-  return { openMeteo: wx };
+  return { openMeteo: wx ?? "unavailable" };
 }

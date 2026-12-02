@@ -709,3 +709,14 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 - Owner asked for a box where you type a town or ZIP code instead of the Home / My location switch. `LocationBox` sits on the home page and in Settings: suggestions appear 300 ms after you stop typing, picking one saves it as the start, and Today's best reloads.
 - The 📍 button fills in the GPS position. `src/lib/sources/geocode.ts` uses Open-Meteo geocoding, filtered to NY/NJ/CT/MA/RI/VT/NH/ME/PA towns.
 - Checked at phone size: "05401" → Burlington, VT, after which Today's best showed Mount Abraham, the Burlington Waterfront ride, Stowe and Camel's Hump. A new area takes about 8–10 s on a cold weather cache.
+
+### 2026-12-02 — Up to 100 hikes per search; 98 more trailheads
+- `CANDIDATES_PER_ACTIVITY` in `config.ts` sets how many places a search scores: hike 100, ski 30, ride 30 (it was 30 each). Closest first, within the drive limit.
+- Added 98 trailheads and 6 extra routes at existing trailheads (Sunfish Pond, Bonticou Crag, Mount Jo, Mount Jackson, Lonesome Lake, Table Rock). The catalog is now 147 trailheads / 156 routes, with 83 hikes within 150 min of Waccabuc and 102 within 4 h.
+  - Summits were checked against OpenStreetMap peak elevations: 54 now use the OSM value, where it was within 150 ft of mine. Every estimated trailhead is 0–5 km from its OSM summit.
+  - Mount Hunger (OSM matched another peak) and Rooster Comb (OSM 2,592 vs 2,788) keep my figures and are flagged. Trailhead coordinates and route figures are unverified estimates.
+- **Weather speed and limits:**
+  - Requests now ask for exactly 10 variables, because Open-Meteo counts more than 10 as extra calls. Feels-like (wind chill), total precipitation (rain + snow ÷ 10, VERIFY), fog (weather codes 45/48) and the 850 hPa height (1,460 m) are derived instead.
+  - Batches are bigger (40 locations) and run 3 at a time. A failed batch is retried once, then left out of the plan instead of failing it.
+  - Results: all 201 locations load in about 8 s (was 32 s), a 100-hike search on an empty cache takes about 7 s, and the phone cache is 11.4 KB per location (was 18.7 KB).
+  - While testing I hit the free 600-requests-a-minute limit, which led to these changes. Normal use is well below it.
