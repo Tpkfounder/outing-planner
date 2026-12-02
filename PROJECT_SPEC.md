@@ -720,3 +720,16 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
   - Batches are bigger (40 locations) and run 3 at a time. A failed batch is retried once, then left out of the plan instead of failing it.
   - Results: all 201 locations load in about 8 s (was 32 s), a 100-hike search on an empty cache takes about 7 s, and the phone cache is 11.4 KB per location (was 18.7 KB).
   - While testing I hit the free 600-requests-a-minute limit, which led to these changes. Normal use is well below it.
+
+### 2026-12-02 — More Vermont and New Hampshire
+- **Hikes: 35 new trailheads and 2 extra routes.** Mount Madison at Appalachia, and Mount Avalon at Crawford Notch.
+  - Vermont: Mount Ellen, Mount Philo, Elmore, Mount Hor, Owl's Head, Burke, Jay Peak, Sunset Ridge, White Rocks, Bromley, Mount Olga, Putney, Great Cliff of Mount Horrid, Rattlesnake Point, Texas Falls, Quechee Gorge.
+  - New Hampshire: Ammonoosuc Ravine, Appalachia (Adams, Madison), Edmands Path, Garfield, Black Cap, Diana's Baths, Kearsarge North, Morgan–Percival, West Rattlesnake, Sunapee, Cube, Smarts, North Percy, Starr King, Table Rock (Dixville), Artist's Bluff, Hedgehog, Sabbaday Falls, Boulder Loop.
+  - 18 summits use OpenStreetMap elevations. Mount Ellen, Mount Adams and Mount Garfield keep the official 4,000-footer list values. Trailheads are 0–6 km from their OSM summits.
+- **Rides: 17 new starts and 1 extra route** (Smugglers' Notch climb from Stowe).
+  - Vermont: Rochester (Brandon and Middlebury gaps), Woodstock, Manchester, Brattleboro, Middlebury, Craftsbury, Lake Willoughby, Bennington.
+  - New Hampshire: Bartlett (Bear Notch), North Conway, Hanover, New London (Sunapee), Holderness (Squam), Wolfeboro, Peterborough, Portsmouth, Jackson.
+  - 15 starts are within 2 km of the OpenStreetMap town.
+- **Totals:** 182 trailheads / 193 routes, 44 ride starts / 48 routes, 253 locations in all. The live check passes for all of them in about 9 s.
+- "Mount Washington" now finds both Tuckerman and Ammonoosuc; the tests were updated.
+- All new entries are unverified: route figures are from memory, and the Wolfeboro and Westmore starts are estimates.

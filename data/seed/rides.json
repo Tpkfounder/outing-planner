@@ -1100,6 +1100,18 @@
         "outbound_heading_deg": 315,
         "max_elevation_ft": 1000,
         "seasonal_notes": "Paved path along the West Branch toward Mount Mansfield."
+      },
+      {
+        "route_name": "Smugglers' Notch climb",
+        "distance_mi": 18,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 315,
+        "max_elevation_ft": 2162,
+        "seasonal_notes": "Route 108 through the notch is closed in winter; very steep switchbacks at the top."
       }
     ]
   },
@@ -1186,6 +1198,725 @@
         "outbound_heading_deg": 0,
         "max_elevation_ft": 200,
         "seasonal_notes": "Flat island roads with lake views; windy."
+      }
+    ]
+  },
+  {
+    "slug": "rochester-vt",
+    "name": "Rochester (Vermont gaps)",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 43.8743,
+    "lon": -72.8079,
+    "elevation_base_ft": 840,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (VT 73 / VT 125)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Village lots in Rochester.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.1 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Brandon Gap and Middlebury Gap loop",
+        "distance_mi": 60,
+        "elevation_gain_ft": 4200,
+        "route_type": "loop",
+        "difficulty": "very_hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 2183,
+        "seasonal_notes": "Two classic gap climbs; Route 73 and 125 are steep and twisty."
+      }
+    ]
+  },
+  {
+    "slug": "woodstock-vt",
+    "name": "Woodstock (Vermont)",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.6237,
+    "lon": -72.5185,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Windsor County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Village lots in Woodstock (metered).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.1 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Woodstock, Reading and Plymouth loop",
+        "distance_mi": 40,
+        "elevation_gain_ft": 2800,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 225,
+        "max_elevation_ft": 1900,
+        "seasonal_notes": "Rolling farm roads; Route 106 has a narrow shoulder."
+      }
+    ]
+  },
+  {
+    "slug": "manchester-vt",
+    "name": "Manchester (Vermont)",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.1637,
+    "lon": -73.0723,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Bennington County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Manchester Center.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 1.9 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Manchester, Dorset and Danby loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1000,
+        "seasonal_notes": "Valley loop under Mount Equinox and Dorset Peak."
+      }
+    ]
+  },
+  {
+    "slug": "brattleboro",
+    "name": "Brattleboro",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.8509,
+    "lon": -72.5579,
+    "elevation_base_ft": 250,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Windham County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Downtown lots in Brattleboro.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.1 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "West River and Newfane loop",
+        "distance_mi": 35,
+        "elevation_gain_ft": 1800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 315,
+        "max_elevation_ft": 600,
+        "seasonal_notes": "Covered bridges and the Newfane green."
+      }
+    ]
+  },
+  {
+    "slug": "middlebury-vt",
+    "name": "Middlebury",
+    "state": "VT",
+    "region": "Champlain Valley",
+    "lat": 44.0153,
+    "lon": -73.1673,
+    "elevation_base_ft": 370,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Addison County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Middlebury.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.1 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Champlain Valley loop to Bridport",
+        "distance_mi": 35,
+        "elevation_gain_ft": 1200,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 500,
+        "seasonal_notes": "Flat farmland with Adirondack views; windy."
+      }
+    ]
+  },
+  {
+    "slug": "craftsbury",
+    "name": "Craftsbury Common",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.6563,
+    "lon": -72.374,
+    "elevation_base_ft": 1100,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Orleans County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Parking near the Craftsbury Common green.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.8 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Craftsbury loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 2000,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1600,
+        "seasonal_notes": "Quiet hill-farm roads; some packed-dirt sections possible (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "lake-willoughby",
+    "name": "Lake Willoughby",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.7445,
+    "lon": -72.0558,
+    "elevation_base_ft": 1170,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Orleans County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "North Beach lot, Westmore.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: estimated (village or lot, not the OSM town centroid)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Lake Willoughby loop",
+        "distance_mi": 26,
+        "elevation_gain_ft": 1900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 1500,
+        "seasonal_notes": "Route 5A along the lake under the cliffs."
+      }
+    ]
+  },
+  {
+    "slug": "bennington",
+    "name": "Bennington",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.8781,
+    "lon": -73.1968,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Bennington County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Downtown lots in Bennington.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.1 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Bennington and Shaftsbury loop",
+        "distance_mi": 28,
+        "elevation_gain_ft": 1600,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1000,
+        "seasonal_notes": "Covered bridges and the Battle Monument."
+      }
+    ]
+  },
+  {
+    "slug": "bartlett-nh",
+    "name": "Bartlett (Bear Notch)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0778,
+    "lon": -71.284,
+    "elevation_base_ft": 680,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads / USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Bartlett village.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "big_climb"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.2 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Bear Notch Road and Kancamagus loop",
+        "distance_mi": 32,
+        "elevation_gain_ft": 2400,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 1800,
+        "seasonal_notes": "Bear Notch Rd is closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "north-conway",
+    "name": "North Conway",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0537,
+    "lon": -71.1284,
+    "elevation_base_ft": 530,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Carroll County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Schouler Park lot, North Conway.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 1.8 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "West Side Road loop",
+        "distance_mi": 20,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 650,
+        "seasonal_notes": "Flat valley roads under Cathedral Ledge; busy in summer and foliage."
+      }
+    ]
+  },
+  {
+    "slug": "hanover-nh",
+    "name": "Hanover",
+    "state": "NH",
+    "region": "Upper Valley",
+    "lat": 43.7022,
+    "lon": -72.2896,
+    "elevation_base_ft": 530,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Grafton County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Hanover (metered).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Hanover and Lyme River Road loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 900,
+        "seasonal_notes": "Connecticut River valley roads."
+      }
+    ]
+  },
+  {
+    "slug": "new-london-nh",
+    "name": "New London (Lake Sunapee)",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.414,
+    "lon": -71.9851,
+    "elevation_base_ft": 1300,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Merrimack/Sullivan County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in New London.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Lake Sunapee loop",
+        "distance_mi": 25,
+        "elevation_gain_ft": 1600,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 1400,
+        "seasonal_notes": "Rolling lake loop; Route 103 is busy in summer."
+      }
+    ]
+  },
+  {
+    "slug": "holderness-nh",
+    "name": "Holderness (Squam Lake)",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.7323,
+    "lon": -71.5884,
+    "elevation_base_ft": 500,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Grafton County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Holderness.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Squam Lake loop",
+        "distance_mi": 28,
+        "elevation_gain_ft": 1700,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 45,
+        "max_elevation_ft": 900,
+        "seasonal_notes": "Lake views and short climbs."
+      }
+    ]
+  },
+  {
+    "slug": "wolfeboro-nh",
+    "name": "Wolfeboro",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.5856,
+    "lon": -71.207,
+    "elevation_base_ft": 520,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Carroll County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Wolfeboro.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: estimated (village or lot, not the OSM town centroid)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Wolfeboro and Tuftonboro loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 900,
+        "seasonal_notes": "Lake Winnipesaukee shore and hill farms."
+      }
+    ]
+  },
+  {
+    "slug": "peterborough-nh",
+    "name": "Peterborough",
+    "state": "NH",
+    "region": "Monadnock Region",
+    "lat": 42.8707,
+    "lon": -71.9518,
+    "elevation_base_ft": 750,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Hillsborough/Cheshire County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in Peterborough.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.8 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Peterborough, Dublin and Harrisville loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 2200,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 270,
+        "max_elevation_ft": 1500,
+        "seasonal_notes": "Monadnock views and mill villages."
+      }
+    ]
+  },
+  {
+    "slug": "portsmouth-nh",
+    "name": "Portsmouth (Seacoast)",
+    "state": "NH",
+    "region": "Seacoast",
+    "lat": 43.0718,
+    "lon": -70.7626,
+    "elevation_base_ft": 20,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Rockingham County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Downtown garages in Portsmouth.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.4 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Seacoast loop on Route 1A",
+        "distance_mi": 30,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 100,
+        "seasonal_notes": "Flat ocean road; sea breeze and summer traffic."
+      }
+    ]
+  },
+  {
+    "slug": "jackson-nh",
+    "name": "Jackson",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.1442,
+    "lon": -71.1848,
+    "elevation_base_ft": 750,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Carroll County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Lots by the Jackson covered bridge.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Start coords: village center, within 0.3 km of the OpenStreetMap town",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Five Mile Circuit and Carter Notch Road climb",
+        "distance_mi": 15,
+        "elevation_gain_ft": 1500,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1900,
+        "seasonal_notes": "Steep, quiet climb with Wildcat views."
       }
     ]
   }

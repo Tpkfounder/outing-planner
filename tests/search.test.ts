@@ -20,14 +20,15 @@ describe("place search (owner feedback: the search box should find places)", () 
   });
 
   it("finds place names inside a sentence, but not loose words", () => {
-    expect(placesInText("big hike at Mount Washington saturday").map((l) => l.slug)).toEqual(["mount-washington-tuckerman"]);
+    // Two trailheads go up Mount Washington: Tuckerman Ravine and Ammonoosuc Ravine.
+    expect(placesInText("big hike at Mount Washington saturday").map((l) => l.slug).sort()).toEqual(["ammonoosuc-ravine", "mount-washington-tuckerman"]);
     expect(placesInText("skiing at stowe this weekend").map((l) => l.slug)).toContain("stowe");
     expect(placesInText("big hike saturday back by 5")).toEqual([]);
   });
 
   it("a bare place name plans that place, with its activity", () => {
     const r = parseWithRules("Mount Washington", "2026-12-01");
-    expect(r.places).toEqual(["mount-washington-tuckerman"]);
+    expect(r.places.sort()).toEqual(["ammonoosuc-ravine", "mount-washington-tuckerman"]);
     expect(r.activities).toEqual(["hike"]);
     expect(r.date).toBeNull();
   });
@@ -40,7 +41,7 @@ describe("creating a plan without a day (mock weather, no network)", () => {
     const rec = getPlan(res.id)!;
     expect(rec.plan.request.dateFlex).toBe("any_day_this_week");
     expect(rec.plan.parseNote).toMatch(/best day in the next week/);
-    expect(rec.plan.activities[0].best?.location.slug).toBe("mount-washington-tuckerman");
+    expect(["mount-washington-tuckerman", "ammonoosuc-ravine"]).toContain(rec.plan.activities[0].best?.location.slug);
   });
 });
 

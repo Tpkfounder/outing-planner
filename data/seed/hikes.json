@@ -1672,6 +1672,16 @@
         "exposure": "partial",
         "summit_elevation_ft": 4052,
         "seasonal_notes": "Open summit cone with Presidential views."
+      },
+      {
+        "route_name": "Mount Avalon",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 1550,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3442,
+        "seasonal_notes": "Steep finish to a rocky knob over the notch."
       }
     ]
   },
@@ -6292,6 +6302,1503 @@
         "exposure": "partial",
         "summit_elevation_ft": 2316,
         "seasonal_notes": "Open ridge where NY, MA and CT meet."
+      }
+    ]
+  },
+  {
+    "slug": "mount-ellen",
+    "name": "Mount Ellen",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 44.1631,
+    "lon": -72.9443,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 4083,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "vt_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Jerusalem Trail to Mount Ellen",
+        "distance_mi": 6.6,
+        "elevation_gain_ft": 2500,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4083,
+        "seasonal_notes": "Long Trail ridge through high spruce; Sugarbush lifts near the top."
+      }
+    ]
+  },
+  {
+    "slug": "mount-philo",
+    "name": "Mount Philo",
+    "state": "VT",
+    "region": "Champlain Valley",
+    "lat": 44.2777,
+    "lon": -73.2216,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 988,
+    "managing_agency": "Vermont State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (988 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Philo Trail",
+        "distance_mi": 2,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 988,
+        "seasonal_notes": "Short climb to a classic Champlain and Adirondack view; park road closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "elmore-mountain",
+    "name": "Elmore Mountain Fire Tower",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.5378,
+    "lon": -72.5334,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 2585,
+    "managing_agency": "Vermont State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2585 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Fire Tower Trail and Ridge Trail loop",
+        "distance_mi": 4.5,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2585,
+        "seasonal_notes": "Tower over Lake Elmore; Balanced Rock on the ridge."
+      }
+    ]
+  },
+  {
+    "slug": "mount-hor",
+    "name": "Mount Hor",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.7096,
+    "lon": -72.042,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 2657,
+    "managing_agency": "Vermont FPR (Willoughby State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2657 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Herbert Hawkes Trail to the Willoughby overlooks",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2657,
+        "seasonal_notes": "Cliff-top views straight down Lake Willoughby."
+      }
+    ]
+  },
+  {
+    "slug": "owls-head-groton",
+    "name": "Owl's Head (Groton)",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.2955,
+    "lon": -72.2861,
+    "elevation_base_ft": 1700,
+    "elevation_summit_ft": 1958,
+    "managing_agency": "Vermont FPR (Groton State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Owl's Head Trail",
+        "distance_mi": 2,
+        "elevation_gain_ft": 400,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1958,
+        "seasonal_notes": "Stone fire lookout over Kettle Pond; road closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "burke-mountain",
+    "name": "Burke Mountain",
+    "state": "VT",
+    "region": "Northeast Kingdom",
+    "lat": 44.5715,
+    "lon": -71.896,
+    "elevation_base_ft": 1200,
+    "elevation_summit_ft": 3202,
+    "managing_agency": "Darling State Park / Burke Mountain",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3202 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Red Trail to Burke summit",
+        "distance_mi": 6,
+        "elevation_gain_ft": 2100,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3202,
+        "seasonal_notes": "Fire tower over the Northeast Kingdom."
+      }
+    ]
+  },
+  {
+    "slug": "jay-peak-long-trail",
+    "name": "Jay Peak (Long Trail)",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.9131,
+    "lon": -72.5034,
+    "elevation_base_ft": 2200,
+    "elevation_summit_ft": 3862,
+    "managing_agency": "Vermont FPR (Jay State Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3862 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail from Route 242",
+        "distance_mi": 3.4,
+        "elevation_gain_ft": 1680,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3862,
+        "seasonal_notes": "Rocky summit by the tram station; very windy."
+      }
+    ]
+  },
+  {
+    "slug": "sunset-ridge-mansfield",
+    "name": "Mount Mansfield (Sunset Ridge)",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 44.5266,
+    "lon": -72.8423,
+    "elevation_base_ft": 1800,
+    "elevation_summit_ft": 4396,
+    "managing_agency": "Vermont State Parks (Underhill)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4396 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Sunset Ridge Trail to the Chin",
+        "distance_mi": 6.6,
+        "elevation_gain_ft": 2550,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 4396,
+        "seasonal_notes": "Long open ridge on the west side; Underhill road closed to cars in winter (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "white-rocks-wallingford",
+    "name": "White Rocks (Wallingford)",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.4525,
+    "lon": -72.9364,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": 2200,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory",
+      "Route ends at an overlook below the summit"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "White Rocks Cliff Trail",
+        "distance_mi": 2.6,
+        "elevation_gain_ft": 800,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2200,
+        "seasonal_notes": "Overlook of the white quartzite slide and Otter Creek valley."
+      }
+    ]
+  },
+  {
+    "slug": "bromley-long-trail",
+    "name": "Bromley Mountain (Long Trail)",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.2184,
+    "lon": -72.9586,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 3281,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3281 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail to Bromley summit",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 1400,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3281,
+        "seasonal_notes": "Observation tower on the ski summit."
+      }
+    ]
+  },
+  {
+    "slug": "mount-olga",
+    "name": "Mount Olga Fire Tower",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.8519,
+    "lon": -72.8178,
+    "elevation_base_ft": 2100,
+    "elevation_summit_ft": 2418,
+    "managing_agency": "Vermont State Parks (Molly Stark)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2418 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Olga Trail",
+        "distance_mi": 1.7,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 2418,
+        "seasonal_notes": "Short loop to a fire tower over the Deerfield Valley."
+      }
+    ]
+  },
+  {
+    "slug": "putney-mountain",
+    "name": "Putney Mountain",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 42.9945,
+    "lon": -72.5743,
+    "elevation_base_ft": 1550,
+    "elevation_summit_ft": 1660,
+    "managing_agency": "Putney Mountain Association",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Ridge Trail to the summit meadow",
+        "distance_mi": 1,
+        "elevation_gain_ft": 150,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1660,
+        "seasonal_notes": "Hawk watch in fall; views to Monadnock."
+      }
+    ]
+  },
+  {
+    "slug": "great-cliff-horrid",
+    "name": "Great Cliff of Mount Horrid",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 43.8346,
+    "lon": -72.9714,
+    "elevation_base_ft": 2170,
+    "elevation_summit_ft": 2800,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory",
+      "Route ends at an overlook below the summit"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail to the Great Cliff overlook",
+        "distance_mi": 1.4,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2800,
+        "seasonal_notes": "Steep and short from Brandon Gap; closed spring–summer for nesting peregrines (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "rattlesnake-point",
+    "name": "Rattlesnake Point (Lake Dunmore)",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 43.8892,
+    "lon": -73.0727,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1500,
+    "managing_agency": "Vermont State Parks (Branbury)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Falls of Lana and Rattlesnake Point",
+        "distance_mi": 3.6,
+        "elevation_gain_ft": 1100,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1500,
+        "seasonal_notes": "Waterfall, then cliffs over Lake Dunmore."
+      }
+    ]
+  },
+  {
+    "slug": "texas-falls",
+    "name": "Texas Falls",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 43.933,
+    "lon": -72.9017,
+    "elevation_base_ft": 1150,
+    "elevation_summit_ft": null,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Texas Falls Nature Trail",
+        "distance_mi": 1.2,
+        "elevation_gain_ft": 150,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Gorge and pothole falls off Route 125."
+      }
+    ]
+  },
+  {
+    "slug": "quechee-gorge",
+    "name": "Quechee Gorge",
+    "state": "VT",
+    "region": "Central Vermont",
+    "lat": 43.6377,
+    "lon": -72.4089,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": null,
+    "managing_agency": "Vermont State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Quechee Gorge Trail",
+        "distance_mi": 2,
+        "elevation_gain_ft": 200,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Vermont's deepest gorge; busy in foliage season."
+      }
+    ]
+  },
+  {
+    "slug": "ammonoosuc-ravine",
+    "name": "Mount Washington via Ammonoosuc Ravine",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2671,
+    "lon": -71.353,
+    "elevation_base_ft": 2550,
+    "elevation_summit_ft": 6289,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "presidentials",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (6289 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Ammonoosuc Ravine Trail",
+        "distance_mi": 9,
+        "elevation_gain_ft": 3800,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 6289,
+        "seasonal_notes": "Waterfalls, then steep slabs past Lakes of the Clouds hut. Check the Mount Washington Observatory forecast."
+      }
+    ]
+  },
+  {
+    "slug": "appalachia",
+    "name": "Appalachia (Mount Adams, Mount Madison)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.3713,
+    "lon": -71.2892,
+    "elevation_base_ft": 1300,
+    "elevation_summit_ft": 5799,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "presidentials",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Adams via Valley Way",
+        "distance_mi": 9.6,
+        "elevation_gain_ft": 4500,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 5799,
+        "seasonal_notes": "Second-highest peak in the Northeast; long boulder summit cone."
+      },
+      {
+        "route_name": "Mount Madison via Valley Way",
+        "distance_mi": 8.6,
+        "elevation_gain_ft": 4100,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 5367,
+        "seasonal_notes": "Above treeline from Madison Hut; turn back in wind or cloud."
+      }
+    ]
+  },
+  {
+    "slug": "edmands-path",
+    "name": "Mount Eisenhower (Edmands Path)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.242,
+    "lon": -71.4128,
+    "elevation_base_ft": 2000,
+    "elevation_summit_ft": 4754,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "presidentials",
+      "above_treeline",
+      "nh_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (4754 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Edmands Path to Mount Eisenhower",
+        "distance_mi": 6.6,
+        "elevation_gain_ft": 2750,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 4754,
+        "seasonal_notes": "Gentlest way onto the Presidential ridge; Mt Clinton Rd closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "mount-garfield",
+    "name": "Mount Garfield",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2271,
+    "lon": -71.6131,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 4500,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "nh_4000",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Garfield Trail",
+        "distance_mi": 10,
+        "elevation_gain_ft": 3000,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4500,
+        "seasonal_notes": "Rocky summit with a view of Franconia Ridge; Gale River Loop Rd closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "black-cap",
+    "name": "Black Cap (Green Hills)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0571,
+    "lon": -71.0882,
+    "elevation_base_ft": 1700,
+    "elevation_summit_ft": 2356,
+    "managing_agency": "The Nature Conservancy (Green Hills Preserve)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2356 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Black Cap Trail",
+        "distance_mi": 2.4,
+        "elevation_gain_ft": 650,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2356,
+        "seasonal_notes": "Easy summit with views of Mount Washington and the Conway valley."
+      }
+    ]
+  },
+  {
+    "slug": "dianas-baths",
+    "name": "Diana's Baths",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0742,
+    "lon": -71.1653,
+    "elevation_base_ft": 650,
+    "elevation_summit_ft": null,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Moat Mountain Trail to Diana's Baths",
+        "distance_mi": 1.2,
+        "elevation_gain_ft": 100,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Cascades and pools; parking fee (VERIFY)."
+      }
+    ]
+  },
+  {
+    "slug": "kearsarge-north",
+    "name": "Kearsarge North",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0753,
+    "lon": -71.1091,
+    "elevation_base_ft": 680,
+    "elevation_summit_ft": 3251,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3251 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Kearsarge North Trail",
+        "distance_mi": 6.2,
+        "elevation_gain_ft": 2600,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3251,
+        "seasonal_notes": "Fire tower with a 360° view of the Presidentials."
+      }
+    ]
+  },
+  {
+    "slug": "morgan-percival",
+    "name": "Mount Morgan and Mount Percival",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.7843,
+    "lon": -71.5839,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": 2221,
+    "managing_agency": "USFS White Mountain NF / Squam Lakes Association",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2221 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Morgan and Percival loop",
+        "distance_mi": 5.2,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2221,
+        "seasonal_notes": "Ladders and an optional cave route; views over Squam Lake."
+      }
+    ]
+  },
+  {
+    "slug": "west-rattlesnake",
+    "name": "West Rattlesnake",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.762,
+    "lon": -71.5652,
+    "elevation_base_ft": 800,
+    "elevation_summit_ft": 1260,
+    "managing_agency": "Squam Lakes Association",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Old Bridle Path to West Rattlesnake",
+        "distance_mi": 1.8,
+        "elevation_gain_ft": 450,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1260,
+        "seasonal_notes": "Short climb to a ledge over Squam Lake (On Golden Pond)."
+      }
+    ]
+  },
+  {
+    "slug": "mount-sunapee-hike",
+    "name": "Mount Sunapee",
+    "state": "NH",
+    "region": "Lakes Region",
+    "lat": 43.3474,
+    "lon": -72.0662,
+    "elevation_base_ft": 1300,
+    "elevation_summit_ft": 2726,
+    "managing_agency": "NH State Parks",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain",
+      "summit elevation"
+    ],
+    "routes": [
+      {
+        "route_name": "Andrew Brook Trail to Lake Solitude and the summit",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 1500,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2726,
+        "seasonal_notes": "Mountain lake and White Ledges."
+      }
+    ]
+  },
+  {
+    "slug": "mount-cube",
+    "name": "Mount Cube",
+    "state": "NH",
+    "region": "Upper Valley",
+    "lat": 43.8986,
+    "lon": -71.9902,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 2864,
+    "managing_agency": "Appalachian Trail / Dartmouth Outing Club",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2864 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Appalachian Trail to Mount Cube",
+        "distance_mi": 6.2,
+        "elevation_gain_ft": 1700,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2864,
+        "seasonal_notes": "Quartzite summit ledges."
+      }
+    ]
+  },
+  {
+    "slug": "smarts-mountain",
+    "name": "Smarts Mountain Fire Tower",
+    "state": "NH",
+    "region": "Upper Valley",
+    "lat": 43.8126,
+    "lon": -72.0627,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 3225,
+    "managing_agency": "Appalachian Trail / Dartmouth Outing Club",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "fire_tower",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3225 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Lambert Ridge Trail",
+        "distance_mi": 7.6,
+        "elevation_gain_ft": 2400,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3225,
+        "seasonal_notes": "Fire tower; ridge ledges on the way up."
+      }
+    ]
+  },
+  {
+    "slug": "north-percy-peak",
+    "name": "North Percy Peak",
+    "state": "NH",
+    "region": "North Country",
+    "lat": 44.6383,
+    "lon": -71.4618,
+    "elevation_base_ft": 1500,
+    "elevation_summit_ft": 3428,
+    "managing_agency": "NH Forests and Lands (Nash Stream Forest)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3428 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Percy Peaks Trail",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3428,
+        "seasonal_notes": "Steep granite slabs; slick when wet. Nash Stream Rd closed in winter."
+      }
+    ]
+  },
+  {
+    "slug": "mount-starr-king",
+    "name": "Mount Starr King",
+    "state": "NH",
+    "region": "North Country",
+    "lat": 44.4103,
+    "lon": -71.4719,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3891,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (3891 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Starr King Trail",
+        "distance_mi": 5.8,
+        "elevation_gain_ft": 2400,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3891,
+        "seasonal_notes": "Chimney ruins near the top; northern Presidential views."
+      }
+    ]
+  },
+  {
+    "slug": "table-rock-dixville",
+    "name": "Table Rock (Dixville Notch)",
+    "state": "NH",
+    "region": "North Country",
+    "lat": 44.8662,
+    "lon": -71.3074,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 2510,
+    "managing_agency": "NH State Parks (Dixville Notch)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Table Rock Trail",
+        "distance_mi": 1,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2510,
+        "seasonal_notes": "Very steep but short; narrow rock perch over the notch."
+      }
+    ]
+  },
+  {
+    "slug": "artists-bluff",
+    "name": "Artist's Bluff and Bald Mountain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.1749,
+    "lon": -71.6878,
+    "elevation_base_ft": 1950,
+    "elevation_summit_ft": 2340,
+    "managing_agency": "NH State Parks (Franconia Notch)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Artist's Bluff and Bald Mountain loop",
+        "distance_mi": 1.5,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2340,
+        "seasonal_notes": "Classic view of Echo Lake and Cannon."
+      }
+    ]
+  },
+  {
+    "slug": "hedgehog-mountain",
+    "name": "Hedgehog Mountain",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 43.9861,
+    "lon": -71.3721,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 2520,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Summit: OpenStreetMap peak elevation (2520 ft)",
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "UNH Trail loop",
+        "distance_mi": 4.8,
+        "elevation_gain_ft": 1450,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2520,
+        "seasonal_notes": "Ledges with views of Passaconaway and Chocorua."
+      }
+    ]
+  },
+  {
+    "slug": "sabbaday-falls",
+    "name": "Sabbaday Falls",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0007,
+    "lon": -71.3918,
+    "elevation_base_ft": 1300,
+    "elevation_summit_ft": null,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "waterfall",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Sabbaday Falls Trail",
+        "distance_mi": 0.8,
+        "elevation_gain_ft": 100,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Short walk to a flume waterfall off the Kancamagus."
+      }
+    ]
+  },
+  {
+    "slug": "boulder-loop",
+    "name": "Boulder Loop Trail",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.001,
+    "lon": -71.2296,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 1500,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": null,
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Trailhead coords: estimated (checked to be 0–5 km from the OSM summit where one was found)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Boulder Loop Trail",
+        "distance_mi": 3,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 1500,
+        "seasonal_notes": "Ledges over the Swift River valley."
       }
     ]
   }
