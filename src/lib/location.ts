@@ -1,6 +1,6 @@
 // Live location (owner request 2026-12-02): plan from where you are. The position comes from
 // the phone's GPS with your permission and is stored only on this device.
-import { getSettings, saveSettings } from "./settings";
+import { getSettings } from "./settings";
 import { readJson, writeJson } from "./storage";
 
 export type Position = { lat: number; lon: number; accuracyM: number; at: string };
@@ -40,14 +40,8 @@ export function locateMe(): Promise<Position> {
   });
 }
 
-export function setStartMode(mode: "home" | "here"): void {
-  saveSettings({ ...getSettings(), startMode: mode });
-}
-
-/** Where plans start: your location (if chosen and recent) or your home base. */
+/** Where plans start: whatever is in the "Starting from" box (a town, ZIP or GPS fix). */
 export function getStartPoint(): StartPoint {
   const s = getSettings();
-  const here = s.startMode === "here" ? freshPosition() : null;
-  if (here) return { label: "your location", lat: here.lat, lon: here.lon, source: "here" };
-  return { label: s.homeLabel, lat: s.homeLat, lon: s.homeLon, source: "home" };
+  return { label: s.homeLabel, lat: s.homeLat, lon: s.homeLon, source: s.homeLabel === "Current location" ? "here" : "home" };
 }

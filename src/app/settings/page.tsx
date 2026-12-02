@@ -7,8 +7,12 @@ import { isMockMode } from "@/lib/config";
 import { getSettings, saveSettings, setMockMode, type Settings } from "@/lib/settings";
 import { clearPrefix } from "@/lib/storage";
 import { useHydrated } from "@/lib/useHydrated";
+import LocationBox from "@/components/LocationBox";
 
 const PASSES = ["Epic", "Ikon", "Indy"];
+
+/** The start location is saved by the LocationBox itself; keep it when saving the rest. */
+const pickHome = (x: Settings) => ({ homeLabel: x.homeLabel, homeLat: x.homeLat, homeLon: x.homeLon, startMode: x.startMode });
 
 export default function SettingsPage() {
   // Settings live on the device, so the form only renders in the browser.
@@ -23,27 +27,12 @@ function SettingsForm() {
 
   function save(e: React.FormEvent) {
     e.preventDefault();
-    if (!s.homeLabel.trim()) return setError("Give your home base a name.");
-    if (!(s.homeLat >= 38.8 && s.homeLat <= 47.5 && s.homeLon >= -80.5 && s.homeLon <= -66.9)) {
-      return setError("Home must be in the Northeast (latitude 38.8–47.5, longitude −80.5 to −66.9).");
-    }
     if (!(s.maxDriveMinutes >= 15 && s.maxDriveMinutes <= 480)) return setError("Max drive must be between 15 and 480 minutes.");
     setError(null);
-    saveSettings({ ...s, homeLabel: s.homeLabel.trim() });
+    saveSettings({ ...s, ...pickHome(getSettings()) });
     setMockMode(mock);
     clearPrefix("op:wx:");
     setMsg("Saved.");
-  }
-
-  function useMyLocation() {
-    if (!navigator.geolocation) return setError("This browser can't share its location.");
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        setS((prev) => ({ ...prev, homeLat: +pos.coords.latitude.toFixed(4), homeLon: +pos.coords.longitude.toFixed(4), homeLabel: prev.homeLabel || "My location" }));
-        setMsg("Location filled in. Tap Save to keep it.");
-      },
-      () => setError("Couldn't get your location."),
-    );
   }
 
   const input = "h-10 rounded-md border border-neutral-300 px-3 text-sm";
@@ -54,23 +43,10 @@ function SettingsForm() {
       </Link>
       <h1 className="text-xl font-semibold">Settings</h1>
       <form onSubmit={save} className="space-y-4 text-sm">
-        <label className="flex flex-col gap-1">
-          <span className="font-medium">Home base name</span>
-          <input className={input} value={s.homeLabel} onChange={(e) => setS({ ...s, homeLabel: e.target.value })} />
-        </label>
-        <div className="grid grid-cols-2 gap-3">
-          <label className="flex flex-col gap-1">
-            <span className="font-medium">Latitude</span>
-            <input className={input} type="number" step="0.0001" value={s.homeLat} onChange={(e) => setS({ ...s, homeLat: Number(e.target.value) })} />
-          </label>
-          <label className="flex flex-col gap-1">
-            <span className="font-medium">Longitude</span>
-            <input className={input} type="number" step="0.0001" value={s.homeLon} onChange={(e) => setS({ ...s, homeLon: Number(e.target.value) })} />
-          </label>
-        </div>
-        <button type="button" onClick={useMyLocation} className="text-sm underline underline-offset-2">
-          Use my current location
-        </button>
+        <LocationBox onChange={() => setS((prev) => ({ ...prev, ...pickHome(getSettings()) }))} />
+        <p className="text-xs text-neutral-500">
+          {s.homeLat.toFixed(3)}, {s.homeLon.toFixed(3)}
+        </p>
         <label className="flex flex-col gap-1">
           <span className="font-medium">Default max drive (minutes)</span>
           <input className={input} type="number" min="15" max="480" step="5" value={s.maxDriveMinutes} onChange={(e) => setS({ ...s, maxDriveMinutes: Number(e.target.value) })} />

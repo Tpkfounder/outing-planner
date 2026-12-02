@@ -110,7 +110,7 @@ The owner doesn't want to create any accounts (hosting, database, email, API key
 - **No LLM.** Requests are parsed by the rule-based parser; summaries use the template. `ANTHROPIC_*` is removed. The grounding test stays.
 - **No NWS calls or routing API.** NWS needs a User-Agent the browser can't set, and routing needs a key. Plans link to the NWS point forecast instead, and drive times are an estimate: straight-line miles × road factor, with the first 40 road miles at 40 mph and the rest at highway speed, plus overhead (`DRIVE_ESTIMATE` in `config.ts`).
 - **No login.** The site is public; everything personal stays on the device.
-- **Live location** (added 2026-12-02): a "From: Home | My location" switch on the home page. With the user's permission, the phone's GPS position becomes the start for plans and Today's best. It's stored only on the device and refreshed when the app opens. The map has a "Locate me" button and a you-are-here dot.
+- **Starting from** box (owner request 2026-12-02, replacing the earlier Home / My location switch): type a town or ZIP code and pick a suggestion. The lookup uses Open-Meteo's free geocoding API, no key, Northeast states only. Plans and Today's best update right away. A 📍 button uses the phone's GPS instead. It's saved on the device (same as the Settings home base). The map keeps its "Locate me" button and you-are-here dot.
 - **Mock mode** stays for tests and offline work (Settings toggle, or `USE_MOCK_DATA=true` in scripts).
 - Still possible later, if accounts are ever wanted: a server, Postgres or Turso, Claude summaries, and email alerts. The engine code doesn't change.
 
@@ -704,3 +704,8 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 - All new entries are `verified: false`. Only Welch-Dickey, Ascutney (Windsor Trail lot) and Tumbledown (Loop Trail lot) were matched to OpenStreetMap parking lots, because the Overpass API kept returning 502 errors. Several starts are town or park centroids, and the rest are estimates. Route distance, gain and heading are typical published figures from memory.
 - Specific checks: Storm King access (ordnance closures), Ravine Lodge Rd and Lincoln Gap winter closures, the Hurricane Mountain 9N trailhead coordinates, and Mohonk / Monument Mountain fees.
 - **Drive estimate fix:** the single-speed formula said 394 min to Mount Washington, against a real drive of about 5 h. It now uses two speeds (`DRIVE_ESTIMATE`). From Waccabuc: Bear Mountain 46 min, Hunter 113 min, Killington 224 min, Mount Washington 306 min, Sugarloaf 389 min, all close to typical drive times. Plans that leave before 5 AM now suggest staying nearby the night before.
+
+### 2026-12-02 — "Starting from" box
+- Owner asked for a box where you type a town or ZIP code instead of the Home / My location switch. `LocationBox` sits on the home page and in Settings: suggestions appear 300 ms after you stop typing, picking one saves it as the start, and Today's best reloads.
+- The 📍 button fills in the GPS position. `src/lib/sources/geocode.ts` uses Open-Meteo geocoding, filtered to NY/NJ/CT/MA/RI/VT/NH/ME/PA towns.
+- Checked at phone size: "05401" → Burlington, VT, after which Today's best showed Mount Abraham, the Burlington Waterfront ride, Stowe and Camel's Hump. A new area takes about 8–10 s on a cold weather cache.
