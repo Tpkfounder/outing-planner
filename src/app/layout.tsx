@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import RegisterSW from "@/components/RegisterSW";
+import { BASE_PATH } from "@/lib/config";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   description: "Skiing, hiking and road-cycling plans for the Northeast US",
   applicationName: "Outing Planner",
   appleWebApp: { capable: true, title: "Outings", statusBarStyle: "default" },
-  icons: { icon: "/icons/icon-192.png" },
+  icons: { icon: `${BASE_PATH}/icons/icon-192.png` },
 };
 
 export const viewport: Viewport = {

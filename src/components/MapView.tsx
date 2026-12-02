@@ -2,8 +2,8 @@
 // Leaflet map of all locations. Loaded client-side only (see ExploreMap.tsx).
 import "leaflet/dist/leaflet.css";
 import { CircleMarker, MapContainer, Popup, TileLayer } from "react-leaflet";
-import type { MapLocation } from "@/lib/locations";
-import { MAP_DEFAULT } from "@/lib/config";
+import type { MapLocation } from "@/lib/data/mapLocations";
+import { BASE_PATH, MAP_DEFAULT } from "@/lib/config";
 import { activityForType } from "@/lib/activities";
 
 const fmt = (n: number | null, unit = "") => (n === null ? "—" : `${n.toLocaleString()}${unit}`);
@@ -44,7 +44,7 @@ function PopupBody({ loc }: { loc: MapLocation }) {
             Website
           </a>
         )}
-        <a href={`/debug/conditions/${loc.slug}`}>Conditions</a>
+        <a href={`${BASE_PATH}/debug/?slug=${loc.slug}`}>Conditions</a>
         {loc.officialMapUrl && (
           <a href={loc.officialMapUrl} target="_blank" rel="noreferrer">
             Official map

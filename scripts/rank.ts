@@ -1,13 +1,13 @@
 // Prints a ranked list for a trip request (Milestone 3 "done when").
 // Run: npm run rank                       → "Saturday, from Waccabuc, 150 min max", all activities
 //      npm run rank -- --date 2026-12-05 --activities ski,hike --max 120 --back 17:00
-//      npm run rank -- --live              → real weather instead of mock data
+//      npm run rank -- --mock              → generated weather, no network
 const args = process.argv.slice(2);
 const opt = (name: string) => {
   const i = args.indexOf(`--${name}`);
   return i >= 0 ? args[i + 1] : undefined;
 };
-if (args.includes("--live")) process.env.USE_MOCK_DATA = "false";
+process.env.USE_MOCK_DATA = args.includes("--mock") ? "true" : "false";
 
 async function main() {
   const { runPlan } = await import("../src/lib/planService");

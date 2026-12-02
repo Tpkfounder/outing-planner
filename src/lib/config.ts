@@ -27,21 +27,32 @@ export const DEFAULT_HOME = {
 /** All displayed times use this zone; everything is stored in UTC (spec section 14). */
 export const DISPLAY_TZ = "America/New_York";
 
-/** When true, every adapter returns fixture data and makes no network calls. */
-export const isMockMode = () => (process.env.USE_MOCK_DATA ?? "true").toLowerCase() !== "false";
+/**
+ * When true, weather is generated test data and nothing is fetched.
+ * Browser: the Settings toggle (localStorage "op:mock" = "1"). Scripts/tests: USE_MOCK_DATA=true.
+ */
+export const isMockMode = (): boolean => {
+  // Only a real browser counts (Node 26 has its own localStorage global).
+  if (typeof window !== "undefined" && window.localStorage) return window.localStorage.getItem("op:mock") === "1";
+  return (process.env.USE_MOCK_DATA ?? "false").toLowerCase() === "true";
+};
+
+/** URL prefix when hosted under a sub-path (GitHub Pages: "/outing-planner"). Empty locally. */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const MIN = 60 * 1000;
 const HOUR = 60 * MIN;
 const DAY = 24 * HOUR;
 
-/** How long each source's responses stay in conditions_cache. */
-export const CACHE_TTL_MS = {
-  nwsPoints: 30 * DAY, // grid lookup barely changes
-  nwsHourly: 1 * HOUR,
-  nwsAlerts: 30 * MIN,
-  openMeteo: 2 * HOUR, // spec: weather cached 1–3 hours
-  routing: 30 * DAY, // home → location drive time barely changes
-} as const;
+/** How long fetched weather stays in the browser cache (spec: 1–3 hours). */
+export const CACHE_TTL_MS = { openMeteo: 2 * HOUR } as const;
+void DAY;
+
+/** Locations per Open-Meteo request (it accepts comma-separated coordinates). */
+export const OPEN_METEO_BATCH = 20;
+
+/** Saved plans older than this are re-scored when the app opens (spec 3a replaces the cron). */
+export const RESCORE_AFTER_HOURS = 3;
 
 /** Network timeout for any single API call. */
 export const FETCH_TIMEOUT_MS = 15_000;
@@ -68,8 +79,11 @@ export const SUMMIT_WIND = {
 /** "New snow, last 72h" is measured up to this local hour on the trip day. */
 export const SNOW_72H_CUTOFF_HOUR = 8;
 
-/** Rough drive estimate before routing (spec section 7): straight-line miles × this many minutes. */
-export const ROUGH_DRIVE_MIN_PER_MILE = 1.4;
+/**
+ * Drive-time estimate (spec 3a: no routing API). minutes = overhead + miles × roadFactor ÷ mph × 60.
+ * Checked by hand: Waccabuc → Slide Mountain ≈ 2 h, → Hunter ≈ 2 h. VERIFY more routes.
+ */
+export const DRIVE_ESTIMATE = { overheadMin: 10, roadFactor: 1.3, avgMph: 48 } as const;
 
 // ---------------------------------------------------------------------------
 // Milestone 3: engine weights and thresholds (spec section 6). Tune here.

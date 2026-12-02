@@ -35,7 +35,12 @@ export function scoreSki(c: Candidate, day: DayConditions, prevDay: DayCondition
 
   // Base / surface quality: hours since rain, reset by fresh snow; freeze–thaw caps it.
   let base = s.hoursSinceRain === null ? 85 : curve(SKI.baseQualityCurve, s.hoursSinceRain);
-  let baseReason = s.hoursSinceRain === null ? "No recent rain" : `Last rain ${Math.round(s.hoursSinceRain / 24)} days before`;
+  let baseReason =
+    s.hoursSinceRain === null
+      ? "No recent rain"
+      : s.hoursSinceRain < 24
+        ? `Rain ${s.hoursSinceRain} hours before (firm or icy)`
+        : `Last rain ${Math.round(s.hoursSinceRain / 24)} day${Math.round(s.hoursSinceRain / 24) === 1 ? "" : "s"} before`;
   if (s.snowLast72hIn >= SKI.resurfaceSnowIn) {
     base = Math.max(base, 80);
     baseReason = "Fresh snow over the base";

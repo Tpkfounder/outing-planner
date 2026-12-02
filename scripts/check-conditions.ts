@@ -1,17 +1,16 @@
 // Fetches and normalizes conditions for every active location and checks the result.
-// Run: npm run conditions:check            (uses USE_MOCK_DATA from .env, default mock)
-//      npm run conditions:check -- --live  (forces live APIs)
+// Run: npm run conditions:check            (live Open-Meteo data)
+//      npm run conditions:check -- --mock  (generated data, no network)
 //      npm run conditions:check -- hunter slide-mountain   (only these slugs)
 // Milestone 2 "done when": every location shows a 7-day forecast, and mock mode works offline.
 const args = process.argv.slice(2);
-if (args.includes("--live")) process.env.USE_MOCK_DATA = "false";
-if (args.includes("--mock")) process.env.USE_MOCK_DATA = "true";
+process.env.USE_MOCK_DATA = args.includes("--mock") ? "true" : "false";
 const only = args.filter((a) => !a.startsWith("--"));
 
 async function main() {
   // Imported after the env is set so config reads the right mode.
-  const { db, schema } = await import("../src/lib/db/client");
-  const { getLocationConditions } = await import("../src/lib/conditions");
+  const { LOCATIONS } = await import("../src/lib/data/catalog");
+  const { getConditionsFor } = await import("../src/lib/conditions");
   const { FORECAST_DAYS, isMockMode } = await import("../src/lib/config");
 
   // Prove mock mode needs no network: any fetch() call fails the check.
@@ -19,13 +18,14 @@ async function main() {
     globalThis.fetch = () => Promise.reject(new Error("network call in mock mode"));
   }
 
-  const locs = (await db.select({ slug: schema.locations.slug }).from(schema.locations)).filter((l) => only.length === 0 || only.includes(l.slug));
+  const locs = LOCATIONS.filter((l) => only.length === 0 || only.includes(l.slug));
+  const all = await getConditionsFor(locs);
   console.log(`Mode: ${isMockMode() ? "mock (no network)" : "live"} · ${locs.length} locations\n`);
 
   const failures: string[] = [];
   for (const { slug } of locs) {
     try {
-      const c = await getLocationConditions(slug);
+      const c = all.get(slug);
       if (!c) throw new Error("location not found");
       const problems: string[] = [];
       if (c.days.length < FORECAST_DAYS - 1) problems.push(`only ${c.days.length} days`);

@@ -3,7 +3,7 @@
 // only renders in the browser.
 import { useState } from "react";
 import dynamic from "next/dynamic";
-import type { MapLocation } from "@/lib/locations";
+import type { MapLocation } from "@/lib/data/mapLocations";
 import { ACTIVITIES, type ActivityKey } from "@/lib/activities";
 
 const MapView = dynamic(() => import("./MapView"), {

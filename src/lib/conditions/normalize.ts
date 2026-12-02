@@ -1,9 +1,11 @@
 // Pure functions: raw source data in → normalized Conditions out. No API calls here.
 import { DISPLAY_TZ, FORECAST_DAYS, LAPSE_RATE_F_PER_1000FT, SNOW_72H_CUTOFF_HOUR, SUMMIT_WIND } from "../config";
 import type { OpenMeteoResponse } from "../sources/openMeteo";
-import type { NwsHourly } from "../sources/nws";
 import type { SunTimes } from "../sources/sun";
 import type { DayConditions, DaySummary, HourConditions } from "./types";
+
+/** Optional second forecast to compare against (the NWS hourly shape). Unused in the static site. */
+type NwsHourly = { properties: { periods: { startTime: string; temperature: number; temperatureUnit: string }[] } };
 
 const M_TO_FT = 3.28084;
 

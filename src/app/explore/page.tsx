@@ -1,29 +1,21 @@
-import { Suspense } from "react";
-import { connection } from "next/server";
 import ExploreMap from "@/components/ExploreMap";
-import { getMapLocations } from "@/lib/locations";
+import { getMapLocations } from "@/lib/data/mapLocations";
+import Link from "next/link";
 
-export const metadata = { title: "Explore · Outing Planner" };
-
-async function MapWithData() {
-  await connection(); // read the database at request time
-  const locations = await getMapLocations();
-  return (
-    <div className="min-h-0 flex-1">
-      <ExploreMap locations={locations} />
-    </div>
-  );
-}
+export const metadata = { title: "Map · Outing Planner" };
 
 export default function ExplorePage() {
   return (
     <main className="flex h-dvh flex-col">
-      <header className="border-b border-neutral-200 px-4 py-3">
-        <h1 className="text-lg font-semibold">Explore</h1>
+      <header className="flex items-center justify-between border-b border-neutral-200 px-4 py-3">
+        <h1 className="text-lg font-semibold">Map</h1>
+        <Link href="/" className="text-sm text-neutral-600 hover:text-neutral-900">
+          Home
+        </Link>
       </header>
-      <Suspense fallback={<div className="p-4 text-sm text-neutral-500">Loading locations…</div>}>
-        <MapWithData />
-      </Suspense>
+      <div className="min-h-0 flex-1">
+        <ExploreMap locations={getMapLocations()} />
+      </div>
     </main>
   );
 }

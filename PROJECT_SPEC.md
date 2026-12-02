@@ -101,6 +101,17 @@ After a plan is saved, the app **re-scores it every day** until the trip date an
 
 Things to avoid in the MVP: user accounts (use one local user until Milestone 5), payments, native apps, microservices.
 
+### 3a. Static site, no sign-ups (owner decision 2026-12-02 — overrides parts of sections 3, 7, 8 and 11)
+The owner doesn't want to create any accounts (hosting, database, email, API keys). The app is therefore a **static site on GitHub Pages**, built by GitHub Actions from the public repo.
+- **Everything runs in the browser.** The engine (section 6) is unchanged and still pure. Seed data ships as JSON. Weather comes straight from **Open-Meteo** (no key, CORS allowed), batched into a few requests and cached in `localStorage` for 2 hours.
+- **No database.** Plans, saved trips, score history and settings live in the browser's `localStorage`, so they're per device.
+- **Re-scoring (Flow B)** happens when the app is opened: saved plans scored more than 3 hours ago are re-scored then. There's no server cron.
+- **No LLM.** Requests are parsed by the rule-based parser; summaries use the template. `ANTHROPIC_*` is removed. The grounding test stays.
+- **No NWS calls or routing API.** NWS needs a User-Agent the browser can't set, and routing needs a key. Plans link to the NWS point forecast instead, and drive times are an estimate: `overhead + straight-line miles × road factor ÷ average mph` (in `config.ts`).
+- **No login.** The site is public; everything personal stays on the device.
+- **Mock mode** stays for tests and offline work (Settings toggle, or `USE_MOCK_DATA=true` in scripts).
+- Still possible later, if accounts are ever wanted: a server, Postgres or Turso, Claude summaries, and email alerts. The engine code doesn't change.
+
 ---
 
 ## 4. Folder structure
@@ -660,3 +671,20 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 - Vercel Hobby cron runs once a day (11:00 UTC); the evening re-score needs Pro or an outside scheduler.
 - Magic-link login (M5) waits for an email provider; Milestone 7 alerts need one too.
 - Engine weights are first guesses, tested only on fixtures and mock data. Tune them against real forecasts.
+
+### 2026-12-02 — Static site on GitHub Pages (owner decision: no sign-ups)
+
+**Changed** (see section 3a):
+- Removed the server, database (Drizzle/SQLite/Turso), API routes, password gate, Vercel config, the Anthropic SDK and the NWS adapter.
+- The catalog is built from the seed JSON (`src/lib/data/catalog.ts`). Weather comes from Open-Meteo in the browser: all 59 locations in 3 batched requests, about 3 s on a cold cache, cached 2 h in `localStorage`.
+- Plans, history, events and settings live in `localStorage` (`src/lib/plan/store.ts`, `src/lib/settings.ts`). Saved plans are re-scored on app open when the last score is older than 3 h.
+- Drive time is an estimate (`DRIVE_ESTIMATE` in `config.ts`): Waccabuc → Hunter comes out at 124 min.
+- New pages: `/settings` (home base, "use my location", max drive, passes, mock mode). The plan page is `/plan/?id=…` and debug is `/debug/?slug=…`, because static export can't pre-build per-plan routes.
+- `.github/workflows/pages.yml` validates the seed, runs the tests, builds with the `/outing-planner` base path and publishes on every push to `main`.
+- Plans link to the NWS point forecast.
+
+**Verified:** 52 tests pass. A static build served under `/outing-planner/` worked in the browser with live data: today's best, chat → follow-up question → plan, save, and the saved trip still on the home page after a reload; the map shows 59 places; the debug page works. `conditions:check` passes live for all 59.
+
+**Not verified:** service worker / offline mode and "Add to Home Screen". The in-app browser used for testing refuses service workers, so they need a check on a real phone.
+
+**Lost vs. the server version:** Claude parsing and summaries, the scheduled evening re-score, cross-device sync, and a private beta behind a password.

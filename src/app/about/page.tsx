@@ -11,8 +11,8 @@ export default function About() {
       </Link>
       <h1 className="text-xl font-semibold">About and disclaimer</h1>
       <p>
-        Outing Planner suggests skiing, hiking and road-cycling plans in the Northeast US. Scores, timing and gear lists are computed from public forecasts (Open-Meteo and the
-        National Weather Service), drive-time estimates, and our own location data, some of which is not yet verified.
+        Outing Planner suggests skiing, hiking and road-cycling plans in the Northeast US. Scores, timing and gear lists are computed in your browser from public forecasts
+        (Open-Meteo), rough drive-time estimates, and our own location data, some of which is not yet verified.
       </p>
       <h2 className="font-semibold">Not a safety guarantee</h2>
       <p>
@@ -22,11 +22,13 @@ export default function About() {
       </p>
       <h2 className="font-semibold">Data sources</h2>
       <ul className="list-disc pl-5">
-        <li>Weather: Open-Meteo (non-commercial use during the beta) and the National Weather Service.</li>
+        <li>Weather: Open-Meteo (non-commercial use). Each plan links to the National Weather Service forecast for the spot; check it before you go.</li>
+        <li>Drive times: estimates from straight-line distance, not live traffic.</li>
         <li>Maps: © OpenStreetMap contributors.</li>
         <li>Sunrise and sunset: calculated locally.</li>
-        <li>Plan summaries may be written by Claude (Anthropic), using only the numbers the planner computed.</li>
       </ul>
+      <h2 className="font-semibold">Your data</h2>
+      <p>There are no accounts. Your settings, plans and saved trips are stored only in this browser on this device. Clearing site data deletes them.</p>
       <h2 className="font-semibold">Beta</h2>
       <p>This is an early beta. Location details marked &quot;not yet verified&quot; may be wrong. Please report problems to the owner.</p>
     </main>

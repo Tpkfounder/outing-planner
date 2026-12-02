@@ -278,6 +278,11 @@ export default function PlanView({
                     {a.logistics.foodStops.length ? a.logistics.foodStops.map((f) => `${f.name} (${f.kind})`).join(", ") : "None in our list yet"}
                   </dd>
                 </div>
+                <div>
+                  <a href={`https://forecast.weather.gov/MapClick.php?lat=${b.location.lat}&lon=${b.location.lon}`} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+                    National Weather Service forecast for this spot
+                  </a>
+                </div>
                 {a.logistics.safetyLinks.map((l) => (
                   <div key={l.url}>
                     <a href={l.url} target="_blank" rel="noreferrer" className="underline underline-offset-2">

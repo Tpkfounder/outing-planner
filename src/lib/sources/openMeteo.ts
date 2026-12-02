@@ -1,10 +1,10 @@
-// Open-Meteo adapter: hourly forecast at a given elevation, plus the last few days
-// (for "new snow, last 72h"), plus 850 hPa wind for summit estimates.
-// VERIFY license: the free API is for non-commercial use (spec section 7). A paid plan
-// is needed before the app makes money.
+// Open-Meteo adapter: hourly forecast at each location's elevation, the last few days (for
+// "new snow, last 72h"), and 850 hPa wind for summits. Works in the browser (CORS allowed,
+// no key) and in Node scripts. Many locations go in one request; results are cached 2 hours.
+// VERIFY license: the free API is for non-commercial use (spec section 7).
 import { z } from "zod";
-import { cached, cacheKey, type Cached } from "../cache";
-import { CACHE_TTL_MS, FORECAST_DAYS, PAST_DAYS, isMockMode } from "../config";
+import { CACHE_TTL_MS, FORECAST_DAYS, OPEN_METEO_BATCH, PAST_DAYS, isMockMode } from "../config";
+import { readCached, writeCached } from "../storage";
 import { fetchJson } from "./http";
 import { mockHours } from "./mock";
 
@@ -56,21 +56,42 @@ export const openMeteoResponse = z.object({
 });
 export type OpenMeteoResponse = z.infer<typeof openMeteoResponse>;
 
-const FT_TO_M = 0.3048;
+export type WeatherPoint = { lat: number; lon: number; elevationFt: number };
+export type WeatherResult = { data: OpenMeteoResponse; fetchedAt: string; fromCache: boolean };
 
-/** Hourly forecast for a point at `elevationFt`, covering PAST_DAYS back and FORECAST_DAYS ahead. */
-export async function getHourlyForecast(lat: number, lon: number, elevationFt: number): Promise<Cached<OpenMeteoResponse>> {
+const FT_TO_M = 0.3048;
+const key = (p: WeatherPoint, mock: boolean) => `op:wx:${mock ? "mock:" : ""}${p.lat.toFixed(2)},${p.lon.toFixed(2)}:${Math.round(p.elevationFt)}`;
+
+/** Forecasts for many points, in the same order. Cached points are not re-fetched. */
+export async function getHourlyForecasts(points: WeatherPoint[]): Promise<WeatherResult[]> {
   const mock = isMockMode();
-  const key = cacheKey(`${SOURCE}${mock ? ":mock" : ""}`, lat, lon, `${Math.round(elevationFt)}ft`);
-  return cached(key, SOURCE, CACHE_TTL_MS.openMeteo, () => (mock ? mockResponse(lat, lon, elevationFt) : fetchLive(lat, lon, elevationFt)));
+  const out: (WeatherResult | null)[] = points.map((p) => {
+    const hit = readCached<OpenMeteoResponse>(key(p, mock));
+    return hit ? { ...hit, fromCache: true } : null;
+  });
+  const missing = points.map((p, i) => ({ p, i })).filter((x) => out[x.i] === null);
+
+  for (let s = 0; s < missing.length; s += OPEN_METEO_BATCH) {
+    const batch = missing.slice(s, s + OPEN_METEO_BATCH);
+    const responses = mock ? batch.map((x) => mockResponse(x.p)) : await fetchBatch(batch.map((x) => x.p));
+    batch.forEach((x, j) => {
+      const fetchedAt = writeCached(key(x.p, mock), responses[j], CACHE_TTL_MS.openMeteo);
+      out[x.i] = { data: responses[j], fetchedAt, fromCache: false };
+    });
+  }
+  return out as WeatherResult[];
 }
 
-async function fetchLive(lat: number, lon: number, elevationFt: number): Promise<OpenMeteoResponse> {
+export async function getHourlyForecast(lat: number, lon: number, elevationFt: number): Promise<WeatherResult> {
+  return (await getHourlyForecasts([{ lat, lon, elevationFt }]))[0];
+}
+
+async function fetchBatch(points: WeatherPoint[]): Promise<OpenMeteoResponse[]> {
   const url = new URL("https://api.open-meteo.com/v1/forecast");
   url.search = new URLSearchParams({
-    latitude: lat.toFixed(4),
-    longitude: lon.toFixed(4),
-    elevation: (elevationFt * FT_TO_M).toFixed(0),
+    latitude: points.map((p) => p.lat.toFixed(4)).join(","),
+    longitude: points.map((p) => p.lon.toFixed(4)).join(","),
+    elevation: points.map((p) => (p.elevationFt * FT_TO_M).toFixed(0)).join(","),
     hourly: HOURLY_VARS.join(","),
     temperature_unit: "fahrenheit",
     wind_speed_unit: "mph",
@@ -80,17 +101,19 @@ async function fetchLive(lat: number, lon: number, elevationFt: number): Promise
     forecast_days: String(FORECAST_DAYS),
     past_days: String(PAST_DAYS),
   }).toString();
-  return fetchJson(SOURCE, url.toString(), openMeteoResponse);
+  // One location → an object; several → an array, in request order.
+  const res = await fetchJson(SOURCE, url.toString(), z.union([z.array(openMeteoResponse), openMeteoResponse]));
+  return Array.isArray(res) ? res : [res];
 }
 
-async function mockResponse(lat: number, lon: number, elevationFt: number): Promise<OpenMeteoResponse> {
+function mockResponse(p: WeatherPoint): OpenMeteoResponse {
   const now = new Date();
   const start = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - PAST_DAYS);
-  const h = mockHours(lat, lon, elevationFt, start, (PAST_DAYS + FORECAST_DAYS) * 24);
+  const h = mockHours(p.lat, p.lon, p.elevationFt, start, (PAST_DAYS + FORECAST_DAYS) * 24);
   return {
-    latitude: lat,
-    longitude: lon,
-    elevation: elevationFt * FT_TO_M,
+    latitude: p.lat,
+    longitude: p.lon,
+    elevation: p.elevationFt * FT_TO_M,
     hourly_units: { temperature_2m: "°F", snowfall: "inch", precipitation: "inch", visibility: "m", wind_speed_10m: "mp/h" },
     hourly: {
       time: h.map((x) => x.timeSec),

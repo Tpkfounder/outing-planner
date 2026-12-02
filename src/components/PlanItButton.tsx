@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { TripRequest } from "@/lib/engine/types";
+import { createPlan } from "@/lib/plan/create";
 
 export default function PlanItButton({ request, label = "Plan it" }: { request: TripRequest; label?: string }) {
   const router = useRouter();
@@ -12,10 +13,9 @@ export default function PlanItButton({ request, label = "Plan it" }: { request: 
     setBusy(true);
     setError(null);
     try {
-      const res = await fetch("/api/plan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ request }) });
-      const data = (await res.json()) as { kind?: string; id?: number; error?: string };
-      if (!res.ok || !data.id) throw new Error(data.error ?? "Planning failed");
-      router.push(`/plan/${data.id}`);
+      const data = await createPlan({ request });
+      if (data.kind !== "plan") throw new Error(data.question);
+      router.push(`/plan/?id=${data.id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Planning failed");
       setBusy(false);

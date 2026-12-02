@@ -1,1 +1,0 @@
-ALTER TABLE `plans` ADD `result_json` text;

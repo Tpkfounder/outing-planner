@@ -1,8 +1,14 @@
 import type { NextConfig } from "next";
 
+// Static site for GitHub Pages (spec 3a). NEXT_PUBLIC_BASE_PATH is "/outing-planner" in the
+// Pages build (set by .github/workflows/pages.yml) and empty locally.
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  basePath,
+  trailingSlash: true, // /plan/ → plan/index.html, which GitHub Pages serves directly
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {
@@ -10,19 +16,6 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-  },
-  // Service worker must never be cached, or phones keep an old version (Next PWA guide).
-  async headers() {
-    return [
-      {
-        source: "/sw.js",
-        headers: [
-          { key: "Content-Type", value: "application/javascript; charset=utf-8" },
-          { key: "Cache-Control", value: "no-cache, no-store, must-revalidate" },
-          { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self'" },
-        ],
-      },
-    ];
   },
 };
 

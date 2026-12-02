@@ -1,11 +1,10 @@
 "use client";
-// Home chat box (spec Flow A). Sends text to /api/plan; handles the one follow-up question;
+// Home chat box (spec Flow A). Plans in the browser; handles the one follow-up question;
 // offers the simple form as a fallback.
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { createPlan, type CreatePlanInput } from "@/lib/plan/create";
 import PlanForm from "./PlanForm";
-
-type ApiResponse = { kind: "plan"; id: number } | { kind: "question"; question: string; field: string } | { error: string };
 
 const EXAMPLES = ["Big hike Saturday, back by 5", "Skiing this weekend, 2.5 hours max", "Easy bike ride tomorrow with the kids"];
 
@@ -19,18 +18,17 @@ export default function ChatBox() {
   const [error, setError] = useState<string | null>(null);
   const [showForm, setShowForm] = useState(false);
 
-  async function send(body: unknown) {
+  async function send(body: CreatePlanInput) {
     setBusy(true);
     setError(null);
     try {
-      const res = await fetch("/api/plan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
-      const data = (await res.json()) as ApiResponse;
-      if ("error" in data) throw new Error(data.error);
+      const data = await createPlan(body);
       if (data.kind === "question") {
         setQuestion(data.question);
+        setBusy(false);
         return;
       }
-      router.push(`/plan/${data.id}`);
+      router.push(`/plan/?id=${data.id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong. Try again, or use the form.");
       setBusy(false);

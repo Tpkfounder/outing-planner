@@ -11,7 +11,7 @@ import {
   type RideStartSeed,
   type SkiAreaSeed,
   type TrailheadSeed,
-} from "../src/lib/db/seedSchema";
+} from "../src/lib/data/seedSchema";
 
 const SEED_DIR = path.join(process.cwd(), "data", "seed");
 const errors: string[] = [];

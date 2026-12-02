@@ -2,7 +2,7 @@
 // Score trend for a saved plan (spec section 10). Chart.js via react-chartjs-2.
 import { CategoryScale, Chart, Filler, LinearScale, LineElement, PointElement, Tooltip } from "chart.js";
 import { Line } from "react-chartjs-2";
-import type { HistoryPoint } from "@/lib/plan/rescore";
+import type { HistoryPoint } from "@/lib/plan/store";
 import { fmtDateTime } from "@/lib/format";
 
 Chart.register(LineElement, PointElement, LinearScale, CategoryScale, Tooltip, Filler);
