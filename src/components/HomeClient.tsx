@@ -11,7 +11,11 @@ import { rescoreDue } from "@/lib/plan/rescore";
 import { listPlans, type PlanRecord } from "@/lib/plan/store";
 import { getTodaysBest, type BestPick } from "@/lib/todaysBest";
 import { useHydrated } from "@/lib/useHydrated";
+import { freshPosition, lastPosition, locateMe } from "@/lib/location";
+import { getSettings } from "@/lib/settings";
+import { milesBetween } from "@/lib/sources/mock";
 import ChatBox from "./ChatBox";
+import StartSwitch from "./StartSwitch";
 import PlanItButton from "./PlanItButton";
 import ScoreBadge from "./ScoreBadge";
 
@@ -134,7 +138,22 @@ function SavedTrips() {
 }
 
 export default function HomeClient() {
-  const mock = useHydrated() && isMockMode();
+  const hydrated = useHydrated();
+  const mock = hydrated && isMockMode();
+  const [startVersion, setStartVersion] = useState(0); // bump → Today's best reloads
+
+  // "My location" mode: refresh the position on open; reload only if you've moved ~2 miles.
+  useEffect(() => {
+    if (getSettings().startMode !== "here") return;
+    const before = lastPosition();
+    const wasFresh = freshPosition() !== null;
+    locateMe()
+      .then((now) => {
+        if (!wasFresh || !before || milesBetween(before, now) > 2) setStartVersion((v) => v + 1);
+      })
+      .catch(() => {});
+  }, []);
+
   return (
     <main className="mx-auto w-full max-w-2xl flex-1 space-y-6 px-4 py-6">
       <header className="flex items-center justify-between">
@@ -152,8 +171,11 @@ export default function HomeClient() {
         </nav>
       </header>
       {mock && <p className="rounded-md bg-amber-50 px-3 py-2 text-xs text-amber-900">Mock mode is on: weather is generated test data. Turn it off in Settings.</p>}
-      <ChatBox />
-      <TodaysBest />
+      <div className="space-y-3">
+        {hydrated && <StartSwitch onChange={() => setStartVersion((v) => v + 1)} />}
+        <ChatBox />
+      </div>
+      <TodaysBest key={startVersion} />
       <SavedTrips />
     </main>
   );

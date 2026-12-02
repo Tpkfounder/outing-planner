@@ -13,11 +13,20 @@
     "website_url": "https://dec.ny.gov/places/slide-mountain-wilderness",
     "parking_notes": "Slide Mountain Parking Area on County Route 47 (Frost Valley Rd). Fills early on weekends.",
     "pass_or_permit_notes": "No fee. Register at the trailhead.",
-    "tags": ["catskill_3500", "dog_friendly"],
+    "tags": [
+      "catskill_3500",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Slide Mountain (Ulster County, New York)' (4,180 ft)", "Parking coords: OpenStreetMap 'Slide Mountain Parking Area'"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Slide Mountain (Ulster County, New York)' (4,180 ft)",
+      "Parking coords: OpenStreetMap 'Slide Mountain Parking Area'"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Wittenberg-Cornell-Slide Trail to summit",
@@ -45,11 +54,21 @@
     "website_url": "https://dec.ny.gov/places/slide-mountain-wilderness",
     "parking_notes": "Small lot on Oliverea Rd (County Route 47) at the hairpin turn. Roadside parking overflows on fall weekends.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["views", "dog_friendly", "catskill_3500"],
+    "tags": [
+      "views",
+      "dog_friendly",
+      "catskill_3500"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Panther Mountain (New York)' (~3,720 ft)", "Parking coords: OpenStreetMap 'Giant Ledge Trailhead'"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Panther Mountain (New York)' (~3,720 ft)",
+      "Parking coords: OpenStreetMap 'Giant Ledge Trailhead'"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Giant Ledge and Panther via Phoenicia-East Branch Trail",
@@ -77,15 +96,25 @@
     "website_url": "https://dec.ny.gov/places/overlook-mountain-wild-forest",
     "parking_notes": "Lot on Meads Mountain Rd across from the monastery, above Woodstock. Fills by mid-morning on weekends.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["fire_tower", "views", "dog_friendly"],
+    "tags": [
+      "fire_tower",
+      "views",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Overlook Mountain' (3,136 ft)", "Trailhead coords: OpenStreetMap 'Overlook Mountain Trailhead'"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Overlook Mountain' (3,136 ft)",
+      "Trailhead coords: OpenStreetMap 'Overlook Mountain Trailhead'"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Overlook Trail to fire tower",
-        "distance_mi": 5.0,
+        "distance_mi": 5,
         "elevation_gain_ft": 1400,
         "route_type": "out_and_back",
         "difficulty": "moderate",
@@ -109,11 +138,21 @@
     "website_url": "https://dec.ny.gov/places/kaaterskill-wild-forest",
     "parking_notes": "Laurel House Road Parking Area (top of the falls). No parking on Route 23A May through mid-October.",
     "pass_or_permit_notes": "No fee. Stay on marked trails; the falls area has had fatal falls.",
-    "tags": ["kid_friendly", "waterfall", "dog_friendly"],
+    "tags": [
+      "kid_friendly",
+      "waterfall",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Falls coords: Wikipedia 'Kaaterskill Falls'", "Parking coords: OpenStreetMap 'Laurel House Road Parking Area'"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Falls coords: Wikipedia 'Kaaterskill Falls'",
+      "Parking coords: OpenStreetMap 'Laurel House Road Parking Area'"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Laurel House Road to upper viewing platform",
@@ -141,11 +180,22 @@
     "website_url": "https://parks.ny.gov/parks/hudsonhighlands/",
     "parking_notes": "Route 9D pull-offs north of the tunnel. Metro-North Breakneck Ridge stop (weekend service). VERIFY: access has changed during Fjord Trail construction.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["scramble", "views", "transit_access"],
+    "tags": [
+      "scramble",
+      "views",
+      "transit_access"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Owner's spec seed suggestion; coordinates estimated"],
-    "verify": ["trailhead coordinates", "summit elevation", "route distance/gain", "current trail status (Hudson Highlands Fjord Trail work)"],
+    "sources": [
+      "Owner's spec seed suggestion; coordinates estimated"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "summit elevation",
+      "route distance/gain",
+      "current trail status (Hudson Highlands Fjord Trail work)"
+    ],
     "routes": [
       {
         "route_name": "Breakneck Ridge loop (White to Yellow Trail)",
@@ -173,15 +223,24 @@
     "website_url": "https://parks.ny.gov/parks/bearmountain/",
     "parking_notes": "Main lot by the Bear Mountain Inn. Very crowded on nice weekends; the Perkins Drive summit road closes in winter.",
     "pass_or_permit_notes": "Vehicle use fee (Empire Pass accepted).",
-    "tags": ["views", "kid_friendly", "dog_friendly"],
+    "tags": [
+      "views",
+      "kid_friendly",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Bear Mountain (Hudson Highlands)' (1,289 ft)", "Parking coords: OpenStreetMap 'Bear Mountain Inn'"],
-    "verify": ["route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Bear Mountain (Hudson Highlands)' (1,289 ft)",
+      "Parking coords: OpenStreetMap 'Bear Mountain Inn'"
+    ],
+    "verify": [
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Major Welch Trail and Appalachian Trail loop",
-        "distance_mi": 4.0,
+        "distance_mi": 4,
         "elevation_gain_ft": 1200,
         "route_type": "loop",
         "difficulty": "hard",
@@ -205,11 +264,20 @@
     "website_url": "https://parks.ny.gov/parks/hudsonhighlands/",
     "parking_notes": "Small pull-offs on Route 9D just east of the Bear Mountain Bridge. Very limited.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["views", "dog_friendly"],
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia \"Anthony's Nose (Westchester County, New York)\" (~900 ft)", "Trailhead coords: OpenStreetMap (unnamed trailhead on 9D)"],
-    "verify": ["route distance/gain", "confirm OSM trailhead is the AT ascent"],
+    "sources": [
+      "Summit: Wikipedia \"Anthony's Nose (Westchester County, New York)\" (~900 ft)",
+      "Trailhead coords: OpenStreetMap (unnamed trailhead on 9D)"
+    ],
+    "verify": [
+      "route distance/gain",
+      "confirm OSM trailhead is the AT ascent"
+    ],
     "routes": [
       {
         "route_name": "Appalachian Trail from Route 9D",
@@ -237,11 +305,22 @@
     "website_url": "https://www.scenichudson.org/viewfinder/mount-beacon-park/",
     "parking_notes": "Lot at Route 9D and Howland Ave, Beacon, at the old incline railway. Walkable from Beacon Metro-North.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["fire_tower", "views", "transit_access", "dog_friendly"],
+    "tags": [
+      "fire_tower",
+      "views",
+      "transit_access",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Parking coords: OpenStreetMap 'Incline Railroad Parking'", "Summit elevation from memory (South Beacon fire tower)"],
-    "verify": ["summit elevation", "route distance/gain"],
+    "sources": [
+      "Parking coords: OpenStreetMap 'Incline Railroad Parking'",
+      "Summit elevation from memory (South Beacon fire tower)"
+    ],
+    "verify": [
+      "summit elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Casino Trail to the fire tower",
@@ -269,11 +348,20 @@
     "website_url": "https://parks.ny.gov/parks/minnewaska/",
     "parking_notes": "Sam's Point Area lot and visitor center off Sam's Point Rd, Cragsmoor.",
     "pass_or_permit_notes": "Parking fee (Empire Pass accepted).",
-    "tags": ["views", "kid_friendly"],
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Preserve coords: Wikipedia \"Sam's Point Preserve\" (41.669, -74.355); lot estimated"],
-    "verify": ["parking coordinates", "elevations", "route distance/gain"],
+    "sources": [
+      "Preserve coords: Wikipedia \"Sam's Point Preserve\" (41.669, -74.355); lot estimated"
+    ],
+    "verify": [
+      "parking coordinates",
+      "elevations",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Sam's Point and Ice Caves loop",
@@ -301,11 +389,20 @@
     "website_url": "https://parks.westchestergov.com/ward-pound-ridge-reservation",
     "parking_notes": "Main entrance at Routes 35 and 121, Cross River. Several lots inside the reservation.",
     "pass_or_permit_notes": "Parking fee; lower with a Westchester Park Pass.",
-    "tags": ["dog_friendly", "kid_friendly", "close_to_home"],
+    "tags": [
+      "dog_friendly",
+      "kid_friendly",
+      "close_to_home"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Reservation coords: Wikipedia 'Ward Pound Ridge Reservation' (41.249, -73.589); lot estimated"],
-    "verify": ["parking coordinates", "route name/distance/gain"],
+    "sources": [
+      "Reservation coords: Wikipedia 'Ward Pound Ridge Reservation' (41.249, -73.589); lot estimated"
+    ],
+    "verify": [
+      "parking coordinates",
+      "route name/distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Reservation long loop",
@@ -333,11 +430,21 @@
     "website_url": "https://dec.ny.gov/places/high-peaks-wilderness",
     "parking_notes": "Roadside lots on Route 73 between Keene and Lake Placid. VERIFY: DEC has been moving this trailhead to the Mt. Van Hoevenberg Olympic Sports Complex.",
     "pass_or_permit_notes": "No fee on Route 73.",
-    "tags": ["adk_46er", "views", "dog_friendly"],
+    "tags": [
+      "adk_46er",
+      "views",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Cascade Mountain (New York)' (4,098 ft)", "Trailhead coords estimated (OSM showed only Cascade Lakes Parking Area 1.1 km away)"],
-    "verify": ["trailhead coordinates and current trailhead location", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Cascade Mountain (New York)' (4,098 ft)",
+      "Trailhead coords estimated (OSM showed only Cascade Lakes Parking Area 1.1 km away)"
+    ],
+    "verify": [
+      "trailhead coordinates and current trailhead location",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Cascade Mountain Trail",
@@ -353,7 +460,7 @@
   },
   {
     "slug": "mount-marcy",
-    "name": "Mount Marcy",
+    "name": "Adirondak Loj (Mount Marcy, Algonquin Peak)",
     "state": "NY",
     "region": "Adirondacks",
     "lat": 44.18277,
@@ -365,14 +472,24 @@
     "website_url": "https://dec.ny.gov/places/high-peaks-wilderness",
     "parking_notes": "Adirondak Loj lot at Heart Lake (Adirondack Mountain Club). Fills before 7 AM on summer weekends.",
     "pass_or_permit_notes": "ADK parking fee. Bear canisters required in the Eastern High Peaks April–November.",
-    "tags": ["adk_46er", "state_high_point", "views"],
+    "tags": [
+      "adk_46er",
+      "state_high_point",
+      "views"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Marcy' (5,343 ft)", "Parking coords: OpenStreetMap 'Adirondak Loj'"],
-    "verify": ["route distance/gain", "bear canister rule dates"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Marcy' (5,343 ft)",
+      "Parking coords: OpenStreetMap 'Adirondak Loj'"
+    ],
+    "verify": [
+      "route distance/gain",
+      "bear canister rule dates"
+    ],
     "routes": [
       {
-        "route_name": "Van Hoevenberg Trail",
+        "route_name": "Mount Marcy via Van Hoevenberg Trail",
         "distance_mi": 14.8,
         "elevation_gain_ft": 3170,
         "route_type": "out_and_back",
@@ -380,6 +497,16 @@
         "exposure": "above_treeline",
         "summit_elevation_ft": 5343,
         "seasonal_notes": "Above treeline at the summit; alpine vegetation. Winter requires full winter gear and snowshoes. Mud season advisory applies."
+      },
+      {
+        "route_name": "Algonquin Peak via Algonquin Trail",
+        "distance_mi": 8,
+        "elevation_gain_ft": 2950,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 5114,
+        "seasonal_notes": "Steep and exposed above treeline; second-highest peak in New York. Mud season advisory applies."
       }
     ]
   },
@@ -397,11 +524,21 @@
     "website_url": "https://www.fs.usda.gov/whitemountain",
     "parking_notes": "AMC Pinkham Notch Visitor Center on Route 16.",
     "pass_or_permit_notes": "White Mountain NF parking pass may apply (VERIFY for Pinkham Notch lot).",
-    "tags": ["presidentials", "above_treeline", "state_high_point"],
+    "tags": [
+      "presidentials",
+      "above_treeline",
+      "state_high_point"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Washington' (6,288 ft)", "Parking coords: OpenStreetMap 'Pinkham Notch Visitor Center'"],
-    "verify": ["route distance/gain", "parking pass rule"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Washington' (6,288 ft)",
+      "Parking coords: OpenStreetMap 'Pinkham Notch Visitor Center'"
+    ],
+    "verify": [
+      "route distance/gain",
+      "parking pass rule"
+    ],
     "routes": [
       {
         "route_name": "Tuckerman Ravine Trail",
@@ -429,11 +566,21 @@
     "website_url": "https://www.fs.usda.gov/whitemountain",
     "parking_notes": "Lafayette Place lots on both sides of the Franconia Notch Parkway (I-93). Overflow on the parkway shoulder is ticketed.",
     "pass_or_permit_notes": "No fee at Lafayette Place (VERIFY).",
-    "tags": ["above_treeline", "views", "nh_4000"],
+    "tags": [
+      "above_treeline",
+      "views",
+      "nh_4000"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Lafayette' (5,249 ft)", "Parking coords: OpenStreetMap 'Lafayette Place East'"],
-    "verify": ["route distance/gain", "parking fee"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Lafayette' (5,249 ft)",
+      "Parking coords: OpenStreetMap 'Lafayette Place East'"
+    ],
+    "verify": [
+      "route distance/gain",
+      "parking fee"
+    ],
     "routes": [
       {
         "route_name": "Falling Waters, Franconia Ridge and Old Bridle Path loop",
@@ -461,15 +608,25 @@
     "website_url": "https://www.nhstateparks.org/visit/state-parks/monadnock-state-park",
     "parking_notes": "Park headquarters lot on Poole Rd, Jaffrey.",
     "pass_or_permit_notes": "Day-use fee. Advance parking reservations required on busy days (VERIFY current rule). No dogs.",
-    "tags": ["views", "no_dogs"],
+    "tags": [
+      "views",
+      "no_dogs"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Monadnock' (3,170 ft in infobox; 3,165 ft commonly cited)", "Parking coords: OpenStreetMap 'Mt Monadnock Park Headquarters parking'"],
-    "verify": ["summit elevation (3,165 vs 3,170)", "route distance/gain", "reservation rule"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Monadnock' (3,170 ft in infobox; 3,165 ft commonly cited)",
+      "Parking coords: OpenStreetMap 'Mt Monadnock Park Headquarters parking'"
+    ],
+    "verify": [
+      "summit elevation (3,165 vs 3,170)",
+      "route distance/gain",
+      "reservation rule"
+    ],
     "routes": [
       {
         "route_name": "White Dot Trail",
-        "distance_mi": 4.0,
+        "distance_mi": 4,
         "elevation_gain_ft": 1800,
         "route_type": "out_and_back",
         "difficulty": "hard",
@@ -493,11 +650,21 @@
     "website_url": "https://www.mass.gov/locations/mount-greylock-state-reservation",
     "parking_notes": "West Mountain Road parking, Adams (Cheshire Harbor Trail).",
     "pass_or_permit_notes": "No fee at this lot. Summit roads close in winter.",
-    "tags": ["views", "state_high_point", "dog_friendly"],
+    "tags": [
+      "views",
+      "state_high_point",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Greylock' (3,489 ft)", "Parking coords: OpenStreetMap 'West Mountain Road Parking'"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Greylock' (3,489 ft)",
+      "Parking coords: OpenStreetMap 'West Mountain Road Parking'"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Cheshire Harbor Trail",
@@ -525,11 +692,21 @@
     "website_url": null,
     "parking_notes": "Undermountain Trail lot on Route 41, Salisbury. Fills on fall weekends.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["views", "dog_friendly", "appalachian_trail"],
+    "tags": [
+      "views",
+      "dog_friendly",
+      "appalachian_trail"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Bear Mountain (Connecticut)' (2,316 ft)", "Trailhead coords estimated"],
-    "verify": ["trailhead coordinates", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia 'Bear Mountain (Connecticut)' (2,316 ft)",
+      "Trailhead coords estimated"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Undermountain Trail and Appalachian Trail",
@@ -557,11 +734,21 @@
     "website_url": "https://fpr.vermont.gov/camels-hump-state-park",
     "parking_notes": "Burrows Trail lot at the end of Camel's Hump Rd, Huntington Center.",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["views", "above_treeline", "dog_friendly"],
+    "tags": [
+      "views",
+      "above_treeline",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia \"Camel's Hump\" (4,083 ft)", "Trailhead coords: OpenStreetMap 'Burrows Trail' trailhead"],
-    "verify": ["trailhead elevation", "route distance/gain"],
+    "sources": [
+      "Summit: Wikipedia \"Camel's Hump\" (4,083 ft)",
+      "Trailhead coords: OpenStreetMap 'Burrows Trail' trailhead"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
     "routes": [
       {
         "route_name": "Burrows Trail",
@@ -589,11 +776,22 @@
     "website_url": "https://fpr.vermont.gov/",
     "parking_notes": "Long Trail parking on Route 108 north of Stowe. Route 108 through Smugglers' Notch closes in winter (VERIFY which side of the gate this lot is on).",
     "pass_or_permit_notes": "No fee.",
-    "tags": ["views", "above_treeline", "state_high_point"],
+    "tags": [
+      "views",
+      "above_treeline",
+      "state_high_point"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Summit: Wikipedia 'Mount Mansfield' (4,395 ft)", "Trailhead coords: OpenStreetMap unnamed trailhead on Route 108 (assumed Long Trail crossing)"],
-    "verify": ["confirm OSM trailhead is the Long Trail crossing", "route distance/gain", "winter road access"],
+    "sources": [
+      "Summit: Wikipedia 'Mount Mansfield' (4,395 ft)",
+      "Trailhead coords: OpenStreetMap unnamed trailhead on Route 108 (assumed Long Trail crossing)"
+    ],
+    "verify": [
+      "confirm OSM trailhead is the Long Trail crossing",
+      "route distance/gain",
+      "winter road access"
+    ],
     "routes": [
       {
         "route_name": "Long Trail to the Chin",
@@ -621,11 +819,20 @@
     "website_url": "https://www.nps.gov/dewa/",
     "parking_notes": "Dunnfield Creek / Red Dot lots off I-80 at the Water Gap. Fill early on weekends.",
     "pass_or_permit_notes": "No fee (VERIFY).",
-    "tags": ["views", "dog_friendly"],
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
     "is_active": true,
     "verified": false,
-    "sources": ["Trailhead coords: OpenStreetMap 'Red Dot Trail' trailhead"],
-    "verify": ["summit elevation", "route distance/gain", "fee"],
+    "sources": [
+      "Trailhead coords: OpenStreetMap 'Red Dot Trail' trailhead"
+    ],
+    "verify": [
+      "summit elevation",
+      "route distance/gain",
+      "fee"
+    ],
     "routes": [
       {
         "route_name": "Red Dot up, Blue Dot down",
@@ -636,6 +843,1248 @@
         "exposure": "partial",
         "summit_elevation_ft": 1527,
         "seasonal_notes": "Red Dot is a steep rock scramble; slick when wet or icy."
+      }
+    ]
+  },
+  {
+    "slug": "teatown",
+    "name": "Teatown Lake Reservation",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.2117,
+    "lon": -73.8245,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": null,
+    "managing_agency": "Teatown Lake Reservation (nonprofit)",
+    "official_map_url": null,
+    "website_url": "https://teatown.org/",
+    "parking_notes": "Nature center lot on Spring Valley Rd, Ossining.",
+    "pass_or_permit_notes": "Free; donations welcome. Dogs on leash on most trails (VERIFY).",
+    "tags": [
+      "close_to_home",
+      "kid_friendly",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Lakeside and Hidden Valley loop",
+        "distance_mi": 3.5,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Boardwalks and rocky sections; icy patches in winter."
+      }
+    ]
+  },
+  {
+    "slug": "rockefeller-preserve",
+    "name": "Rockefeller State Park Preserve",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.1094,
+    "lon": -73.8355,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/rockefeller/",
+    "parking_notes": "Main lot off Route 117, Pleasantville.",
+    "pass_or_permit_notes": "Parking fee (Empire Pass accepted).",
+    "tags": [
+      "close_to_home",
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Swan Lake and Brother's Path loop",
+        "distance_mi": 5,
+        "elevation_gain_ft": 400,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Wide carriage roads; walkers and horses only (no bikes)."
+      }
+    ]
+  },
+  {
+    "slug": "bull-hill",
+    "name": "Mount Taurus (Bull Hill)",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.4189,
+    "lon": -73.9632,
+    "elevation_base_ft": 150,
+    "elevation_summit_ft": 1420,
+    "managing_agency": "NY State Parks (Hudson Highlands State Park Preserve)",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/hudsonhighlands/",
+    "parking_notes": "Washburn trailhead lot on Route 9D north of Cold Spring; fills early on weekends.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "transit_access",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Washburn and Notch Trail loop",
+        "distance_mi": 5.3,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 1420,
+        "seasonal_notes": "Steep, rocky start past the old quarry; open views of Storm King and the river."
+      }
+    ]
+  },
+  {
+    "slug": "storm-king",
+    "name": "Storm King Mountain",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.4199,
+    "lon": -74.0006,
+    "elevation_base_ft": 600,
+    "elevation_summit_ft": 1340,
+    "managing_agency": "NY State Parks (Storm King State Park)",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/stormking/",
+    "parking_notes": "Lot on Route 9W, Cornwall.",
+    "pass_or_permit_notes": "No fee. VERIFY: parts of the park have been closed for unexploded-ordnance clearance.",
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Butter Hill and Stillman Trail loop",
+        "distance_mi": 2.5,
+        "elevation_gain_ft": 1000,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1340,
+        "seasonal_notes": "Short, steep scrambles to big river views."
+      }
+    ]
+  },
+  {
+    "slug": "fahnestock",
+    "name": "Clarence Fahnestock State Park",
+    "state": "NY",
+    "region": "Hudson Highlands",
+    "lat": 41.4528,
+    "lon": -73.8399,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/fahnestock/",
+    "parking_notes": "Canopus Lake lot on Route 301.",
+    "pass_or_permit_notes": "Parking fee in season.",
+    "tags": [
+      "dog_friendly",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Three Lakes and Appalachian Trail loop",
+        "distance_mi": 6,
+        "elevation_gain_ft": 800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Rolling woods and lakes; muddy in spring."
+      }
+    ]
+  },
+  {
+    "slug": "schunemunk",
+    "name": "Schunemunk Mountain",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.4167,
+    "lon": -74.0988,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 1664,
+    "managing_agency": "NY State Parks (Schunemunk Mountain State Park)",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/",
+    "parking_notes": "Taylor Road trailhead lot, Salisbury Mills.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Jessup and Long Path loop",
+        "distance_mi": 7.5,
+        "elevation_gain_ft": 1700,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 1664,
+        "seasonal_notes": "Long open conglomerate ridge (\"puddingstone\"); exposed to wind."
+      }
+    ]
+  },
+  {
+    "slug": "minnewaska",
+    "name": "Minnewaska State Park Preserve",
+    "state": "NY",
+    "region": "Shawangunks",
+    "lat": 41.7277,
+    "lon": -74.2367,
+    "elevation_base_ft": 1650,
+    "elevation_summit_ft": null,
+    "managing_agency": "NY State Parks",
+    "official_map_url": null,
+    "website_url": "https://parks.ny.gov/parks/minnewaska/",
+    "parking_notes": "Main lot off Route 44/55. Turns cars away when full on nice weekends.",
+    "pass_or_permit_notes": "Parking fee (Empire Pass accepted).",
+    "tags": [
+      "views",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Lake Minnewaska loop",
+        "distance_mi": 2,
+        "elevation_gain_ft": 250,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Carriage road around the lake with cliff-top views."
+      },
+      {
+        "route_name": "Gertrude's Nose loop",
+        "distance_mi": 6.8,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Open cliff edges; slippery when icy."
+      }
+    ]
+  },
+  {
+    "slug": "mohonk-skytop",
+    "name": "Mohonk Preserve (Skytop)",
+    "state": "NY",
+    "region": "Shawangunks",
+    "lat": 41.7871,
+    "lon": -74.1351,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 1542,
+    "managing_agency": "Mohonk Preserve",
+    "official_map_url": null,
+    "website_url": "https://www.mohonkpreserve.org/",
+    "parking_notes": "Spring Farm trailhead lot, High Falls Rd.",
+    "pass_or_permit_notes": "Day pass required (fee).",
+    "tags": [
+      "views",
+      "fire_tower"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Spring Farm to Skytop Tower",
+        "distance_mi": 6,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1542,
+        "seasonal_notes": "Carriage roads and ledges up to the Smiley Memorial Tower."
+      }
+    ]
+  },
+  {
+    "slug": "hunter-fire-tower",
+    "name": "Hunter Mountain Fire Tower",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.1849,
+    "lon": -74.2593,
+    "elevation_base_ft": 2050,
+    "elevation_summit_ft": 4040,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/places/hunter-west-kill-wilderness",
+    "parking_notes": "Spruceton trailhead at the end of Spruceton Rd (County Route 6).",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "fire_tower",
+      "catskill_3500",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Spruceton Trail to the fire tower",
+        "distance_mi": 6.8,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4040,
+        "seasonal_notes": "Old jeep road; ice above 3,500 ft in winter."
+      }
+    ]
+  },
+  {
+    "slug": "blackhead-range",
+    "name": "Blackhead Range",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.2771,
+    "lon": -74.1272,
+    "elevation_base_ft": 2000,
+    "elevation_summit_ft": 3990,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "End of Big Hollow Rd, Maplecrest.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "catskill_3500"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Black Dome, Blackhead and Thomas Cole loop",
+        "distance_mi": 7,
+        "elevation_gain_ft": 2700,
+        "route_type": "loop",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3990,
+        "seasonal_notes": "Very steep, rocky climbs; dangerous when icy."
+      }
+    ]
+  },
+  {
+    "slug": "windham-high-peak",
+    "name": "Windham High Peak",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 42.3055,
+    "lon": -74.1755,
+    "elevation_base_ft": 1950,
+    "elevation_summit_ft": 3524,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "Elm Ridge trailhead on Peck Rd off Route 23.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "catskill_3500",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Escarpment Trail from Elm Ridge",
+        "distance_mi": 6.6,
+        "elevation_gain_ft": 1700,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 3524,
+        "seasonal_notes": "Gentle grade through spruce; north views from the summit ledges."
+      }
+    ]
+  },
+  {
+    "slug": "table-peekamoose",
+    "name": "Table and Peekamoose",
+    "state": "NY",
+    "region": "Catskills",
+    "lat": 41.921,
+    "lon": -74.4031,
+    "elevation_base_ft": 1550,
+    "elevation_summit_ft": 3847,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "Peekamoose Rd lot. VERIFY: parking limits near the Blue Hole.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "catskill_3500"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Peekamoose and Table via Long Path",
+        "distance_mi": 7.2,
+        "elevation_gain_ft": 2700,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3847,
+        "seasonal_notes": "Steady climb; Catskill 3500 Club winter peak."
+      }
+    ]
+  },
+  {
+    "slug": "giant-mountain",
+    "name": "Giant Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.1386,
+    "lon": -73.738,
+    "elevation_base_ft": 1590,
+    "elevation_summit_ft": 4627,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/places/giant-mountain-wilderness",
+    "parking_notes": "Ridge Trail lot on Route 73 at Chapel Pond.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "adk_46er",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Ridge Trail",
+        "distance_mi": 6,
+        "elevation_gain_ft": 3050,
+        "route_type": "out_and_back",
+        "difficulty": "very_hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4627,
+        "seasonal_notes": "Steep open slabs; summit is exposed. Mud season advisory applies."
+      }
+    ]
+  },
+  {
+    "slug": "ampersand-mountain",
+    "name": "Ampersand Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.2468,
+    "lon": -74.231,
+    "elevation_base_ft": 1750,
+    "elevation_summit_ft": 3352,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "Route 3 pull-off, about 8 miles from Saranac Lake.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Ampersand Mountain Trail",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 1800,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3352,
+        "seasonal_notes": "Flat first half, then steep; bare rock summit with 360° views."
+      }
+    ]
+  },
+  {
+    "slug": "hurricane-mountain",
+    "name": "Hurricane Mountain",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 44.236,
+    "lon": -73.7,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3694,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "Route 9N trailhead between Elizabethtown and Keene. VERIFY coordinates.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "fire_tower",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Hurricane Mountain from Route 9N",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3694,
+        "seasonal_notes": "Fire tower on an open summit; windy."
+      }
+    ]
+  },
+  {
+    "slug": "bald-mountain-old-forge",
+    "name": "Bald Mountain (Rondaxe)",
+    "state": "NY",
+    "region": "Adirondacks",
+    "lat": 43.7472,
+    "lon": -74.8993,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 2350,
+    "managing_agency": "NY DEC",
+    "official_map_url": null,
+    "website_url": "https://dec.ny.gov/",
+    "parking_notes": "Rondaxe Rd lot off Route 28, Old Forge.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "fire_tower",
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Bald Mountain fire tower",
+        "distance_mi": 2,
+        "elevation_gain_ft": 400,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2350,
+        "seasonal_notes": "Short rocky ridge walk over the Fulton Chain of Lakes."
+      }
+    ]
+  },
+  {
+    "slug": "moosilauke",
+    "name": "Mount Moosilauke",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 43.9934,
+    "lon": -71.816,
+    "elevation_base_ft": 2450,
+    "elevation_summit_ft": 4802,
+    "managing_agency": "Dartmouth Outing Club / USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://outdoors.dartmouth.edu/",
+    "parking_notes": "Ravine Lodge Rd lot (road closed in winter, adding about 3 miles; VERIFY).",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "above_treeline",
+      "views",
+      "nh_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Gorge Brook Trail",
+        "distance_mi": 7.4,
+        "elevation_gain_ft": 2500,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 4802,
+        "seasonal_notes": "Broad bald summit, very exposed to wind."
+      }
+    ]
+  },
+  {
+    "slug": "crawford-notch",
+    "name": "Crawford Notch (Highland Center)",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.2185,
+    "lon": -71.4097,
+    "elevation_base_ft": 1900,
+    "elevation_summit_ft": 4312,
+    "managing_agency": "AMC / USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://www.outdoors.org/",
+    "parking_notes": "Highland Center and Crawford Depot lots on Route 302; Crawford Path lot on Mt Clinton Rd.",
+    "pass_or_permit_notes": "No fee at the Crawford Path lot (VERIFY).",
+    "tags": [
+      "views",
+      "nh_4000"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Mount Willard",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 2850,
+        "seasonal_notes": "Gentle grade to a ledge looking straight down the notch."
+      },
+      {
+        "route_name": "Mount Pierce via Crawford Path",
+        "distance_mi": 6.4,
+        "elevation_gain_ft": 2400,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 4312,
+        "seasonal_notes": "Oldest maintained trail in the US; summit at treeline, windy."
+      }
+    ]
+  },
+  {
+    "slug": "welch-dickey",
+    "name": "Welch-Dickey Loop",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 43.90448,
+    "lon": -71.58865,
+    "elevation_base_ft": 1000,
+    "elevation_summit_ft": 2734,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://www.fs.usda.gov/whitemountain",
+    "parking_notes": "Welch-Dickey trailhead on Orris Rd, Thornton.",
+    "pass_or_permit_notes": "White Mountain NF parking pass (VERIFY).",
+    "tags": [
+      "views",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap ",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Welch-Dickey loop",
+        "distance_mi": 4.4,
+        "elevation_gain_ft": 1800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 2734,
+        "seasonal_notes": "Lots of open granite ledges; slick when wet or icy."
+      }
+    ]
+  },
+  {
+    "slug": "mount-chocorua",
+    "name": "Mount Chocorua",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 43.9899,
+    "lon": -71.2992,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": 3490,
+    "managing_agency": "USFS White Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://www.fs.usda.gov/whitemountain",
+    "parking_notes": "Champney Falls trailhead on the Kancamagus Highway.",
+    "pass_or_permit_notes": "White Mountain NF parking pass (VERIFY).",
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Champney Falls Trail",
+        "distance_mi": 7.6,
+        "elevation_gain_ft": 2250,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3490,
+        "seasonal_notes": "Bare rock summit cone; turn back in high wind."
+      }
+    ]
+  },
+  {
+    "slug": "arethusa-falls",
+    "name": "Arethusa Falls",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.1477,
+    "lon": -71.3666,
+    "elevation_base_ft": 1250,
+    "elevation_summit_ft": null,
+    "managing_agency": "NH State Parks (Crawford Notch State Park)",
+    "official_map_url": null,
+    "website_url": "https://www.nhstateparks.org/",
+    "parking_notes": "Arethusa Falls lots off Route 302.",
+    "pass_or_permit_notes": "No fee (VERIFY).",
+    "tags": [
+      "waterfall",
+      "kid_friendly",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Arethusa Falls Trail",
+        "distance_mi": 2.8,
+        "elevation_gain_ft": 900,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "sheltered",
+        "summit_elevation_ft": null,
+        "seasonal_notes": "Tallest waterfall in New Hampshire; frozen in winter."
+      }
+    ]
+  },
+  {
+    "slug": "mount-abraham",
+    "name": "Mount Abraham",
+    "state": "VT",
+    "region": "Green Mountains",
+    "lat": 44.0949,
+    "lon": -72.9283,
+    "elevation_base_ft": 2424,
+    "elevation_summit_ft": 4006,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://www.fs.usda.gov/gmfl",
+    "parking_notes": "Lincoln Gap Long Trail lot. Lincoln Gap Rd closes in winter (VERIFY dates).",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "above_treeline",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail north from Lincoln Gap",
+        "distance_mi": 5.2,
+        "elevation_gain_ft": 1600,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 4006,
+        "seasonal_notes": "Small alpine summit; mud season closure applies."
+      }
+    ]
+  },
+  {
+    "slug": "stratton-fire-tower",
+    "name": "Stratton Mountain Fire Tower",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.0618,
+    "lon": -72.9733,
+    "elevation_base_ft": 2250,
+    "elevation_summit_ft": 3940,
+    "managing_agency": "USFS Green Mountain NF",
+    "official_map_url": null,
+    "website_url": "https://www.fs.usda.gov/gmfl",
+    "parking_notes": "Long Trail crossing on Kelley Stand Rd (seasonal road, not plowed).",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "fire_tower",
+      "views",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Long Trail to Stratton fire tower",
+        "distance_mi": 7.6,
+        "elevation_gain_ft": 1800,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "sheltered",
+        "summit_elevation_ft": 3940,
+        "seasonal_notes": "Where the Long Trail was conceived; tower views in all directions."
+      }
+    ]
+  },
+  {
+    "slug": "mount-ascutney",
+    "name": "Mount Ascutney",
+    "state": "VT",
+    "region": "Southern Vermont",
+    "lat": 43.45701,
+    "lon": -72.42206,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 3144,
+    "managing_agency": "Vermont FPR (Ascutney State Park)",
+    "official_map_url": null,
+    "website_url": "https://vtstateparks.com/ascutney.html",
+    "parking_notes": "Windsor Trail lot on Route 44A.",
+    "pass_or_permit_notes": "No fee at this trailhead (VERIFY).",
+    "tags": [
+      "views",
+      "fire_tower"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap ",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Windsor Trail",
+        "distance_mi": 5.4,
+        "elevation_gain_ft": 2400,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 3144,
+        "seasonal_notes": "Steady climb past Gerry's Falls to the observation tower."
+      }
+    ]
+  },
+  {
+    "slug": "monument-mountain",
+    "name": "Monument Mountain",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.2484,
+    "lon": -73.3405,
+    "elevation_base_ft": 900,
+    "elevation_summit_ft": 1642,
+    "managing_agency": "The Trustees",
+    "official_map_url": null,
+    "website_url": "https://thetrustees.org/place/monument-mountain/",
+    "parking_notes": "Lot on Route 7, Great Barrington.",
+    "pass_or_permit_notes": "Parking fee for non-members (VERIFY).",
+    "tags": [
+      "views",
+      "dog_friendly",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Hickey and Indian Monument loop",
+        "distance_mi": 2.7,
+        "elevation_gain_ft": 700,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1642,
+        "seasonal_notes": "Quartzite cliffs at Squaw Peak; where Melville met Hawthorne."
+      }
+    ]
+  },
+  {
+    "slug": "mount-everett",
+    "name": "Mount Everett",
+    "state": "MA",
+    "region": "Berkshires",
+    "lat": 42.0912,
+    "lon": -73.4038,
+    "elevation_base_ft": 760,
+    "elevation_summit_ft": 2624,
+    "managing_agency": "MA DCR (Mount Everett State Reservation)",
+    "official_map_url": null,
+    "website_url": "https://www.mass.gov/",
+    "parking_notes": "Race Brook Falls trailhead on Route 41, Sheffield.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "waterfall",
+      "appalachian_trail"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Race Brook Falls to Mount Everett",
+        "distance_mi": 6.8,
+        "elevation_gain_ft": 2000,
+        "route_type": "out_and_back",
+        "difficulty": "hard",
+        "exposure": "partial",
+        "summit_elevation_ft": 2624,
+        "seasonal_notes": "Waterfalls, then the AT along the ridge; icy in winter."
+      }
+    ]
+  },
+  {
+    "slug": "sleeping-giant",
+    "name": "Sleeping Giant State Park",
+    "state": "CT",
+    "region": "Connecticut Shoreline",
+    "lat": 41.4211,
+    "lon": -72.8992,
+    "elevation_base_ft": 150,
+    "elevation_summit_ft": 739,
+    "managing_agency": "CT DEEP",
+    "official_map_url": null,
+    "website_url": "https://portal.ct.gov/deep",
+    "parking_notes": "Main lot on Mount Carmel Ave, Hamden.",
+    "pass_or_permit_notes": "Parking fee on weekends in season (VERIFY).",
+    "tags": [
+      "kid_friendly",
+      "dog_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Tower Trail",
+        "distance_mi": 3.2,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "exposure": "partial",
+        "summit_elevation_ft": 739,
+        "seasonal_notes": "Wide gravel path to a stone tower with Long Island Sound views."
+      }
+    ]
+  },
+  {
+    "slug": "tumbledown-mountain",
+    "name": "Tumbledown Mountain",
+    "state": "ME",
+    "region": "Western Maine Mountains",
+    "lat": 44.73161,
+    "lon": -70.55918,
+    "elevation_base_ft": 1600,
+    "elevation_summit_ft": 3068,
+    "managing_agency": "Maine Bureau of Parks and Lands",
+    "official_map_url": null,
+    "website_url": "https://www.maine.gov/dacf/parks/",
+    "parking_notes": "Byron Notch Rd lots, Weld. Rough dirt road; not plowed in winter.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "above_treeline"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap ",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Loop Trail and Brook Trail",
+        "distance_mi": 5.6,
+        "elevation_gain_ft": 1900,
+        "route_type": "loop",
+        "difficulty": "hard",
+        "exposure": "above_treeline",
+        "summit_elevation_ft": 3068,
+        "seasonal_notes": "Includes a rock squeeze (\"Fat Man's Misery\"); alpine pond near the top."
+      }
+    ]
+  },
+  {
+    "slug": "stairway-to-heaven",
+    "name": "Stairway to Heaven (Pinwheel's Vista)",
+    "state": "NJ",
+    "region": "Northwest New Jersey",
+    "lat": 41.2264,
+    "lon": -74.4519,
+    "elevation_base_ft": 400,
+    "elevation_summit_ft": 1340,
+    "managing_agency": "NPS Appalachian Trail / NJ State Parks",
+    "official_map_url": null,
+    "website_url": "https://www.nps.gov/appa/",
+    "parking_notes": "Route 94 AT lot, Vernon. Fills early on weekends.",
+    "pass_or_permit_notes": "No fee.",
+    "tags": [
+      "views",
+      "appalachian_trail",
+      "dog_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures are typical published values from memory"
+    ],
+    "verify": [
+      "trailhead coordinates",
+      "trailhead elevation",
+      "route distance/gain"
+    ],
+    "routes": [
+      {
+        "route_name": "Appalachian Trail to Pinwheel's Vista",
+        "distance_mi": 7.3,
+        "elevation_gain_ft": 1200,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "exposure": "partial",
+        "summit_elevation_ft": 1340,
+        "seasonal_notes": "Boardwalk over wetlands, then the steep \"stairway\" climb."
       }
     ]
   }

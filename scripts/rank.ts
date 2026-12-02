@@ -35,6 +35,7 @@ async function main() {
     passes: [],
     preferences: [],
     missingFields: [],
+    places: [],
   });
 
   console.log(`${fmtDay(date)} · from ${res.start.label} · max ${res.maxDriveMinutes} min · ${res.mode} data · ${res.candidateCount} candidates\n`);

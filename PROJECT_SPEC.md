@@ -57,7 +57,8 @@ After a plan is saved, the app **re-scores it every day** until the trip date an
 ### Flow A: Plan a trip (chat)
 1. User types a request in a chat box on the home screen.
 2. Backend sends the text to the LLM **intent parser**, which returns a structured `TripRequest` (section 5).
-3. If a required field is missing (no date, no starting point), the app asks **one** short follow-up question.
+3. If no day is given, the app plans the best day in the coming week and says so. (Changed 2026-12-02: the original "ask one follow-up question" looked to the owner like the search box did nothing.) The start defaults to home, or to the phone's current location if the user chose "My location".
+3b. **Place search** (added 2026-12-02): the box also works as a search. Matching places and routes show as you type, and a place name in the text ("Mount Washington", "hunter mtn") plans just that place, whatever the drive.
 4. **Candidate search:** find every location matching the activity within the max drive time.
 5. **Conditions fetch:** get the forecast and conditions for each candidate (cached).
 6. **Scoring engine** scores each candidate (section 6).
@@ -107,8 +108,9 @@ The owner doesn't want to create any accounts (hosting, database, email, API key
 - **No database.** Plans, saved trips, score history and settings live in the browser's `localStorage`, so they're per device.
 - **Re-scoring (Flow B)** happens when the app is opened: saved plans scored more than 3 hours ago are re-scored then. There's no server cron.
 - **No LLM.** Requests are parsed by the rule-based parser; summaries use the template. `ANTHROPIC_*` is removed. The grounding test stays.
-- **No NWS calls or routing API.** NWS needs a User-Agent the browser can't set, and routing needs a key. Plans link to the NWS point forecast instead, and drive times are an estimate: `overhead + straight-line miles × road factor ÷ average mph` (in `config.ts`).
+- **No NWS calls or routing API.** NWS needs a User-Agent the browser can't set, and routing needs a key. Plans link to the NWS point forecast instead, and drive times are an estimate: straight-line miles × road factor, with the first 40 road miles at 40 mph and the rest at highway speed, plus overhead (`DRIVE_ESTIMATE` in `config.ts`).
 - **No login.** The site is public; everything personal stays on the device.
+- **Live location** (added 2026-12-02): a "From: Home | My location" switch on the home page. With the user's permission, the phone's GPS position becomes the start for plans and Today's best. It's stored only on the device and refreshed when the app opens. The map has a "Locate me" button and a you-are-here dot.
 - **Mock mode** stays for tests and offline work (Settings toggle, or `USE_MOCK_DATA=true` in scripts).
 - Still possible later, if accounts are ever wanted: a server, Postgres or Turso, Claude summaries, and email alerts. The engine code doesn't change.
 
@@ -688,3 +690,17 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 **Not verified:** service worker / offline mode and "Add to Home Screen". The in-app browser used for testing refuses service workers, so they need a check on a real phone.
 
 **Lost vs. the server version:** Claude parsing and summaries, the scheduled evening re-score, cross-device sync, and a private beta behind a password.
+
+### 2026-12-02 — Search fix, live location, more places (owner feedback)
+
+**The search box "doesn't do anything" on the phone.** Reproduced at phone size on the live site. Typing a place name ("Mount Washington") cleared the box and showed a small "Which day?" prompt, and the place itself was ignored.
+- Fixed: no follow-up question. A missing day means the best day in the coming week, with a note.
+- Place search: suggestions as you type, matching place and route names; tapping one plans it. Names in sentences are picked up (`src/lib/data/placeSearch.ts`), and named places are planned whatever the drive limit. `TripRequest.places` (slugs) was added.
+- The box keeps your text, shows a spinner, and closes the phone keyboard on submit.
+
+**Live location:** `src/lib/location.ts`, the `StartSwitch` component, and the map's "Locate me" control. Plans and Today's best start from the phone's position when "My location" is on. The position is refreshed on open, and Today's best reloads after a move of more than about 2 miles.
+
+**More places:** 29 new trailheads (32 routes) and 15 new road rides. Adirondak Loj now also has Algonquin Peak, Minnewaska has two routes, and Crawford Notch has Willard and Pierce. The catalog is now 103 locations: 27 ski areas, 49 trailheads (52 routes) and 27 ride starts (30 routes). `conditions:check` passes live for all 103.
+- All new entries are `verified: false`. Only Welch-Dickey, Ascutney (Windsor Trail lot) and Tumbledown (Loop Trail lot) were matched to OpenStreetMap parking lots, because the Overpass API kept returning 502 errors. Several starts are town or park centroids, and the rest are estimates. Route distance, gain and heading are typical published figures from memory.
+- Specific checks: Storm King access (ordnance closures), Ravine Lodge Rd and Lincoln Gap winter closures, the Hurricane Mountain 9N trailhead coordinates, and Mohonk / Monument Mountain fees.
+- **Drive estimate fix:** the single-speed formula said 394 min to Mount Washington, against a real drive of about 5 h. It now uses two speeds (`DRIVE_ESTIMATE`). From Waccabuc: Bear Mountain 46 min, Hunter 113 min, Killington 224 min, Mount Washington 306 min, Sugarloaf 389 min, all close to typical drive times. Plans that leave before 5 AM now suggest staying nearby the night before.

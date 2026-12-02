@@ -538,5 +538,655 @@
         "seasonal_notes": "The causeway is packed crushed stone. The bike ferry across the cut runs seasonally (VERIFY)."
       }
     ]
+  },
+  {
+    "slug": "south-county",
+    "name": "Elmsford (South County Trailway)",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.0551,
+    "lon": -73.8201,
+    "elevation_base_ft": 150,
+    "elevation_summit_ft": null,
+    "managing_agency": "Westchester County Parks",
+    "official_map_url": null,
+    "website_url": "https://parks.westchestergov.com/",
+    "parking_notes": "Trailway lots near Route 9A, Elmsford (VERIFY exact lot).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "South County Trailway to Van Cortlandt Park",
+        "distance_mi": 28,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 350,
+        "seasonal_notes": "Paved rail trail; busy with walkers on weekend afternoons."
+      }
+    ]
+  },
+  {
+    "slug": "croton",
+    "name": "Croton-on-Hudson",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.1898,
+    "lon": -73.8826,
+    "elevation_base_ft": 20,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Westchester County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Croton-Harmon station lots (weekend parking, VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home",
+      "transit_access"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Croton Reservoir loop",
+        "distance_mi": 25,
+        "elevation_gain_ft": 1800,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 90,
+        "max_elevation_ft": 600,
+        "seasonal_notes": "Rolling roads around the reservoir; Route 129 has a narrow shoulder."
+      }
+    ]
+  },
+  {
+    "slug": "pound-ridge",
+    "name": "Pound Ridge",
+    "state": "NY",
+    "region": "Westchester",
+    "lat": 41.2087,
+    "lon": -73.5749,
+    "elevation_base_ft": 500,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Town of Pound Ridge)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots near Scotts Corners (VERIFY).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Pound Ridge and Ward Pound Ridge loop",
+        "distance_mi": 22,
+        "elevation_gain_ft": 1600,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 800,
+        "seasonal_notes": "Quiet, hilly back roads; shaded and icy after cold nights."
+      }
+    ]
+  },
+  {
+    "slug": "ridgefield",
+    "name": "Ridgefield",
+    "state": "CT",
+    "region": "Fairfield County",
+    "lat": 41.2815,
+    "lon": -73.4982,
+    "elevation_base_ft": 750,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Town of Ridgefield)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Municipal lots off Main St.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Ridgefield and North Salem loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 2200,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 45,
+        "max_elevation_ft": 1000,
+        "seasonal_notes": "Rolling farm roads into North Salem; short steep climbs."
+      }
+    ]
+  },
+  {
+    "slug": "greenwich",
+    "name": "Greenwich",
+    "state": "CT",
+    "region": "Fairfield County",
+    "lat": 41.028,
+    "lon": -73.6262,
+    "elevation_base_ft": 100,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Town of Greenwich)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Metered lots off Greenwich Ave.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "close_to_home"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Greenwich backcountry loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1900,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 550,
+        "seasonal_notes": "Estate roads with a mix of quiet lanes and busier crossings."
+      }
+    ]
+  },
+  {
+    "slug": "harlem-valley",
+    "name": "Millerton (Harlem Valley Rail Trail)",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.9538,
+    "lon": -73.5105,
+    "elevation_base_ft": 700,
+    "elevation_summit_ft": null,
+    "managing_agency": "Harlem Valley Rail Trail / NY State Parks",
+    "official_map_url": null,
+    "website_url": "https://www.hvrt.org/",
+    "parking_notes": "Trailhead lot in Millerton village.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Harlem Valley Rail Trail to Wassaic",
+        "distance_mi": 22,
+        "elevation_gain_ft": 400,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 750,
+        "seasonal_notes": "Flat paved rail trail through farmland."
+      }
+    ]
+  },
+  {
+    "slug": "rhinebeck",
+    "name": "Rhinebeck",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.9268,
+    "lon": -73.9128,
+    "elevation_base_ft": 200,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Dutchess County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Village lots in Rhinebeck.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Rhinebeck and Red Hook loop",
+        "distance_mi": 25,
+        "elevation_gain_ft": 1200,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 400,
+        "seasonal_notes": "River Road past the estates, back through orchards."
+      }
+    ]
+  },
+  {
+    "slug": "new-paltz",
+    "name": "New Paltz",
+    "state": "NY",
+    "region": "Hudson Valley",
+    "lat": 41.7465,
+    "lon": -74.0845,
+    "elevation_base_ft": 200,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Ulster County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Village lots in New Paltz.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "New Paltz, Rosendale and High Falls loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 1500,
+        "route_type": "loop",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 450,
+        "seasonal_notes": "Ridge views of the Gunks; Route 213 has a narrow shoulder."
+      }
+    ]
+  },
+  {
+    "slug": "saratoga",
+    "name": "Saratoga Springs",
+    "state": "NY",
+    "region": "Capital Region",
+    "lat": 43.0822,
+    "lon": -73.7854,
+    "elevation_base_ft": 300,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Saratoga County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Downtown municipal lots.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Saratoga Lake loop",
+        "distance_mi": 25,
+        "elevation_gain_ft": 900,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "moderate",
+        "outbound_heading_deg": 135,
+        "max_elevation_ft": 350,
+        "seasonal_notes": "Flat to rolling; busy in August racing season."
+      }
+    ]
+  },
+  {
+    "slug": "farmington-canal",
+    "name": "Cheshire (Farmington Canal Trail)",
+    "state": "CT",
+    "region": "Connecticut Central",
+    "lat": 41.5613,
+    "lon": -72.9032,
+    "elevation_base_ft": 150,
+    "elevation_summit_ft": null,
+    "managing_agency": "CT DEEP / Farmington Canal Heritage Trail",
+    "official_map_url": null,
+    "website_url": "https://fchtrail.org/",
+    "parking_notes": "Trail lots in Cheshire (VERIFY exact lot).",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Farmington Canal Heritage Trail",
+        "distance_mi": 24,
+        "elevation_gain_ft": 300,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 180,
+        "max_elevation_ft": 200,
+        "seasonal_notes": "Paved rail trail with some road crossings."
+      }
+    ]
+  },
+  {
+    "slug": "norwottuck",
+    "name": "Northampton (Norwottuck Rail Trail)",
+    "state": "MA",
+    "region": "Pioneer Valley",
+    "lat": 42.3369,
+    "lon": -72.6129,
+    "elevation_base_ft": 130,
+    "elevation_summit_ft": null,
+    "managing_agency": "MA DCR",
+    "official_map_url": null,
+    "website_url": "https://www.mass.gov/",
+    "parking_notes": "Elwell State Park lot on Damon Rd, Northampton.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Norwottuck Rail Trail to Belchertown",
+        "distance_mi": 20,
+        "elevation_gain_ft": 200,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 90,
+        "max_elevation_ft": 180,
+        "seasonal_notes": "Crosses the Connecticut River on an old rail bridge."
+      }
+    ]
+  },
+  {
+    "slug": "cape-cod-rail-trail",
+    "name": "South Dennis (Cape Cod Rail Trail)",
+    "state": "MA",
+    "region": "Cape Cod",
+    "lat": 41.6916,
+    "lon": -70.1635,
+    "elevation_base_ft": 30,
+    "elevation_summit_ft": null,
+    "managing_agency": "MA DCR",
+    "official_map_url": null,
+    "website_url": "https://www.mass.gov/",
+    "parking_notes": "Route 134 trailhead lot, South Dennis.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Cape Cod Rail Trail to Wellfleet",
+        "distance_mi": 44,
+        "elevation_gain_ft": 600,
+        "route_type": "out_and_back",
+        "difficulty": "moderate",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 45,
+        "max_elevation_ft": 80,
+        "seasonal_notes": "Long, flat and sunny; sea breezes make wind the main factor."
+      }
+    ]
+  },
+  {
+    "slug": "stowe-recreation-path",
+    "name": "Stowe Recreation Path",
+    "state": "VT",
+    "region": "Northern Vermont",
+    "lat": 44.4655,
+    "lon": -72.6848,
+    "elevation_base_ft": 720,
+    "elevation_summit_ft": null,
+    "managing_agency": "Town of Stowe",
+    "official_map_url": null,
+    "website_url": "https://www.stowevt.gov/",
+    "parking_notes": "Lots behind the Stowe Community Church, Main St.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "kid_friendly",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: estimated, not cross-checked",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Stowe Recreation Path",
+        "distance_mi": 11,
+        "elevation_gain_ft": 300,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 315,
+        "max_elevation_ft": 1000,
+        "seasonal_notes": "Paved path along the West Branch toward Mount Mansfield."
+      }
+    ]
+  },
+  {
+    "slug": "franconia-path",
+    "name": "Franconia Notch Recreation Path",
+    "state": "NH",
+    "region": "White Mountains",
+    "lat": 44.0971,
+    "lon": -71.6798,
+    "elevation_base_ft": 1400,
+    "elevation_summit_ft": null,
+    "managing_agency": "NH State Parks (Franconia Notch State Park)",
+    "official_map_url": null,
+    "website_url": "https://www.nhstateparks.org/",
+    "parking_notes": "Flume Gorge visitor center lot.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "car_free",
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Franconia Notch Recreation Path to Echo Lake",
+        "distance_mi": 17,
+        "elevation_gain_ft": 1000,
+        "route_type": "out_and_back",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 1970,
+        "seasonal_notes": "Paved path through the notch; closed to bikes when snow-covered."
+      }
+    ]
+  },
+  {
+    "slug": "champlain-islands",
+    "name": "South Hero (Champlain Islands)",
+    "state": "VT",
+    "region": "Champlain Valley",
+    "lat": 44.6457,
+    "lon": -73.3025,
+    "elevation_base_ft": 120,
+    "elevation_summit_ft": null,
+    "managing_agency": "Public roads (Grand Isle County)",
+    "official_map_url": null,
+    "website_url": null,
+    "parking_notes": "Town lots in South Hero.",
+    "pass_or_permit_notes": null,
+    "tags": [
+      "views"
+    ],
+    "is_active": true,
+    "verified": false,
+    "sources": [
+      "Coords: OpenStreetMap (town or park centroid, not the exact lot)",
+      "Added 2026-12-02; route figures from memory"
+    ],
+    "verify": [
+      "start coordinates",
+      "start elevation",
+      "route distance/gain/heading"
+    ],
+    "routes": [
+      {
+        "route_name": "Champlain Islands loop",
+        "distance_mi": 30,
+        "elevation_gain_ft": 600,
+        "route_type": "loop",
+        "difficulty": "easy",
+        "surface": "paved",
+        "traffic": "low",
+        "outbound_heading_deg": 0,
+        "max_elevation_ft": 200,
+        "seasonal_notes": "Flat island roads with lake views; windy."
+      }
+    ]
   }
 ]

@@ -18,6 +18,8 @@ export const tripRequestSchema = z.object({
   passes: z.array(z.string()),
   preferences: z.array(z.string()),
   missingFields: z.array(z.string()),
+  /** Places the user named or picked (catalog slugs). When set, only these are planned. */
+  places: z.array(z.string()).default([]),
 });
 export type TripRequest = z.infer<typeof tripRequestSchema>;
 

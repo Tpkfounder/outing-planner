@@ -40,6 +40,7 @@ export default function PlanForm({ busy, onSubmit }: { busy: boolean; onSubmit: 
       passes: [],
       preferences: [],
       missingFields: [],
+    places: [],
     });
   }
 

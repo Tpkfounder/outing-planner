@@ -1,6 +1,6 @@
 // Timing engine (spec 6.4): leave-by, arrival, start, turnaround, end and home-by times.
 // Pure. All instants are UTC Dates internally and ISO strings in the output.
-import { DRIVE_BUFFER_MIN, HIKE, RIDE, SKI } from "../config";
+import { DRIVE_BUFFER_MIN, EARLY_DEPARTURE_WARNING, HIKE, RIDE, SKI } from "../config";
 import type { DayConditions } from "../conditions/types";
 import { fmtTime } from "../format";
 import { addMin, hasKids, localTime, minutesBetween } from "./score/common";
@@ -175,7 +175,9 @@ function rideTiming(c: Candidate, day: DayConditions, f: Frame): Timing {
 export function computeTiming(c: Candidate, day: DayConditions, r: TripRequest): Timing {
   const fromHome = c.activity === "ride" && c.driveMinutes <= RIDE.fromHomeMaxDriveMin;
   const f = frame(c, day, r, fromHome ? 0 : c.driveMinutes);
-  if (c.activity === "ski") return skiTiming(c, f);
-  if (c.activity === "hike") return hikeTiming(c, day, r, f);
-  return rideTiming(c, day, f);
+  const t = c.activity === "ski" ? skiTiming(c, f) : c.activity === "hike" ? hikeTiming(c, day, r, f) : rideTiming(c, day, f);
+  if (!t.infeasible && new Date(t.leaveBy) < localTime(day.date, EARLY_DEPARTURE_WARNING)) {
+    t.warnings.push(`Leaves at ${fmtTime(t.leaveBy)}; consider staying nearby the night before.`);
+  }
+  return t;
 }

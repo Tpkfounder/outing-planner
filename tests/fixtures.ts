@@ -154,6 +154,7 @@ export function makeRequest(over: Partial<TripRequest> = {}): TripRequest {
     passes: [],
     preferences: [],
     missingFields: [],
+    places: [],
     ...over,
   };
 }

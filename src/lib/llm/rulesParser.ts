@@ -1,5 +1,7 @@
 // Rule-based request parser. Used when no LLM is configured, or when the LLM fails twice.
 // Handles the common phrasings; anything it can't read goes into missingFields.
+import { activityForType } from "../activities";
+import { placesInText } from "../data/placeSearch";
 import type { TripRequest } from "../engine/types";
 
 const DAYS = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
@@ -25,11 +27,20 @@ export function parseWithRules(text: string, today: string): TripRequest {
   const t = text.toLowerCase();
   const missing: string[] = [];
 
+  // Places named in the text ("Mount Washington", "hunter mtn")
+  const places = placesInText(text);
+
   // Activities
   const activities: TripRequest["activities"] = [];
   if (/\bski(ing|er)?\b|snowboard/.test(t)) activities.push("ski");
   if (/\bhik(e|ing|er)\b|summit|trail|climb a|peak/.test(t)) activities.push("hike");
   if (/\b(road )?ride\b|cycl|\bbik(e|ing)\b|road bike/.test(t)) activities.push("ride");
+  if (activities.length === 0 && places.length > 0) {
+    for (const p of places) {
+      const k = activityForType(p.type).key;
+      if (!activities.includes(k)) activities.push(k);
+    }
+  }
   if (activities.length === 0) activities.push("ski", "hike", "ride");
 
   // Date
@@ -102,5 +113,6 @@ export function parseWithRules(text: string, today: string): TripRequest {
     passes,
     preferences,
     missingFields: missing,
+    places: places.map((p) => p.slug),
   };
 }

@@ -80,10 +80,15 @@ export const SUMMIT_WIND = {
 export const SNOW_72H_CUTOFF_HOUR = 8;
 
 /**
- * Drive-time estimate (spec 3a: no routing API). minutes = overhead + miles × roadFactor ÷ mph × 60.
- * Checked by hand: Waccabuc → Slide Mountain ≈ 2 h, → Hunter ≈ 2 h. VERIFY more routes.
+ * Drive-time estimate (spec 3a: no routing API). Road miles = straight-line × roadFactor; the
+ * first `localMiles` at `localMph` (back roads, towns), the rest at `highwayMph`, plus overhead.
+ * Checked against typical drive times from Waccabuc: Hunter ≈ 2 h, Slide ≈ 2 h,
+ * Mount Washington ≈ 5¼ h, Ward Pound Ridge ≈ 15 min. VERIFY more routes.
  */
-export const DRIVE_ESTIMATE = { overheadMin: 10, roadFactor: 1.3, avgMph: 48 } as const;
+export const DRIVE_ESTIMATE = { overheadMin: 10, roadFactor: 1.2, localMiles: 40, localMph: 40, highwayMph: 62 } as const;
+
+/** Leaving before this local time gets a "consider going the night before" warning. */
+export const EARLY_DEPARTURE_WARNING = "05:00";
 
 // ---------------------------------------------------------------------------
 // Milestone 3: engine weights and thresholds (spec section 6). Tune here.

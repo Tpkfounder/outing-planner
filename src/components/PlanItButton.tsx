@@ -14,7 +14,6 @@ export default function PlanItButton({ request, label = "Plan it" }: { request: 
     setError(null);
     try {
       const data = await createPlan({ request });
-      if (data.kind !== "plan") throw new Error(data.question);
       router.push(`/plan/?id=${data.id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Planning failed");

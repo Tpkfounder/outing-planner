@@ -8,6 +8,8 @@ export type Settings = {
   homeLon: number;
   maxDriveMinutes: number;
   passes: string[];
+  /** Plan from home, or from the phone's current location. */
+  startMode: "home" | "here";
 };
 
 const KEY = "op:settings";
@@ -18,6 +20,7 @@ export const DEFAULT_SETTINGS: Settings = {
   homeLon: DEFAULT_HOME.lon,
   maxDriveMinutes: DEFAULT_MAX_DRIVE_MINUTES,
   passes: [],
+  startMode: "home",
 };
 
 export function getSettings(): Settings {

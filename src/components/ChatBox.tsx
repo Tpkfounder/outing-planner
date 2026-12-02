@@ -1,8 +1,9 @@
 "use client";
-// Home chat box (spec Flow A). Plans in the browser; handles the one follow-up question;
-// offers the simple form as a fallback.
+// Home search box (spec Flow A). Type a place ("Mount Washington") or a trip ("big hike
+// Saturday, back by 5"). Matching places show as you type; tap one to plan it.
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { suggestPlaces, type PlaceHit } from "@/lib/data/placeSearch";
 import { createPlan, type CreatePlanInput } from "@/lib/plan/create";
 import PlanForm from "./PlanForm";
 
@@ -11,23 +12,18 @@ const EXAMPLES = ["Big hike Saturday, back by 5", "Skiing this weekend, 2.5 hour
 export default function ChatBox() {
   const router = useRouter();
   const [text, setText] = useState("");
-  const [pending, setPending] = useState<string | null>(null); // original text while a question is open
-  const [question, setQuestion] = useState<string | null>(null);
-  const [answer, setAnswer] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showForm, setShowForm] = useState(false);
+  const [focused, setFocused] = useState(false);
+
+  const suggestions: PlaceHit[] = focused && !busy ? suggestPlaces(text) : [];
 
   async function send(body: CreatePlanInput) {
     setBusy(true);
     setError(null);
     try {
       const data = await createPlan(body);
-      if (data.kind === "question") {
-        setQuestion(data.question);
-        setBusy(false);
-        return;
-      }
       router.push(`/plan/?id=${data.id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong. Try again, or use the form.");
@@ -37,52 +33,82 @@ export default function ChatBox() {
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (question && pending) {
-      if (!answer.trim()) return setError("Type an answer first.");
-      const combined = `${pending}. ${answer.trim()}`;
-      setQuestion(null);
-      setAnswer("");
-      setPending(combined);
-      return send({ text: combined });
-    }
-    if (text.trim().length < 3) return setError("Tell me where or when you'd like to go.");
-    setPending(text.trim());
+    (document.activeElement as HTMLElement | null)?.blur(); // close the phone keyboard
+    if (text.trim().length < 2) return setError("Type a place (like Mount Washington) or a trip (like big hike Saturday).");
     return send({ text: text.trim() });
+  }
+
+  function pickPlace(p: PlaceHit) {
+    setText(p.name);
+    setFocused(false);
+    return send({ text: p.name });
   }
 
   return (
     <div>
-      <form onSubmit={submit} className="space-y-2">
+      <form onSubmit={submit} className="relative space-y-2" role="search">
         <label htmlFor="ask" className="sr-only">
-          Describe your outing
+          Search a place or describe a trip
         </label>
         <div className="flex gap-2">
           <input
             id="ask"
-            value={question ? answer : text}
+            type="search"
+            enterKeyHint="go"
+            autoComplete="off"
+            value={text}
             onChange={(e) => {
               setError(null);
-              if (question) setAnswer(e.target.value);
-              else setText(e.target.value);
+              setText(e.target.value);
             }}
-            placeholder={question ? "Your answer" : "Where should I go Saturday?"}
+            onFocus={() => setFocused(true)}
+            onBlur={() => setTimeout(() => setFocused(false), 150)}
+            placeholder="Search a place or describe a trip"
             className="h-12 min-w-0 flex-1 rounded-lg border border-neutral-300 px-4 text-base outline-none focus:border-neutral-900"
             disabled={busy}
-            autoFocus
           />
-          <button type="submit" disabled={busy} className="h-12 rounded-lg bg-neutral-900 px-5 text-sm font-medium text-white disabled:opacity-60">
-            {busy ? "Planning…" : question ? "Answer" : "Plan"}
+          <button type="submit" disabled={busy} className="h-12 shrink-0 rounded-lg bg-neutral-900 px-5 text-sm font-medium text-white disabled:opacity-60">
+            {busy ? "Planning…" : "Plan"}
           </button>
         </div>
-        {question && <p className="rounded-lg bg-neutral-100 px-3 py-2 text-sm">{question}</p>}
-        {busy && <p className="text-sm text-neutral-500">Checking forecasts and drive times…</p>}
-        {error && <p className="text-sm text-red-700">{error}</p>}
+
+        {suggestions.length > 0 && (
+          <ul className="absolute inset-x-0 top-12 z-[1000] mt-1 overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-lg">
+            {suggestions.map((p) => (
+              <li key={p.slug}>
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => pickPlace(p)}
+                  className="flex w-full items-baseline justify-between gap-3 px-4 py-3 text-left text-sm hover:bg-neutral-50 active:bg-neutral-100"
+                >
+                  <span className="font-medium">{p.name}</span>
+                  <span className="shrink-0 text-xs text-neutral-500">
+                    {p.activity} · {p.state}
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {busy && (
+          <p className="flex items-center gap-2 text-sm text-neutral-600" role="status">
+            <span className="inline-block h-3 w-3 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-900" />
+            Checking forecasts and drive times…
+          </p>
+        )}
+        {error && (
+          <p className="text-sm text-red-700" role="alert">
+            {error}
+          </p>
+        )}
       </form>
 
-      {!question && !busy && (
+      {!busy && (
         <div className="mt-3 flex flex-wrap gap-2">
           {EXAMPLES.map((ex) => (
-            <button key={ex} type="button" onClick={() => setText(ex)} className="rounded-full border border-neutral-300 px-3 py-1 text-sm text-neutral-700 hover:border-neutral-900">
+            <button key={ex} type="button" onClick={() => send({ text: ex })} className="rounded-full border border-neutral-300 px-3 py-1 text-sm text-neutral-700 hover:border-neutral-900">
               {ex}
             </button>
           ))}

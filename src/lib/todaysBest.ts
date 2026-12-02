@@ -30,6 +30,7 @@ const baseRequest = (date: string, dateFlex: TripRequest["dateFlex"]): TripReque
   passes: [],
   preferences: [],
   missingFields: [],
+    places: [],
 });
 
 function pick(o: ScoredOption, request: TripRequest): BestPick {
