@@ -48,6 +48,19 @@ export const skiAreaSeed = baseLocation.extend({
   }),
 });
 
+/**
+ * A seasonal closure (added 2026-12-02). Dates are MM-DD and may wrap the new year.
+ * "closed": the route can't be done in that window (hard stop).
+ * "extra_miles": a gated road adds this many round-trip miles.
+ */
+export const closureSeed = z.object({
+  from: z.string().regex(/^\d{2}-\d{2}$/),
+  to: z.string().regex(/^\d{2}-\d{2}$/),
+  what: z.string().min(3),
+  effect: z.enum(["closed", "extra_miles"]),
+  extra_miles: z.number().positive().optional(),
+});
+
 export const hikeRouteSeed = z.object({
   route_name: z.string().min(2),
   distance_mi: z.number().positive().max(30),
@@ -57,6 +70,7 @@ export const hikeRouteSeed = z.object({
   exposure: z.enum(["sheltered", "partial", "above_treeline"]),
   summit_elevation_ft: ft.nullable(),
   seasonal_notes: z.string().nullable(),
+  closures: z.array(closureSeed).default([]),
 });
 
 /** A trailhead location with one or more named routes (owner decision 2026-11-26). */
@@ -75,6 +89,7 @@ export const rideRouteSeed = z.object({
   outbound_heading_deg: z.number().int().min(0).max(359),
   max_elevation_ft: ft.nullable(),
   seasonal_notes: z.string().nullable(),
+  closures: z.array(closureSeed).default([]),
 });
 
 /** A road-ride start with one or more named routes (road cycling, added 2026-11-26). */

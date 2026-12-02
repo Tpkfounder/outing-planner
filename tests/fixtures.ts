@@ -108,6 +108,7 @@ export const hikeRoute = (over: Partial<HikeRoute> = {}): HikeRoute => ({
   exposure: "sheltered",
   summitElevationFt: 3500,
   seasonalNotes: null,
+  closures: [],
   ...over,
 });
 
@@ -124,6 +125,7 @@ export const rideRoute = (over: Partial<RideRoute> = {}): RideRoute => ({
   outboundHeadingDeg: 0,
   maxElevationFt: 700,
   seasonalNotes: null,
+  closures: [],
   ...over,
 });
 

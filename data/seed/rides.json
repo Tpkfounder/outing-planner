@@ -353,7 +353,8 @@
     ],
     "verify": [
       "start elevation",
-      "route distance/gain/heading"
+      "route distance/gain/heading",
+      "closure dates"
     ],
     "routes": [
       {
@@ -366,7 +367,15 @@
         "traffic": "low",
         "outbound_heading_deg": 0,
         "max_elevation_ft": 3491,
-        "seasonal_notes": "Summit roads close in winter, roughly late fall to late spring (VERIFY). Cold and windy on top."
+        "seasonal_notes": "Summit roads close in winter, roughly late fall to late spring (VERIFY). Cold and windy on top.",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-20",
+            "what": "Mount Greylock summit roads",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -437,7 +446,8 @@
     ],
     "verify": [
       "start elevation",
-      "route distance/gain/heading"
+      "route distance/gain/heading",
+      "closure dates"
     ],
     "routes": [
       {
@@ -450,7 +460,15 @@
         "traffic": "low",
         "outbound_heading_deg": 330,
         "max_elevation_ft": 4600,
-        "seasonal_notes": "Highway open roughly late May to mid-October; toll and cyclist rules apply (VERIFY). Summit can be 20°F colder than the village."
+        "seasonal_notes": "Highway open roughly late May to mid-October; toll and cyclist rules apply (VERIFY). Summit can be 20°F colder than the village.",
+        "closures": [
+          {
+            "from": "10-15",
+            "to": "05-25",
+            "what": "Whiteface Veterans Memorial Highway",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -1086,7 +1104,8 @@
     "verify": [
       "start coordinates",
       "start elevation",
-      "route distance/gain/heading"
+      "route distance/gain/heading",
+      "closure dates"
     ],
     "routes": [
       {
@@ -1111,7 +1130,15 @@
         "traffic": "moderate",
         "outbound_heading_deg": 315,
         "max_elevation_ft": 2162,
-        "seasonal_notes": "Route 108 through the notch is closed in winter; very steep switchbacks at the top."
+        "seasonal_notes": "Route 108 through the notch is closed in winter; very steep switchbacks at the top.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Route 108 through Smugglers' Notch",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -1565,7 +1592,8 @@
     ],
     "verify": [
       "start elevation",
-      "route distance/gain/heading"
+      "route distance/gain/heading",
+      "closure dates"
     ],
     "routes": [
       {
@@ -1578,7 +1606,15 @@
         "traffic": "low",
         "outbound_heading_deg": 270,
         "max_elevation_ft": 1800,
-        "seasonal_notes": "Bear Notch Rd is closed in winter."
+        "seasonal_notes": "Bear Notch Rd is closed in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Bear Notch Road",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },

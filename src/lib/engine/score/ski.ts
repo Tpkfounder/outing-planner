@@ -120,7 +120,7 @@ export function scoreSki(c: Candidate, day: DayConditions, prevDay: DayCondition
   if (sustained > SKI.hardStopSustainedWind) hardStops.push(`Sustained summit wind ${r0(sustained)} mph (lifts likely closed)`);
   if (!inSeason(day.date, SKI.season.opens, SKI.season.closes)) hardStops.push("Likely closed for the season");
 
-  const penalties = commonAdjustments(c, r, timing, hardStops, warnings);
+  const penalties = commonAdjustments(c, r, timing, hardStops, warnings, day.date);
   if (rain > 0) {
     const p = SKI.rainPenalty;
     penalties.push({ reason: "Rain while you ski", points: Math.min(p.max, p.base + rain * p.perIn) });

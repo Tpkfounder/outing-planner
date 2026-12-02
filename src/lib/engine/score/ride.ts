@@ -141,6 +141,6 @@ export function scoreRide(c: Candidate, day: DayConditions, prevDay: DayConditio
   if (high >= sr.minElevationFt && !inSeason(day.date, sr.opens, sr.closes)) hardStops.push("Summit road likely closed for the season");
   if (maxOf(hours.map((h) => h.tempF)) < 20) hardStops.push("Too cold for a road ride (below 20°F all ride)");
 
-  const penalties = commonAdjustments(c, r, timing, hardStops, warnings);
+  const penalties = commonAdjustments(c, r, timing, hardStops, warnings, day.date);
   return finalize(factors, penalties, hardStops, warnings);
 }

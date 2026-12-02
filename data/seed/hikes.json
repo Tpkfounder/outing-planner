@@ -1598,7 +1598,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -1609,7 +1610,16 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 4802,
-        "seasonal_notes": "Broad bald summit, very exposed to wind."
+        "seasonal_notes": "Broad bald summit, very exposed to wind.",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-15",
+            "what": "Ravine Lodge Road, not plowed",
+            "effect": "extra_miles",
+            "extra_miles": 3
+          }
+        ]
       }
     ]
   },
@@ -1836,7 +1846,8 @@
     ],
     "verify": [
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -1847,7 +1858,15 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 4006,
-        "seasonal_notes": "Small alpine summit; mud season closure applies."
+        "seasonal_notes": "Small alpine summit; mud season closure applies.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Lincoln Gap Road over the gap, not plowed",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -1879,7 +1898,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -1890,7 +1910,15 @@
         "difficulty": "hard",
         "exposure": "sheltered",
         "summit_elevation_ft": 3940,
-        "seasonal_notes": "Where the Long Trail was conceived; tower views in all directions."
+        "seasonal_notes": "Where the Long Trail was conceived; tower views in all directions.",
+        "closures": [
+          {
+            "from": "12-01",
+            "to": "04-30",
+            "what": "Kelley Stand Road, not plowed",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -2090,7 +2118,8 @@
     ],
     "verify": [
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -2101,7 +2130,15 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 3068,
-        "seasonal_notes": "Includes a rock squeeze (\"Fat Man's Misery\"); alpine pond near the top."
+        "seasonal_notes": "Includes a rock squeeze (\"Fat Man's Misery\"); alpine pond near the top.",
+        "closures": [
+          {
+            "from": "12-01",
+            "to": "04-30",
+            "what": "Byron Notch Road, not plowed",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -3018,7 +3055,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -3029,7 +3067,15 @@
         "difficulty": "moderate",
         "exposure": "partial",
         "summit_elevation_ft": 1500,
-        "seasonal_notes": "Tallest falls in NJ; road access is unpaved and unplowed in winter."
+        "seasonal_notes": "Tallest falls in NJ; road access is unpaved and unplowed in winter.",
+        "closures": [
+          {
+            "from": "12-01",
+            "to": "03-31",
+            "what": "Mountain Road to the falls, not plowed",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -4323,7 +4369,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -4334,7 +4381,15 @@
         "difficulty": "easy",
         "exposure": "partial",
         "summit_elevation_ft": null,
-        "seasonal_notes": "Under the Helderberg cliffs; closed in winter (VERIFY dates)."
+        "seasonal_notes": "Under the Helderberg cliffs; closed in winter (VERIFY dates).",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "04-15",
+            "what": "Indian Ladder Trail",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -4919,7 +4974,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -4930,7 +4986,15 @@
         "difficulty": "hard",
         "exposure": "partial",
         "summit_elevation_ft": 4314,
-        "seasonal_notes": "Tripoli Rd closes in winter (VERIFY)."
+        "seasonal_notes": "Tripoli Rd closes in winter (VERIFY).",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Tripoli Road, gated",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -5003,7 +5067,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5014,7 +5079,16 @@
         "difficulty": "hard",
         "exposure": "sheltered",
         "summit_elevation_ft": 4049,
-        "seasonal_notes": "Zealand Rd closes in winter, adding 2.5 miles each way."
+        "seasonal_notes": "Zealand Rd closes in winter, adding 2.5 miles each way.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Zealand Road gate",
+            "effect": "extra_miles",
+            "extra_miles": 5
+          }
+        ]
       }
     ]
   },
@@ -5045,7 +5119,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5056,7 +5131,16 @@
         "difficulty": "easy",
         "exposure": "sheltered",
         "summit_elevation_ft": null,
-        "seasonal_notes": "Beaver ponds and an AMC hut; road closed in winter."
+        "seasonal_notes": "Beaver ponds and an AMC hut; road closed in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Zealand Road gate",
+            "effect": "extra_miles",
+            "extra_miles": 5
+          }
+        ]
       }
     ]
   },
@@ -5175,7 +5259,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5186,7 +5271,16 @@
         "difficulty": "very_hard",
         "exposure": "partial",
         "summit_elevation_ft": 4665,
-        "seasonal_notes": "Tower view over the Pemigewasset Wilderness; Sawyer River Rd closes in winter."
+        "seasonal_notes": "Tower view over the Pemigewasset Wilderness; Sawyer River Rd closes in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Sawyer River Road gate",
+            "effect": "extra_miles",
+            "extra_miles": 4
+          }
+        ]
       }
     ]
   },
@@ -5520,7 +5614,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5531,7 +5626,15 @@
         "difficulty": "easy",
         "exposure": "sheltered",
         "summit_elevation_ft": 3030,
-        "seasonal_notes": "Route 108 through the notch closes in winter."
+        "seasonal_notes": "Route 108 through the notch closes in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Route 108 through Smugglers' Notch",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -5945,7 +6048,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5956,7 +6060,15 @@
         "difficulty": "moderate",
         "exposure": "above_treeline",
         "summit_elevation_ft": 1529,
-        "seasonal_notes": "Open granite ridge; Acadia park pass required."
+        "seasonal_notes": "Open granite ridge; Acadia park pass required.",
+        "closures": [
+          {
+            "from": "12-01",
+            "to": "04-14",
+            "what": "Acadia Park Loop Road",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -5987,7 +6099,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -5998,7 +6111,15 @@
         "difficulty": "hard",
         "exposure": "partial",
         "summit_elevation_ft": 518,
-        "seasonal_notes": "Iron rungs on exposed cliffs; closed when icy. Park pass required."
+        "seasonal_notes": "Iron rungs on exposed cliffs; closed when icy. Park pass required.",
+        "closures": [
+          {
+            "from": "12-01",
+            "to": "04-14",
+            "what": "Acadia Park Loop Road",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -6082,7 +6203,8 @@
       "trailhead coordinates",
       "trailhead elevation",
       "route distance/gain",
-      "summit elevation"
+      "summit elevation",
+      "closure dates"
     ],
     "routes": [
       {
@@ -6093,7 +6215,15 @@
         "difficulty": "moderate",
         "exposure": "partial",
         "summit_elevation_ft": 1947,
-        "seasonal_notes": "Two rocky summits over Sunrise Pond; closed in winter (VERIFY)."
+        "seasonal_notes": "Two rocky summits over Sunrise Pond; closed in winter (VERIFY).",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-15",
+            "what": "Borestone Mountain sanctuary trails",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -6376,7 +6506,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -6387,7 +6518,16 @@
         "difficulty": "easy",
         "exposure": "partial",
         "summit_elevation_ft": 988,
-        "seasonal_notes": "Short climb to a classic Champlain and Adirondack view; park road closed in winter."
+        "seasonal_notes": "Short climb to a classic Champlain and Adirondack view; park road closed in winter.",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-15",
+            "what": "Mount Philo park road, closed to cars",
+            "effect": "extra_miles",
+            "extra_miles": 1.4
+          }
+        ]
       }
     ]
   },
@@ -6504,7 +6644,8 @@
       "trailhead coordinates",
       "trailhead elevation",
       "route distance/gain",
-      "summit elevation"
+      "summit elevation",
+      "closure dates"
     ],
     "routes": [
       {
@@ -6515,7 +6656,16 @@
         "difficulty": "easy",
         "exposure": "partial",
         "summit_elevation_ft": 1958,
-        "seasonal_notes": "Stone fire lookout over Kettle Pond; road closed in winter."
+        "seasonal_notes": "Stone fire lookout over Kettle Pond; road closed in winter.",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-15",
+            "what": "Owl's Head road, closed to cars",
+            "effect": "extra_miles",
+            "extra_miles": 2
+          }
+        ]
       }
     ]
   },
@@ -6633,7 +6783,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -6644,7 +6795,16 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 4396,
-        "seasonal_notes": "Long open ridge on the west side; Underhill road closed to cars in winter (VERIFY)."
+        "seasonal_notes": "Long open ridge on the west side; Underhill road closed to cars in winter (VERIFY).",
+        "closures": [
+          {
+            "from": "11-01",
+            "to": "05-15",
+            "what": "Underhill State Park road, closed to cars",
+            "effect": "extra_miles",
+            "extra_miles": 2
+          }
+        ]
       }
     ]
   },
@@ -6845,7 +7005,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -6856,7 +7017,15 @@
         "difficulty": "moderate",
         "exposure": "partial",
         "summit_elevation_ft": 2800,
-        "seasonal_notes": "Steep and short from Brandon Gap; closed spring–summer for nesting peregrines (VERIFY)."
+        "seasonal_notes": "Steep and short from Brandon Gap; closed spring–summer for nesting peregrines (VERIFY).",
+        "closures": [
+          {
+            "from": "03-15",
+            "to": "08-01",
+            "what": "Great Cliff overlook, peregrine nesting",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },
@@ -7110,7 +7279,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -7121,7 +7291,16 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 4754,
-        "seasonal_notes": "Gentlest way onto the Presidential ridge; Mt Clinton Rd closed in winter."
+        "seasonal_notes": "Gentlest way onto the Presidential ridge; Mt Clinton Rd closed in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Mount Clinton Road gate",
+            "effect": "extra_miles",
+            "extra_miles": 4.6
+          }
+        ]
       }
     ]
   },
@@ -7153,7 +7332,8 @@
       "trailhead coordinates",
       "trailhead elevation",
       "route distance/gain",
-      "summit elevation"
+      "summit elevation",
+      "closure dates"
     ],
     "routes": [
       {
@@ -7164,7 +7344,16 @@
         "difficulty": "very_hard",
         "exposure": "partial",
         "summit_elevation_ft": 4500,
-        "seasonal_notes": "Rocky summit with a view of Franconia Ridge; Gale River Loop Rd closed in winter."
+        "seasonal_notes": "Rocky summit with a view of Franconia Ridge; Gale River Loop Rd closed in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Gale River Loop Road gate",
+            "effect": "extra_miles",
+            "extra_miles": 2.4
+          }
+        ]
       }
     ]
   },
@@ -7536,7 +7725,8 @@
     "verify": [
       "trailhead coordinates",
       "trailhead elevation",
-      "route distance/gain"
+      "route distance/gain",
+      "closure dates"
     ],
     "routes": [
       {
@@ -7547,7 +7737,15 @@
         "difficulty": "hard",
         "exposure": "above_treeline",
         "summit_elevation_ft": 3428,
-        "seasonal_notes": "Steep granite slabs; slick when wet. Nash Stream Rd closed in winter."
+        "seasonal_notes": "Steep granite slabs; slick when wet. Nash Stream Rd closed in winter.",
+        "closures": [
+          {
+            "from": "11-15",
+            "to": "05-15",
+            "what": "Nash Stream Road, not plowed",
+            "effect": "closed"
+          }
+        ]
       }
     ]
   },

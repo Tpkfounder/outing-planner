@@ -127,6 +127,6 @@ export function scoreHike(c: Candidate, day: DayConditions, timing: Timing, r: T
   if (route.exposure !== "sheltered" && hours.some((h) => isThunder(h.weatherCode))) hardStops.push("Thunderstorms forecast on an exposed route");
   if (aboveTreeline && chill < HIKE.hardStopWindChillAboveTreeline) hardStops.push(`Wind chill ${r0(chill)}°F above treeline`);
 
-  const penalties = commonAdjustments(c, r, timing, hardStops, warnings);
+  const penalties = commonAdjustments(c, r, timing, hardStops, warnings, day.date);
   return finalize(factors, penalties, hardStops, warnings);
 }

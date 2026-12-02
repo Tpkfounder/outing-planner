@@ -1,7 +1,7 @@
 // Shared scoring helpers (spec 6.1). Pure functions only.
 import { DISPLAY_TZ, DRIVE_PENALTY, HOLIDAYS, LABELS, NO_GO_MAX, PREFERENCE, type Curve } from "../../config";
 import type { HourConditions } from "../../conditions/types";
-import type { Candidate, Difficulty, Factor, Label, ScoreResult, Timing, TripRequest } from "../types";
+import type { Candidate, Closure, Difficulty, Factor, Label, ScoreResult, Timing, TripRequest } from "../types";
 
 export const clamp = (lo: number, hi: number, x: number) => Math.max(lo, Math.min(hi, x));
 
@@ -151,9 +151,26 @@ export function preferencePenalties(c: Candidate, r: TripRequest): { reason: str
   return out;
 }
 
-/** Common finishing step for all activities: drive + preference penalties, timing hard stop. */
-export function commonAdjustments(c: Candidate, r: TripRequest, timing: Timing, hardStops: string[], warnings: string[]) {
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const fmtMmdd = (mmdd: string) => `${MONTHS[Number(mmdd.slice(0, 2)) - 1]} ${Number(mmdd.slice(3))}`;
+
+/** Closures in effect on `date` for a route (seasonal windows may wrap the new year). */
+export function activeClosures(c: Candidate, date: string): Closure[] {
+  return (c.route?.closures ?? []).filter((x) => inSeason(date, x.from, x.to));
+}
+
+export function closureText(x: Closure): string {
+  return `${x.what} (about ${fmtMmdd(x.from)}–${fmtMmdd(x.to)}; check before you go)`;
+}
+
+/** Common finishing step for all activities: drive + preference penalties, closures, timing hard stop. */
+export function commonAdjustments(c: Candidate, r: TripRequest, timing: Timing, hardStops: string[], warnings: string[], date?: string) {
   const penalties = [drivePenalty(c.driveMinutes), ...preferencePenalties(c, r)];
+  if (date) {
+    for (const x of activeClosures(c, date)) {
+      if (x.effect === "closed") hardStops.unshift(`Closed for the season: ${closureText(x)}`);
+    }
+  }
   if (timing.infeasible) hardStops.unshift(timing.infeasible);
   if (!c.location.isActive) hardStops.unshift("Location marked closed");
   warnings.push(...timing.warnings);

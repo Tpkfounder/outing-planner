@@ -311,6 +311,11 @@ Night-skiing areas still default to a daytime plan, ending by 4 PM (`SKI.dayClos
 
 **Hard stops (hike):** thunderstorms forecast during the window on an exposed route; wind chill below −10°F on an above-treeline route; not enough daylight even with an early start; known trail or road closure.
 
+**Seasonal closures (all activities, added 2026-12-02):** a route may list `closures` with a date window (MM-DD, may wrap the new year) and an effect.
+- `closed` is a hard stop. The message shows first: "Closed for the season: Bear Notch Road (about Nov 15–May 15; check before you go)".
+- `extra_miles` (a gated road) adds round-trip miles to the hike's duration, with a warning; it isn't a hard stop.
+- Dates are approximate and must be verified with the managing agency.
+
 **Seasonal rule:** mud season (roughly mid-March to Memorial Day, VERIFY by state) flags high-elevation trails in VT/NH/Adirondacks with a warning, since agencies ask hikers to avoid them.
 
 ### 6.3b Ride score (`engine/score/ride.ts`) — road cycling
@@ -733,3 +738,11 @@ _Claude Code: append an entry after each milestone (date, what was built, open V
 - **Totals:** 182 trailheads / 193 routes, 44 ride starts / 48 routes, 253 locations in all. The live check passes for all of them in about 9 s.
 - "Mount Washington" now finds both Tuckerman and Ammonoosuc; the tests were updated.
 - All new entries are unverified: route figures are from memory, and the Wolfeboro and Westmore starts are estimates.
+
+### 2026-12-02 — Seasonal closures
+- Owner asked for this after Bear Notch scored "Good" in December. The `closures` field on hike and ride routes (seed schema, catalog, engine `Closure` type) is applied in `commonAdjustments` (closed → hard stop) and in hike timing (extra miles → longer hike and a warning).
+- `scripts/closures-2026-12.mjs` added closures to 25 places:
+  - Closed: Bear Notch Road, Smugglers' Notch (Route 108) for both the ride and Sterling Pond, Lincoln Gap, Kelley Stand Road, Tripoli Road, Nash Stream Road, Byron Notch Road, Buttermilk Falls road (NJ), Indian Ladder Trail, Borestone, Great Cliff peregrine closure (Mar 15–Aug 1), Acadia Park Loop Road (Beehive, Cadillac North Ridge), Greylock summit roads, and the Whiteface Memorial Highway.
+  - Extra miles: Zealand Road (Zealand Falls, Hale, +5), Ravine Lodge Road (+3), Gale River Loop Road (+2.4), Sawyer River Road (+4), Mount Clinton Road (+4.6), Mount Philo (+1.4), Owl's Head (+2), Underhill (+2).
+- Checked for Dec 5: Bear Notch → NO-GO with the reason; Zealand Falls → 75 with "+5 miles"; Mount Abraham → NO-GO. 62 tests pass, including 4 new closure tests.
+- VERIFY: every closure date. Not covered yet: Breakneck Ridge (Fjord Trail work), Storm King (ordnance closures), Perkins Drive, and Henry Hudson Drive (River Road).

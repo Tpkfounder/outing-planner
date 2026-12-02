@@ -52,6 +52,9 @@ export type EngineLocation = {
   } | null;
 };
 
+/** Seasonal closure on a route (dates MM-DD, may wrap the new year). */
+export type Closure = { from: string; to: string; what: string; effect: "closed" | "extra_miles"; extraMiles?: number };
+
 export type HikeRoute = {
   kind: "hike";
   id: number;
@@ -63,6 +66,7 @@ export type HikeRoute = {
   exposure: "sheltered" | "partial" | "above_treeline";
   summitElevationFt: number | null;
   seasonalNotes: string | null;
+  closures?: Closure[];
 };
 
 export type RideRoute = {
@@ -78,6 +82,7 @@ export type RideRoute = {
   outboundHeadingDeg: number;
   maxElevationFt: number | null;
   seasonalNotes: string | null;
+  closures?: Closure[];
 };
 
 export type Route = HikeRoute | RideRoute;

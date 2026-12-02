@@ -4,7 +4,7 @@ import skiJson from "../../../data/seed/ski_areas.json";
 import hikesJson from "../../../data/seed/hikes.json";
 import ridesJson from "../../../data/seed/rides.json";
 import foodJson from "../../../data/seed/food_stops.json";
-import type { EngineLocation, FoodStop, HikeRoute, RideRoute } from "../engine/types";
+import type { Closure, EngineLocation, FoodStop, HikeRoute, RideRoute } from "../engine/types";
 import type { FoodStopSeed, RideStartSeed, SkiAreaSeed, TrailheadSeed } from "./seedSchema";
 
 export type CatalogLocation = EngineLocation & {
@@ -19,6 +19,9 @@ const ski = skiJson as SkiAreaSeed[];
 const hikes = hikesJson as unknown as TrailheadSeed[];
 const rides = ridesJson as unknown as RideStartSeed[];
 const food = foodJson as FoodStopSeed[];
+
+const closures = (cs: { from: string; to: string; what: string; effect: "closed" | "extra_miles"; extra_miles?: number }[] | undefined): Closure[] =>
+  (cs ?? []).map((c) => ({ from: c.from, to: c.to, what: c.what, effect: c.effect, extraMiles: c.extra_miles }));
 
 let nextId = 1;
 let routeId = 1;
@@ -75,6 +78,7 @@ export const LOCATIONS: CatalogLocation[] = [
         exposure: r.exposure,
         summitElevationFt: r.summit_elevation_ft,
         seasonalNotes: r.seasonal_notes,
+        closures: closures(r.closures),
       }),
     ),
     rideRoutes: [],
@@ -98,6 +102,7 @@ export const LOCATIONS: CatalogLocation[] = [
         outboundHeadingDeg: r.outbound_heading_deg,
         maxElevationFt: r.max_elevation_ft,
         seasonalNotes: r.seasonal_notes,
+        closures: closures(r.closures),
       }),
     ),
   })),

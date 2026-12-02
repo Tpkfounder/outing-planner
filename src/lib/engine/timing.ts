@@ -3,7 +3,7 @@
 import { DRIVE_BUFFER_MIN, EARLY_DEPARTURE_WARNING, HIKE, RIDE, SKI } from "../config";
 import type { DayConditions } from "../conditions/types";
 import { fmtTime } from "../format";
-import { addMin, hasKids, localTime, minutesBetween } from "./score/common";
+import { activeClosures, addMin, closureText, hasKids, localTime, minutesBetween } from "./score/common";
 import type { Candidate, HikeRoute, RideRoute, Timing, TripRequest } from "./types";
 
 const hhmm = (h: number) => `${String(Math.floor(h)).padStart(2, "0")}:${String(Math.round((h % 1) * 60)).padStart(2, "0")}`;
@@ -109,7 +109,12 @@ function skiTiming(c: Candidate, f: Frame): Timing {
 }
 
 function hikeTiming(c: Candidate, day: DayConditions, r: TripRequest, f: Frame): Timing {
-  const route = c.route as HikeRoute;
+  // A gated road in season adds round-trip miles on flat-ish road walking.
+  const extra = activeClosures(c, day.date).filter((x) => x.effect === "extra_miles");
+  const extraMi = extra.reduce((a, x) => a + (x.extraMiles ?? 0), 0);
+  for (const x of extra) f.warnings.push(`Adds about ${x.extraMiles} miles round trip: ${closureText(x)}.`);
+  const base = c.route as HikeRoute;
+  const route: HikeRoute = extraMi > 0 ? { ...base, distanceMi: base.distanceMi + extraMi } : base;
   const winter = isWinter(day);
   const dur = hikeDurationMin(route, r, winter);
   const ascent = dur * (1 - HIKE.descentShare);
